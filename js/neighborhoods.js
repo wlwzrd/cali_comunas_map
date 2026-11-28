@@ -31,6 +31,12 @@
 
   function plural(n, one, many) { return n + ' ' + (n === 1 ? one : many); }
 
+  // 1 hectárea = 10.000 m²; formato colombiano (coma decimal, punto de miles)
+  function hectareas(m2) {
+    var ha = m2 / 10000;
+    return ha.toLocaleString('es-CO', { maximumFractionDigits: ha < 10 ? 1 : 0 }) + ' ha';
+  }
+
   function getParams() {
     var params = {};
     window.location.search.replace(/^\?/, '').split('&').forEach(function (pair) {
@@ -73,11 +79,13 @@
     document.title = c.nombre + ' | Santiago de Cali';
     var nSectores = c.barrios.filter(function (b) { return b.tipo === 'sector'; }).length;
     var nBarrios = c.barrios.length - nSectores;
+    var areaTotal = c.barrios.reduce(function (t, b) { return t + (b.area_m2 || 0); }, 0);
     $('comuna-title').textContent = c.nombre;
     $('crumb-comuna').textContent = c.nombre;
     $('comuna-stats').innerHTML =
       '<span class="nb-stat"><i class="material-icons">home_work</i>' + plural(nBarrios, 'barrio', 'barrios') + '</span>' +
       (nSectores ? '<span class="nb-stat sector"><i class="material-icons">domain</i>' + plural(nSectores, 'sector', 'sectores') + '</span>' : '') +
+      (areaTotal ? '<span class="nb-stat"><i class="material-icons">square_foot</i>' + hectareas(areaTotal) + '</span>' : '') +
       '<span class="nb-stat"><i class="material-icons">place</i>' + plural(contarLugares(c), 'lugar', 'lugares') + '</span>';
 
     var crumbWrap = $('crumb-barrio-wrap');
@@ -192,6 +200,11 @@
           (b.codigo ? ' <span class="nb-codigo">Código oficial ' + esc(b.codigo) + '</span>' : '') +
           (b.tipo === 'sector' ? ' <small class="nb-tag">Sector</small>' : '') + '</div>' +
         '<span class="nb-stat"><i class="material-icons">place</i>' + plural(lugares.length, 'lugar', 'lugares') + '</span>' +
+      '</div>' +
+      '<div class="nb-facts">' +
+        (b.area_m2 ? '<span class="nb-fact"><i class="material-icons">square_foot</i>' + hectareas(b.area_m2) + '</span>' : '') +
+        (b.plano_oficial ? '<a class="nb-fact nb-plano" target="_blank" rel="noopener" href="' + esc(b.plano_oficial) + '">' +
+          '<i class="material-icons">picture_as_pdf</i>Ver plano oficial</a>' : '') +
       '</div>' +
       '<div class="nb-chips">' + chips + '</div>' +
       body;

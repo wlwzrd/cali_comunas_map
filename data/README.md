@@ -13,6 +13,8 @@ Jerarquía: **comuna → barrios → lugares de interés**. La vista `neighborho
       "barrios": [
         {
           "id": "C17-B01", "codigo": "1701", "nombre": "La Playa", "tipo": "barrio",
+          "area_m2": 24987,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1701.pdf",
           "lugares": [
             {
               "id": "C17-B01-L001",
@@ -50,7 +52,7 @@ Los 342 barrios y sectores de las comunas 1 a 22 vienen de la capa oficial **Bar
 - Conjunto de datos: https://datos.cali.gov.co/dataset/servicio-wms-barrios-de-cali
 - Servicio WFS (capa `dapm:pdt_dpa_barrios_sectores`): https://ws-idesc.cali.gov.co/geoserver/dapm/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=dapm:pdt_dpa_barrios_sectores&outputFormat=csv&propertyName=barcodigo,barnombre,barcomuna,barcategor
 
-La copia usada está en `fuentes/idesc_barrios_sectores.tsv`. Cada barrio guarda su `codigo` oficial y su `tipo`: `barrio` (324) o `sector` (18, zonas como bases militares, unidades deportivas o plantas que la Alcaldía registra aparte). Los corregimientos rurales no están incluidos.
+La copia usada está en `fuentes/idesc_barrios_sectores.tsv`. El área (`area_m2`, campo `shape_area` de la capa, redondeado al metro cuadrado) está en `fuentes/idesc_barrios_area.tsv`, y `plano_oficial` es el PDF del plano que publica la IDESC para cada código (campo `barmapa`). Cada barrio guarda su `codigo` oficial y su `tipo`: `barrio` (324) o `sector` (18, zonas como bases militares, unidades deportivas o plantas que la Alcaldía registra aparte). Los corregimientos rurales no están incluidos.
 
 ## Lugares
 
