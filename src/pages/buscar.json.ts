@@ -11,7 +11,7 @@ export function GET() {
       items.push({
         t: b.nombre,
         s: `${c.nombre}${b.tipo === 'sector' ? ' · sector' : ''}`,
-        u: `/comunas/${c.numero}/?barrio=${b.codigo}`,
+        u: `/barrios/${b.codigo}/`,
         k: norm(b.nombre)
       });
     }

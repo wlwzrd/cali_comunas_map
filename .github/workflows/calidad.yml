@@ -1,0 +1,27 @@
+# Revisión de cada PR: el sitio construye y las páginas clave pasan la auditoría
+# de accesibilidad (WCAG 2.2 AA con axe-core) en modo claro y oscuro.
+name: Calidad
+
+on:
+  pull_request:
+  push:
+    branches: [master]
+
+jobs:
+  build-y-accesibilidad:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - run: npx playwright install --with-deps chromium
+      - name: Auditoría de accesibilidad
+        run: |
+          npx astro preview --port 4321 &
+          for i in $(seq 1 30); do curl -sf http://localhost:4321/ > /dev/null && break; sleep 1; done
+          npm run a11y

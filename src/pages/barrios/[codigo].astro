@@ -1,0 +1,119 @@
+---
+import Base from '../../layouts/Base.astro';
+import Demografia from '../../components/Demografia.astro';
+import Lugares from '../../components/Lugares.astro';
+import {
+  COMUNAS, DATOS, NOMBRE_ESTRATO, miles, decimal, areaComuna, densidad, totalesCiudad, pad2, type Barrio, type Comuna
+} from '../../lib/datos';
+
+export function getStaticPaths() {
+  return COMUNAS.flatMap((c) => c.barrios.map((b) => ({ params: { codigo: b.codigo }, props: { b, c } })));
+}
+
+const { b, c } = Astro.props as { b: Barrio; c: Comuna };
+const tipo = b.tipo === 'sector' ? 'sector' : 'barrio';
+const d = b.demografia;
+const ciudad = totalesCiudad();
+const areaC = areaComuna(c);
+
+// Comparación con la comuna y la ciudad
+type Fila = { etiqueta: string; barrio: string; comuna: string; ciudad: string };
+const porHogar = (x: { poblacion: number; hogares: number } | null | undefined) =>
+  x && x.hogares ? decimal(x.poblacion / x.hogares) : '—';
+const estr = (n: number | null | undefined) => (n ? `${n} · ${NOMBRE_ESTRATO[n]}` : '—');
+const filas: Fila[] = [
+  { etiqueta: 'Habitantes por hectárea', barrio: d?.poblacion && b.area_m2 ? miles(densidad(d.poblacion, b.area_m2)) : '—', comuna: miles(densidad(c.demografia.poblacion, areaC)), ciudad: miles(densidad(ciudad.poblacion, ciudad.area_m2)) },
+  { etiqueta: 'Personas por hogar', barrio: porHogar(d), comuna: porHogar(c.demografia), ciudad: porHogar(ciudad) },
+  { etiqueta: 'Estrato predominante', barrio: estr(d?.estrato_predominante), comuna: estr(c.demografia.estrato_predominante), ciudad: estr(ciudad.estrato_predominante) },
+  { etiqueta: 'Mayores de 60 años', barrio: d?.poblacion ? Math.round(((d.edades['60_69'] + d.edades['70_79'] + d.edades['80_mas']) * 100) / d.poblacion) + ' %' : '—',
+    comuna: Math.round(((c.demografia.edades['60_69'] + c.demografia.edades['70_79'] + c.demografia.edades['80_mas']) * 100) / c.demografia.poblacion) + ' %',
+    ciudad: Math.round(((ciudad.edades['60_69'] + ciudad.edades['70_79'] + ciudad.edades['80_mas']) * 100) / ciudad.poblacion) + ' %' }
+];
+const otros = c.barrios.filter((x) => x.codigo !== b.codigo);
+const descripcion = `${b.nombre}, ${tipo} de la ${c.nombre} de Santiago de Cali${d?.poblacion ? `: ${miles(d.poblacion)} habitantes` : ''}${d?.estrato_predominante ? `, estrato predominante ${d.estrato_predominante}` : ''}. Datos de IDESC y DANE.`;
+---
+<Base title={`${b.nombre} (${c.nombre})`} description={descripcion}>
+  <div class="wrap head">
+    <nav aria-label="Ruta de navegación" class="crumbs">
+      <a href="/">Cali</a><span aria-hidden="true">›</span><a href={`/comunas/${c.numero}/`}>{c.nombre}</a><span aria-hidden="true">›</span><span aria-current="page">{b.nombre}</span>
+    </nav>
+    <h1>{b.nombre}</h1>
+    <p class="ids">
+      <span>{tipo === 'sector' ? 'Sector' : 'Barrio'} de la <a href={`/comunas/${c.numero}/`}>{c.nombre}</a></span>
+      <span>Código oficial <span class="mono">{b.codigo}</span></span>
+      <span>Id <span class="mono">{b.id}</span></span>
+      {b.tipo === 'sector' && <span class="tag sector">Sector</span>}
+    </p>
+    <div class="det-actions">
+      {b.plano_oficial && <a class="btn" href={b.plano_oficial} target="_blank" rel="noopener">Plano oficial (PDF)</a>}
+      <a class="btn" href={`/comunas/${c.numero}/?barrio=${b.codigo}`}>Ver en el mapa de la comuna</a>
+    </div>
+  </div>
+
+  <div class="wrap grid">
+    <section class="panel" aria-labelledby="mapa-t">
+      <div class="panel-h"><h2 id="mapa-t">Ubicación</h2><p>Toca otro barrio para abrir su página.</p></div>
+      <div id="mapa-barrio" class="map" data-geo={`/data/geo/comuna_${pad2(c.numero)}.geojson`} data-codigo={b.codigo}
+        role="region" aria-label={`Mapa de ${b.nombre} dentro de la ${c.nombre}`}></div>
+      <p class="map-msg" id="mapa-aviso" hidden>No se pudo cargar el mapa base; los barrios se muestran sobre un fondo liso.</p>
+    </section>
+
+    <section class="panel" aria-labelledby="demo-t">
+      <div class="panel-h"><h2 id="demo-t">Población y estrato</h2></div>
+      <Demografia d={d} areaM2={b.area_m2 || 0} />
+    </section>
+  </div>
+
+  <div class="wrap section">
+    <section class="panel" aria-labelledby="comp-t">
+      <div class="panel-h"><h2 id="comp-t">Comparado con la comuna y la ciudad</h2><p>Fuentes: DANE, Censo 2018, e IDESC.</p></div>
+      <div class="tbl-wrap">
+        <table>
+          <caption class="sr">Indicadores de {b.nombre} comparados con la {c.nombre} y con Santiago de Cali</caption>
+          <thead><tr><th scope="col">Indicador</th><th scope="col" class="r">{b.nombre}</th><th scope="col" class="r">{c.nombre}</th><th scope="col" class="r">Cali</th></tr></thead>
+          <tbody>
+            {filas.map((f) => <tr><th scope="row" class="rowh">{f.etiqueta}</th><td class="r num">{f.barrio}</td><td class="r num">{f.comuna}</td><td class="r num">{f.ciudad}</td></tr>)}
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </div>
+
+  <div class="wrap section two">
+    <section class="panel pad" aria-label="Lugares de interés">
+      <Lugares lugares={b.lugares || []} tipo={tipo} />
+    </section>
+    <section class="panel" aria-labelledby="otros-t">
+      <div class="panel-h"><h2 id="otros-t">Otros barrios de la {c.nombre}</h2></div>
+      <ul class="otros">
+        {otros.map((x) => <li><a href={`/barrios/${x.codigo}/`}>{x.nombre}</a>{x.tipo === 'sector' && <span class="tag sector">Sector</span>}</li>)}
+      </ul>
+    </section>
+  </div>
+  <p class="wrap fuente">Límites y código: IDESC, {DATOS.fuente_barrios.normativa}. <a href="/data/cali.json">Descargar datos (JSON)</a>.</p>
+</Base>
+
+<script>
+  import '../../scripts/mapa-barrio';
+</script>
+
+<style>
+  .head { padding-block: 20px 0; }
+  .crumbs { display: flex; flex-wrap: wrap; gap: 8px; font-size: 14px; color: var(--muted); }
+  h1 { font-size: clamp(28px, 3.6vw, 38px); line-height: 1.1; letter-spacing: -.02em; margin: 6px 0 6px; font-weight: 800; }
+  .ids { display: flex; flex-wrap: wrap; gap: 4px 16px; align-items: center; margin: 0; color: var(--muted); font-size: 14px; }
+  .det-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+  .grid { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 20px; padding-block: 20px; align-items: start; }
+  @media (max-width: 900px) { .grid { grid-template-columns: minmax(0, 1fr); } }
+  .map { height: 460px; }
+  .section { padding-block: 0 20px; }
+  .two { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 20px; align-items: start; }
+  @media (max-width: 900px) { .two { grid-template-columns: minmax(0, 1fr); } }
+  .pad { padding: 16px; }
+  .pad :global(h3) { font-size: 15px; margin: 0 0 10px; }
+  .pad :global(.nodata) { margin: 0; color: var(--muted); font-size: 14px; }
+  th.rowh { position: static; background: none; text-transform: none; letter-spacing: 0; font-size: 14px; color: var(--fg); font-weight: 500; }
+  .otros { list-style: none; margin: 0; padding: 8px 16px 14px; columns: 2 200px; column-gap: 24px; }
+  .otros li { padding: 4px 0; break-inside: avoid; display: flex; gap: 6px; align-items: center; }
+  .fuente { font-size: 13px; color: var(--muted); margin: 0 auto; }
+</style>

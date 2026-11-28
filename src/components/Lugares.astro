@@ -1,0 +1,59 @@
+---
+// Lugares de interés de un barrio o sector, con filtro por categoría.
+import { DATOS, type Lugar } from '../lib/datos';
+
+interface Props { lugares: Lugar[]; tipo: 'barrio' | 'sector' }
+const { lugares, tipo } = Astro.props;
+const categorias = new Map(DATOS.categorias.map((k) => [k.id, k]));
+const conteo = new Map<string, number>();
+lugares.forEach((l) => conteo.set(l.categoria, (conteo.get(l.categoria) || 0) + 1));
+---
+<div class="lugares-box">
+  <h3>Lugares de interés</h3>
+  {lugares.length ? (
+    <>
+      <div class="chips" role="group" aria-label="Filtrar lugares por categoría">
+        <button type="button" class="chip" aria-pressed="true" data-cat="">Todas <span>{lugares.length}</span></button>
+        {[...conteo].map(([id, n]) => <button type="button" class="chip" aria-pressed="false" data-cat={id}>{categorias.get(id)?.nombre ?? id} <span>{n}</span></button>)}
+      </div>
+      <ul class="lugares">
+        {lugares.map((l) => (
+          <li data-cat={l.categoria}>
+            <div class="l-top"><strong>{l.nombre}</strong><span class="mono">{l.id}</span></div>
+            <div class="l-cat">{categorias.get(l.categoria)?.nombre ?? l.categoria}</div>
+            <div class="l-meta">
+              {l.direccion && <span>{l.direccion}</span>}
+              {l.telefono && <span>{l.telefono}</span>}
+              {l.horario && <span>{l.horario}</span>}
+              {l.lat != null && l.lng != null && <a href={`https://www.openstreetmap.org/?mlat=${l.lat}&mlon=${l.lng}#map=18/${l.lat}/${l.lng}`} target="_blank" rel="noopener">Ver en OpenStreetMap</a>}
+            </div>
+          </li>
+        ))}
+      </ul>
+    </>
+  ) : (
+    <p class="nodata">Aún no hay lugares registrados en este {tipo}.</p>
+  )}
+</div>
+
+<script>
+  document.addEventListener('click', (e) => {
+    const chip = (e.target as HTMLElement).closest('.chip') as HTMLButtonElement | null;
+    if (!chip) return;
+    const caja = chip.closest('.lugares-box')!;
+    caja.querySelectorAll('.chip').forEach((c) => c.setAttribute('aria-pressed', String(c === chip)));
+    caja.querySelectorAll<HTMLElement>('.lugares li').forEach((li) => { li.hidden = !!chip.dataset.cat && li.dataset.cat !== chip.dataset.cat; });
+  });
+</script>
+
+<style>
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
+  .chip { border: 1px solid var(--line); background: var(--surface); color: var(--fg); border-radius: 999px; padding: 4px 12px; font: inherit; font-size: 13px; cursor: pointer; min-height: 32px; }
+  .chip[aria-pressed='true'] { background: var(--accent); color: var(--accent-fg); border-color: var(--accent); }
+  .chip span { opacity: .75; margin-left: 2px; }
+  .lugares { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+  .lugares li { border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; }
+  .l-top { display: flex; justify-content: space-between; gap: 8px; }
+  .l-cat { font-size: 13px; color: var(--muted); }
+  .l-meta { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 13px; margin-top: 4px; }
+</style>

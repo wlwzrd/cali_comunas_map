@@ -7,7 +7,8 @@
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",
-    "preview": "astro preview"
+    "preview": "astro preview",
+    "a11y": "node scripts/auditoria-a11y.mjs"
   },
   "engines": {
     "node": ">=22.23.4"
@@ -16,5 +17,9 @@
     "@fontsource-variable/public-sans": "5.2.7",
     "astro": "7.4.11",
     "maplibre-gl": "5.24.1"
+  },
+  "devDependencies": {
+    "axe-core": "4.14.0",
+    "playwright": "1.63.0"
   }
 }
