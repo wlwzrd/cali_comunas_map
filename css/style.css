@@ -99,6 +99,24 @@ main {
 @media only screen and (max-width: 600px) {
   nav .brand-logo { font-size: 1.25rem; }
 }
-.nb-tag { font-size: 0.7rem; text-transform: uppercase; letter-spacing: .04em; background: #eceff1; color: #546e7a; border-radius: 4px; padding: 1px 5px; }
-.nb-barrio.active .nb-tag { background: rgba(255,255,255,0.25); color: #fff; }
+.nb-tag { font-size: 0.7rem; text-transform: uppercase; letter-spacing: .04em; background: #e0f2f1; color: #00695c; border-radius: 4px; padding: 2px 6px; vertical-align: middle; }
+
+/* Sectores: se distinguen de los barrios con color verde azulado, icono y su propio grupo */
+.nb-group-title { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 16px 0 6px; padding: 10px 12px 4px;
+  border-top: 1px solid #e0e0e0; color: #00695c; font-weight: 500; }
+.nb-group-title .material-icons { font-size: 18px; }
+.nb-group-title span { flex-basis: 100%; font-weight: 400; font-size: 0.8rem; color: #757575; }
+.nb-barrio.is-sector { justify-content: flex-start; border-left: 3px solid #26a69a; border-radius: 0 8px 8px 0;
+  background: #f4fbfa; margin-bottom: 4px; color: #004d40; }
+.nb-barrio.is-sector .nb-barrio-name { flex: 1; font-style: italic; }
+.nb-barrio.is-sector:hover { background: #e0f2f1; }
+.nb-barrio.is-sector.active { background: #00897b; border-left-color: #004d40; color: #fff; }
+.nb-sector-icon { font-size: 18px; color: #26a69a; }
+.nb-barrio.is-sector.active .nb-sector-icon { color: #fff; }
+.nb-barrio.is-sector .nb-count { background: #b2dfdb; color: #00695c; }
+.nb-barrio.is-sector .nb-count.zero { background: #e0f2f1; color: #80a8a4; }
+.nb-barrio.is-sector.active .nb-count { background: rgba(255,255,255,0.25); color: #fff; }
+.nb-stat.sector .material-icons { color: #26a69a; }
 .nb-codigo { font-size: 0.8rem; color: #757575; margin-left: 6px; }
+.nb-detail-head.is-sector { border-left: 4px solid #26a69a; padding-left: 12px; }
+.nb-detail-head.is-sector h4 { color: #00695c; }

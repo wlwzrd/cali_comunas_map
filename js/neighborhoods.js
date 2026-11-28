@@ -71,10 +71,13 @@
   function renderHeader() {
     var c = state.comuna;
     document.title = c.nombre + ' | Santiago de Cali';
+    var nSectores = c.barrios.filter(function (b) { return b.tipo === 'sector'; }).length;
+    var nBarrios = c.barrios.length - nSectores;
     $('comuna-title').textContent = c.nombre;
     $('crumb-comuna').textContent = c.nombre;
     $('comuna-stats').innerHTML =
-      '<span class="nb-stat"><i class="material-icons">home_work</i>' + plural(c.barrios.length, 'barrio', 'barrios') + '</span>' +
+      '<span class="nb-stat"><i class="material-icons">home_work</i>' + plural(nBarrios, 'barrio', 'barrios') + '</span>' +
+      (nSectores ? '<span class="nb-stat sector"><i class="material-icons">domain</i>' + plural(nSectores, 'sector', 'sectores') + '</span>' : '') +
       '<span class="nb-stat"><i class="material-icons">place</i>' + plural(contarLugares(c), 'lugar', 'lugares') + '</span>';
 
     var crumbWrap = $('crumb-barrio-wrap');
@@ -103,15 +106,25 @@
       return;
     }
 
-    list.innerHTML = visibles.map(function (b) {
+    function item(b) {
       var n = (b.lugares || []).length;
+      var sector = b.tipo === 'sector';
       var active = state.barrio && state.barrio.id === b.id ? ' active' : '';
-      return '<li><button type="button" class="nb-barrio' + active + '" data-id="' + esc(b.id) + '">' +
-        '<span class="nb-barrio-name">' + esc(b.nombre) +
-          (b.tipo === 'sector' ? ' <small class="nb-tag">Sector</small>' : '') + '</span>' +
+      return '<li><button type="button" class="nb-barrio' + (sector ? ' is-sector' : '') + active +
+        '" data-id="' + esc(b.id) + '">' +
+        (sector ? '<i class="material-icons nb-sector-icon">domain</i>' : '') +
+        '<span class="nb-barrio-name">' + esc(b.nombre) + '</span>' +
         '<span class="nb-count' + (n ? '' : ' zero') + '">' + n + '</span>' +
         '</button></li>';
-    }).join('');
+    }
+
+    var soloBarrios = visibles.filter(function (b) { return b.tipo !== 'sector'; });
+    var sectores = visibles.filter(function (b) { return b.tipo === 'sector'; });
+
+    list.innerHTML = soloBarrios.map(item).join('') +
+      (sectores.length ?
+        '<li class="nb-group-title"><i class="material-icons">domain</i>Sectores' +
+        '<span>Zonas especiales registradas por la Alcaldía</span></li>' + sectores.map(item).join('') : '');
   }
 
   function renderLugar(l) {
@@ -166,15 +179,15 @@
     var body;
     if (!lugares.length) {
       body = '<div class="nb-empty"><i class="material-icons">add_location_alt</i>' +
-        '<p>Aún no hay lugares registrados en este barrio.</p></div>';
+        '<p>Aún no hay lugares registrados en este ' + (b.tipo === 'sector' ? 'sector' : 'barrio') + '.</p></div>';
     } else if (!visibles.length) {
-      body = '<div class="nb-empty small"><p>No hay lugares de esta categoría en el barrio.</p></div>';
+      body = '<div class="nb-empty small"><p>No hay lugares de esta categoría en este ' + (b.tipo === 'sector' ? 'sector' : 'barrio') + '.</p></div>';
     } else {
       body = '<div class="nb-places">' + visibles.map(renderLugar).join('') + '</div>';
     }
 
     box.innerHTML =
-      '<div class="nb-detail-head">' +
+      '<div class="nb-detail-head' + (b.tipo === 'sector' ? ' is-sector' : '') + '">' +
         '<div><h4>' + esc(b.nombre) + '</h4><code class="nb-id">' + esc(b.id) + '</code>' +
           (b.codigo ? ' <span class="nb-codigo">Código oficial ' + esc(b.codigo) + '</span>' : '') +
           (b.tipo === 'sector' ? ' <small class="nb-tag">Sector</small>' : '') + '</div>' +
