@@ -88,11 +88,11 @@ async function iniciarMapa(datos: GeoJSON.FeatureCollection) {
   if (sel) seleccionar(sel, { volar: true });
 }
 
-// Tabla: clic en fila o enlace selecciona el barrio sin recargar.
+// Tabla: clic en la fila selecciona el barrio sin recargar; el enlace del nombre abre su página.
 $('#tabla-barrios')?.querySelector('tbody')?.addEventListener('click', (e) => {
+  if ((e.target as HTMLElement).closest('a')) return;
   const tr = (e.target as HTMLElement).closest('tr') as HTMLElement | null;
   if (!tr?.dataset.codigo) return;
-  e.preventDefault();
   seleccionar(tr.dataset.codigo, { foco: true, volar: true });
 });
 
@@ -110,16 +110,11 @@ $<HTMLInputElement>('#filtro')?.addEventListener('input', (e) => {
   if (sin) sin.hidden = visibles > 0;
 });
 
-// Volver al resumen y filtros de lugares
+// Volver al resumen
 document.addEventListener('click', (e) => {
   const t = e.target as HTMLElement;
   if (t.closest('[data-volver]')) { seleccionar('', { foco: true, volar: true }); return; }
-  const chip = t.closest('.chip') as HTMLButtonElement | null;
-  if (chip) {
-    const caja = chip.closest('[data-detalle]')!;
-    caja.querySelectorAll('.chip').forEach((c) => c.setAttribute('aria-pressed', String(c === chip)));
-    caja.querySelectorAll<HTMLElement>('.lugares li').forEach((li) => { li.hidden = !!chip.dataset.cat && li.dataset.cat !== chip.dataset.cat; });
-  }
+
 });
 
 // Cambiar de comuna

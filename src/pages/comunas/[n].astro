@@ -1,6 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import Demografia from '../../components/Demografia.astro';
+import Lugares from '../../components/Lugares.astro';
 import {
   COMUNAS, DATOS, NOMBRE_ESTRATO, miles, decimal, areaComuna, densidad, puesto, pad2, type Comuna
 } from '../../lib/datos';
@@ -13,7 +14,6 @@ const { c } = Astro.props as { c: Comuna };
 const area = areaComuna(c);
 const barrios = c.barrios.filter((b) => b.tipo === 'barrio');
 const sectores = c.barrios.filter((b) => b.tipo === 'sector');
-const categorias = new Map(DATOS.categorias.map((k) => [k.id, k]));
 const totalLugares = c.barrios.reduce((t, b) => t + (b.lugares?.length || 0), 0);
 const geo = `/data/geo/comuna_${pad2(c.numero)}.geojson`;
 const tiposBarrio = Object.fromEntries(c.barrios.map((b) => [b.codigo, b.tipo]));
@@ -62,8 +62,6 @@ const tiposBarrio = Object.fromEntries(c.barrios.map((b) => [b.codigo, b.tipo]))
 
       {c.barrios.map((b) => {
         const lugares = b.lugares || [];
-        const conteo = new Map<string, number>();
-        lugares.forEach((l) => conteo.set(l.categoria, (conteo.get(l.categoria) || 0) + 1));
         const tipo = b.tipo === 'sector' ? 'sector' : 'barrio';
         return (
           <div data-detalle={b.codigo} hidden>
@@ -76,37 +74,14 @@ const tiposBarrio = Object.fromEntries(c.barrios.map((b) => [b.codigo, b.tipo]))
                 {b.tipo === 'sector' && <span class="tag sector">Sector</span>}
               </p>
               <div class="det-actions">
+                <a class="btn primary" href={`/barrios/${b.codigo}/`}>Página del {tipo}</a>
                 {b.plano_oficial && <a class="btn" href={b.plano_oficial} target="_blank" rel="noopener">Plano oficial (PDF)</a>}
                 <button class="btn" type="button" data-volver>Volver al resumen</button>
               </div>
             </div>
             <Demografia d={b.demografia} areaM2={b.area_m2 || 0} />
             <div class="block">
-              <h3>Lugares de interés</h3>
-              {lugares.length ? (
-                <>
-                  <div class="chips" role="group" aria-label="Filtrar lugares por categoría">
-                    <button type="button" class="chip" aria-pressed="true" data-cat="">Todas <span>{lugares.length}</span></button>
-                    {[...conteo].map(([id, n]) => <button type="button" class="chip" aria-pressed="false" data-cat={id}>{categorias.get(id)?.nombre ?? id} <span>{n}</span></button>)}
-                  </div>
-                  <ul class="lugares">
-                    {lugares.map((l) => (
-                      <li data-cat={l.categoria}>
-                        <div class="l-top"><strong>{l.nombre}</strong><span class="mono">{l.id}</span></div>
-                        <div class="l-cat">{categorias.get(l.categoria)?.nombre ?? l.categoria}</div>
-                        <div class="l-meta">
-                          {l.direccion && <span>{l.direccion}</span>}
-                          {l.telefono && <span>{l.telefono}</span>}
-                          {l.horario && <span>{l.horario}</span>}
-                          {l.lat != null && l.lng != null && <a href={`https://www.openstreetmap.org/?mlat=${l.lat}&mlon=${l.lng}#map=18/${l.lat}/${l.lng}`} target="_blank" rel="noopener">Ver en OpenStreetMap</a>}
-                        </div>
-                      </li>
-                    ))}
-                  </ul>
-                </>
-              ) : (
-                <p class="nodata">Aún no hay lugares registrados en este {tipo}.</p>
-              )}
+              <Lugares lugares={lugares} tipo={tipo} />
             </div>
           </div>
         );
@@ -136,7 +111,7 @@ const tiposBarrio = Object.fromEntries(c.barrios.map((b) => [b.codigo, b.tipo]))
               return (
                 <tr data-codigo={b.codigo} data-k={`${b.nombre} ${b.codigo}`.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '')}>
                   <td class="mono">{b.codigo}</td>
-                  <td><a href={`?barrio=${b.codigo}`}>{b.nombre}</a> {b.tipo === 'sector' && <span class="tag sector">Sector</span>}</td>
+                  <td><a href={`/barrios/${b.codigo}/`}>{b.nombre}</a> {b.tipo === 'sector' && <span class="tag sector">Sector</span>}</td>
                   <td class="r num">{d?.poblacion ? miles(d.poblacion) : '—'}</td>
                   <td class="r num">{d?.poblacion && b.area_m2 ? miles(densidad(d.poblacion, b.area_m2)) : '—'}</td>
                   <td>{ep ? <span class="estr"><i class={`e${ep}`}></i>{ep} {NOMBRE_ESTRATO[ep]}</span> : '—'}</td>
@@ -180,15 +155,6 @@ const tiposBarrio = Object.fromEntries(c.barrios.map((b) => [b.codigo, b.tipo]))
   .det-h p { margin: 0; color: var(--muted); font-size: 14px; }
   .ids { display: flex; flex-wrap: wrap; gap: 4px 14px; align-items: center; }
   .det-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
-  .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
-  .chip { border: 1px solid var(--line); background: var(--surface); color: var(--fg); border-radius: 999px; padding: 4px 12px; font: inherit; font-size: 13px; cursor: pointer; min-height: 32px; }
-  .chip[aria-pressed='true'] { background: var(--accent); color: var(--accent-fg); border-color: var(--accent); }
-  .chip span { opacity: .75; margin-left: 2px; }
-  .lugares { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
-  .lugares li { border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; }
-  .l-top { display: flex; justify-content: space-between; gap: 8px; }
-  .l-cat { font-size: 13px; color: var(--muted); }
-  .l-meta { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 13px; margin-top: 4px; }
   .section { padding-block: 0 8px; }
   .filtro input { height: 40px; width: min(320px, 100%); border: 1px solid var(--line); border-radius: 8px; background: var(--bg); color: var(--fg); font: inherit; font-size: 14px; padding: 0 12px; }
   .filtro { flex: 0 1 320px; }
