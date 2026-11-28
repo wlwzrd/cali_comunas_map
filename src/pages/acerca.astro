@@ -1,0 +1,39 @@
+---
+import Documento from '../components/Documento.astro';
+import { DATOS, fecha } from '../lib/datos';
+const fb = DATOS.fuente_barrios;
+const fp = DATOS.fuente_demografia.poblacion;
+const fe = DATOS.fuente_demografia.estrato;
+---
+<Documento title="Acerca de Cali en Datos" description="Quién hace Cali en Datos, para qué sirve, de dónde salen sus datos y cómo contactarnos.">
+  <p>Cali en Datos reúne en un solo lugar la información pública sobre las 22 comunas y los 342 barrios y sectores de Santiago de Cali: cuánta gente vive en cada uno, qué tan densos son, cuál es su estrato y cuáles son sus límites oficiales. Cada cifra muestra de dónde viene y con qué fecha.</p>
+
+  <h2>Para qué sirve</h2>
+  <ul>
+    <li>Para que cualquier persona entienda cómo es su barrio y lo compare con su comuna y con la ciudad.</li>
+    <li>Para periodistas, investigadores, organizaciones y servidores públicos que necesitan datos territoriales de Cali con su fuente.</li>
+    <li>Para reutilizar los datos: todo se puede descargar en formatos abiertos (JSON y GeoJSON).</li>
+  </ul>
+
+  <h2>Quién lo hace</h2>
+  <p>Cali en Datos es un proyecto cívico independiente de <strong>Julieta Labs Co</strong>. <strong>No es un sitio oficial</strong> de la Alcaldía de Santiago de Cali ni del DANE, y no tiene relación con esas entidades más allá de usar los datos que publican.</p>
+
+  <h2>De dónde salen los datos</h2>
+  <ul>
+    <li><strong>Límites de barrios y comunas:</strong> <a href={fb.url} target="_blank" rel="noopener">IDESC, Alcaldía de Santiago de Cali</a>, {fb.normativa}, corte del {fecha(fb.actualizado)}. Las comunas se dibujan uniendo sus barrios.</li>
+    <li><strong>Población, hogares, viviendas, sexo y edad:</strong> <a href={fp.url} target="_blank" rel="noopener">DANE, Censo Nacional de Población y Vivienda {fp.anio}</a>. {fp.metodo}</li>
+    <li><strong>Estrato socioeconómico:</strong> <a href={fe.url} target="_blank" rel="noopener">IDESC, estratificación socioeconómica</a>, corte del {fecha(fe.actualizado)}. {fe.metodo}</li>
+    <li><strong>Mapa base:</strong> <a href="https://openfreemap.org" target="_blank" rel="noopener">OpenFreeMap</a>, con datos de <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>.</li>
+  </ul>
+  <p>Los datos procesados, las fuentes originales y los programas que los generan están en el <a href="https://github.com/wlwzrd/cali_comunas_map" target="_blank" rel="noopener">repositorio público del proyecto</a>.</p>
+
+  <h2>Limitaciones</h2>
+  <ul>
+    <li>La población es la del Censo 2018: no incluye el crecimiento posterior.</li>
+    <li>La asignación de manzanas y predios a barrios se hace por ubicación, por lo que puede haber pequeñas diferencias con cifras oficiales por barrio.</li>
+    <li>Solo se incluye la zona urbana (comunas 1 a 22); los corregimientos no están.</li>
+  </ul>
+
+  <h2>Contacto</h2>
+  <p class="nota">¿Encontraste un error en los datos o tienes una sugerencia? Escríbenos a <strong>julieta.labs.co@gmail.com</strong> o abre un reporte en <a href="https://github.com/wlwzrd/cali_comunas_map/issues" target="_blank" rel="noopener">GitHub</a>.</p>
+</Documento>

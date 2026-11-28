@@ -30,6 +30,7 @@ const actualizado = fecha(DATOS.fuente_barrios.actualizado);
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <link rel="canonical" href={new URL(Astro.url.pathname, Astro.site)} />
+  <link rel="sitemap" href="/sitemap.xml" />
   <script is:inline>
     try { var t = localStorage.getItem('cali-tema'); if (t === 'dark' || t === 'light') document.documentElement.dataset.theme = t; } catch (e) {}
   </script>
@@ -65,12 +66,18 @@ const actualizado = fecha(DATOS.fuente_barrios.actualizado);
     <div class="wrap">
       <div>
         <strong>Cali en Datos</strong>
-        <p>Proyecto cívico abierto. No es un sitio oficial de la Alcaldía de Santiago de Cali.</p>
+        <p>Proyecto cívico de Julieta Labs Co. No es un sitio oficial de la Alcaldía de Santiago de Cali.</p>
       </div>
       <div>
         <p>Datos: <a href={DATOS.fuente_barrios.url} target="_blank" rel="noopener">IDESC</a> y <a href={DATOS.fuente_demografia.poblacion.url} target="_blank" rel="noopener">DANE</a>. Límites actualizados el {actualizado}.</p>
         <p><a href="/data/cali.json">Descargar datos (JSON)</a> · <a href="https://github.com/wlwzrd/cali_comunas_map" target="_blank" rel="noopener">Código en GitHub</a></p>
       </div>
+      <nav aria-label="Información del sitio" class="legal">
+        <a href="/acerca/">Acerca de</a>
+        <a href="/accesibilidad/">Accesibilidad</a>
+        <a href="/privacidad/">Privacidad</a>
+        <a href="/terminos/">Términos de uso</a>
+      </nav>
     </div>
   </footer>
 
@@ -106,4 +113,6 @@ const actualizado = fecha(DATOS.fuente_barrios.actualizado);
   footer.site .wrap { padding-block: 20px; display: flex; gap: 8px 32px; flex-wrap: wrap; justify-content: space-between; }
   footer.site p { margin: 4px 0 0; }
   footer.site strong { color: var(--fg); }
+  footer.site .legal { display: flex; flex-wrap: wrap; gap: 4px 16px; flex-basis: 100%; padding-top: 12px; border-top: 1px solid var(--line); }
+  footer.site .legal a { padding-block: 4px; }
 </style>

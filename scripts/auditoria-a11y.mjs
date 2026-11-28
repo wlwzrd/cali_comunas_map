@@ -8,7 +8,7 @@ import { createRequire } from 'node:module';
 const require = createRequire(import.meta.url);
 const axe = await readFile(require.resolve('axe-core/axe.min.js'), 'utf8');
 const BASE = process.env.BASE || 'http://localhost:4321';
-const PAGINAS = ['/', '/#comuna-6', '/comunas/17/', '/comunas/17/?barrio=1710', '/comunas/1/', '/barrios/1710/', '/barrios/0101/', '/barrios/0711/'];
+const PAGINAS = ['/acerca/', '/privacidad/', '/terminos/', '/accesibilidad/', '/', '/#comuna-6', '/comunas/17/', '/comunas/17/?barrio=1710', '/comunas/1/', '/barrios/1710/', '/barrios/0101/', '/barrios/0711/'];
 const TEMAS = ['light', 'dark'];
 
 const browser = await chromium.launch();
