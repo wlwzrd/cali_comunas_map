@@ -1,0 +1,221 @@
+{
+  "version": 1,
+  "ciudad": "Santiago de Cali",
+  "categorias": [
+    {
+      "id": "supermercado",
+      "nombre": "Supermercados",
+      "icono": "shopping_cart"
+    },
+    {
+      "id": "farmacia",
+      "nombre": "Farmacias",
+      "icono": "local_pharmacy"
+    },
+    {
+      "id": "parqueadero",
+      "nombre": "Parqueaderos",
+      "icono": "local_parking"
+    },
+    {
+      "id": "hospital",
+      "nombre": "Hospitales",
+      "icono": "local_hospital"
+    },
+    {
+      "id": "veterinaria",
+      "nombre": "Veterinarias",
+      "icono": "pets"
+    },
+    {
+      "id": "tienda_barrio",
+      "nombre": "Tiendas de barrio",
+      "icono": "store"
+    },
+    {
+      "id": "local_comercial",
+      "nombre": "Locales comerciales",
+      "icono": "storefront"
+    },
+    {
+      "id": "comida",
+      "nombre": "Locales de comida",
+      "icono": "restaurant"
+    }
+  ],
+  "comunas": [
+    {
+      "id": "C01",
+      "numero": 1,
+      "nombre": "Comuna 1",
+      "barrios": []
+    },
+    {
+      "id": "C02",
+      "numero": 2,
+      "nombre": "Comuna 2",
+      "barrios": []
+    },
+    {
+      "id": "C03",
+      "numero": 3,
+      "nombre": "Comuna 3",
+      "barrios": []
+    },
+    {
+      "id": "C04",
+      "numero": 4,
+      "nombre": "Comuna 4",
+      "barrios": []
+    },
+    {
+      "id": "C05",
+      "numero": 5,
+      "nombre": "Comuna 5",
+      "barrios": []
+    },
+    {
+      "id": "C06",
+      "numero": 6,
+      "nombre": "Comuna 6",
+      "barrios": []
+    },
+    {
+      "id": "C07",
+      "numero": 7,
+      "nombre": "Comuna 7",
+      "barrios": []
+    },
+    {
+      "id": "C08",
+      "numero": 8,
+      "nombre": "Comuna 8",
+      "barrios": []
+    },
+    {
+      "id": "C09",
+      "numero": 9,
+      "nombre": "Comuna 9",
+      "barrios": []
+    },
+    {
+      "id": "C10",
+      "numero": 10,
+      "nombre": "Comuna 10",
+      "barrios": []
+    },
+    {
+      "id": "C11",
+      "numero": 11,
+      "nombre": "Comuna 11",
+      "barrios": []
+    },
+    {
+      "id": "C12",
+      "numero": 12,
+      "nombre": "Comuna 12",
+      "barrios": []
+    },
+    {
+      "id": "C13",
+      "numero": 13,
+      "nombre": "Comuna 13",
+      "barrios": []
+    },
+    {
+      "id": "C14",
+      "numero": 14,
+      "nombre": "Comuna 14",
+      "barrios": []
+    },
+    {
+      "id": "C15",
+      "numero": 15,
+      "nombre": "Comuna 15",
+      "barrios": []
+    },
+    {
+      "id": "C16",
+      "numero": 16,
+      "nombre": "Comuna 16",
+      "barrios": []
+    },
+    {
+      "id": "C17",
+      "numero": 17,
+      "nombre": "Comuna 17",
+      "barrios": [
+        {
+          "id": "C17-B01",
+          "nombre": "La Playa",
+          "lugares": []
+        },
+        {
+          "id": "C17-B02",
+          "nombre": "El Limonar",
+          "lugares": []
+        },
+        {
+          "id": "C17-B03",
+          "nombre": "Primero de Mayo",
+          "lugares": []
+        },
+        {
+          "id": "C17-B04",
+          "nombre": "Ciudadela Comfandi",
+          "lugares": []
+        },
+        {
+          "id": "C17-B05",
+          "nombre": "El Caney",
+          "lugares": []
+        },
+        {
+          "id": "C17-B06",
+          "nombre": "Valle del Lili",
+          "lugares": []
+        },
+        {
+          "id": "C17-B07",
+          "nombre": "La Hacienda",
+          "lugares": []
+        },
+        {
+          "id": "C17-B08",
+          "nombre": "El Ingenio",
+          "lugares": []
+        }
+      ]
+    },
+    {
+      "id": "C18",
+      "numero": 18,
+      "nombre": "Comuna 18",
+      "barrios": []
+    },
+    {
+      "id": "C19",
+      "numero": 19,
+      "nombre": "Comuna 19",
+      "barrios": []
+    },
+    {
+      "id": "C20",
+      "numero": 20,
+      "nombre": "Comuna 20",
+      "barrios": []
+    },
+    {
+      "id": "C21",
+      "numero": 21,
+      "nombre": "Comuna 21",
+      "barrios": []
+    },
+    {
+      "id": "C22",
+      "numero": 22,
+      "nombre": "Comuna 22",
+      "barrios": []
+    }
+  ]
+}

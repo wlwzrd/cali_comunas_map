@@ -1011,8 +1011,15 @@ Rio.push(path_ad,Rivera);
 
 
 // Adding mouse events
-for (var i = 0, len = zones.length; i <= len; i++) {
+function comunaNumber(el) {
+    var key = el.data('name') || el.data('id') || '';
+    return parseInt(String(key).replace('Comuna', ''), 10);
+}
+
+for (var i = 0, len = zones.length; i < len; i++) {
     var el = zones[i];
+    el.attr({ title: 'Comuna ' + comunaNumber(el) });
+
     el.mouseover(function(e){
         this.attr({
             cursor: 'pointer',
@@ -1027,12 +1034,11 @@ for (var i = 0, len = zones.length; i <= len; i++) {
     });
 
     el.click(function() {
+        var numero = comunaNumber(this);
         this.animate({
             fill: 'green'
         }, 800);
-        window.location= this.data("id")
+        window.location = 'neighborhoods.html?comuna=' + numero;
     });
-    
-
 }
 //azul #003366

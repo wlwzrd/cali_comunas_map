@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1.0"/>
-  <title>Santiago de Cali</title>
+  <title>Barrios | Santiago de Cali</title>
 
   <!-- CSS  -->
   <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
@@ -12,90 +12,75 @@
 </head>
 <body>
   <nav class="blue darken-3" role="navigation">
-    <div class="nav-wrapper container"><a id="logo-container" href="#" class="brand-logo">Comunas de Santiago de Cali</a>
+    <div class="nav-wrapper container"><a id="logo-container" href="index.html" class="brand-logo">Comunas de Santiago de Cali</a>
       <ul class="right hide-on-med-and-down">
-        <li><a href="index.html">Cali</a></li>
+        <li><a href="index.html">Mapa</a></li>
       </ul>
 
       <ul id="nav-mobile" class="side-nav">
-        <li><a href="index.html">Cali</a></li>
+        <li><a href="index.html">Mapa</a></li>
       </ul>
       <a href="#" data-activates="nav-mobile" class="button-collapse"><i class="material-icons">menu</i></a>
     </div>
   </nav>
 
-  <div class="section" id="index-banner">
-    <div class="container">
-      <h3 class="header center red-text">Selecciona una barrio</h3>
-
-      <div class="row">
-        <div class="col s12 m4 l3">
-          <div class="card-panel orange lighten-2">
-            <h3 class="white-text">La Playa</h3>
-            <span class="white-text">17</span>
-          </div>
-        </div>
-        <div class="col s12 m4 l3 ">
-          <div class="card-panel orange lighten-2">
-            <h3 class="white-text">El Limonar</h3>
-            <span class="white-text">17</span>
-          </div>
-        </div>
-        <div class="col s12 m4 l3">
-          <div class="card-panel orange lighten-2">
-            <h3 class="white-text">Primero de Mayo</h3>
-            <span class="white-text">17</span>
-          </div>
-        </div>
-        <div class="col s12 m4 l3">
-          <div class="card-panel orange lighten-2">
-            <h3 class="white-text">Ciudadela Comfandi</h3>
-            <span class="white-text">17</span>
-          </div>
-        </div>
+  <main class="container nb-main">
+    <!-- Encabezado de la comuna -->
+    <section class="nb-header">
+      <div class="nb-breadcrumb">
+        <a href="index.html">Cali</a>
+        <i class="material-icons">chevron_right</i>
+        <span id="crumb-comuna">Comuna</span>
+        <span id="crumb-barrio-wrap" class="hide">
+          <i class="material-icons">chevron_right</i>
+          <span id="crumb-barrio"></span>
+        </span>
       </div>
-      <!---->
-      <div class="row">
-        <div class="col s12 m4 l3">
-          <div class="card-panel orange lighten-2">
-            <h3 class="white-text">El Caney</h3>
-            <span class="white-text">17</span>
-          </div>
-        </div>
-        <div class="col s12 m4 l3 ">
-          <div class="card-panel orange lighten-2">
-            <h3 class="white-text">Valle del Lili</h3>
-            <span class="white-text">17</span>
-          </div>
-        </div>
-        <div class="col s12 m4 l3">
-          <div class="card-panel orange lighten-2">
-            <h3 class="white-text">La Hacienda</h3>
-            <span class="white-text">17</span>
-          </div>
-        </div>
-        <div class="col s12 m4 l3">
-          <div class="card-panel orange lighten-2">
-            <h3 class="white-text">El Ingenio</h3>
-            <span class="white-text">17</span>
-          </div>
-        </div>
+      <div class="nb-title-row">
+        <h3 id="comuna-title" class="nb-title">Cargando…</h3>
+        <label class="nb-select-label" for="comuna-select">Cambiar comuna
+          <select id="comuna-select" class="browser-default"></select>
+        </label>
       </div>
-      <!---->
+      <div class="nb-stats" id="comuna-stats"></div>
+    </section>
 
+    <div id="error-box" class="card-panel red lighten-4 red-text text-darken-4 hide"></div>
 
+    <div class="row nb-layout">
+      <!-- Lista de barrios -->
+      <aside class="col s12 m5 l4">
+        <div class="nb-panel">
+          <div class="nb-panel-head">
+            <h5>Barrios</h5>
+            <div class="nb-search">
+              <i class="material-icons">search</i>
+              <input id="barrio-search" type="search" placeholder="Buscar barrio" autocomplete="off">
+            </div>
+          </div>
+          <ul id="barrio-list" class="nb-barrio-list"></ul>
+        </div>
+      </aside>
+
+      <!-- Detalle del barrio -->
+      <section class="col s12 m7 l8">
+        <div class="nb-panel" id="detail">
+          <div class="nb-empty">
+            <i class="material-icons">place</i>
+            <p>Selecciona un barrio para ver sus lugares de interés.</p>
+          </div>
+        </div>
+      </section>
     </div>
-  </div>
-    
+  </main>
+
   <footer class="page-footer green darken-1">
     <div class="container">
       <div class="row">
         <div class="col l6 s12">
           <h5 class="white-text">Comunas</h5>
-          <p class="grey-text text-lighten-4">Mostrar los diferentes centros comerciales, centros médicos, zonas deportivas, parques, iglesias, restaurantes y demás sitios de interes de la comuna 17</p>
+          <p class="grey-text text-lighten-4">Supermercados, farmacias, parqueaderos, hospitales, veterinarias, tiendas de barrio, locales comerciales y de comida de cada barrio de Cali.</p>
         </div>
-        
-        
       </div>
     </div>
     <div class="footer-copyright">
@@ -105,11 +90,11 @@
     </div>
   </footer>
 
-
   <!--  Scripts-->
   <script src="https://code.jquery.com/jquery-2.1.1.min.js"></script>
   <script src="js/materialize.js"></script>
   <script src="js/init.js"></script>
+  <script src="js/neighborhoods.js"></script>
 
   </body>
 </html>
