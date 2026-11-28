@@ -5,7 +5,8 @@
     "nombre": "IDESC - Alcaldía de Santiago de Cali, capa dapm:pdt_dpa_barrios_sectores",
     "normativa": "Decreto 0636 de 2026",
     "actualizado": "2026-07-24",
-    "url": "https://datos.cali.gov.co/dataset/servicio-wms-barrios-de-cali"
+    "url": "https://datos.cali.gov.co/dataset/servicio-wms-barrios-de-cali",
+    "plano_oficial": "https://idesc.cali.gov.co/download/divipola/<codigo>.pdf"
   },
   "categorias": [
     {
@@ -60,6 +61,8 @@
           "codigo": "0101",
           "nombre": "Terrón Colorado",
           "tipo": "barrio",
+          "area_m2": 1072105,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0101.pdf",
           "lugares": []
         },
         {
@@ -67,6 +70,8 @@
           "codigo": "0102",
           "nombre": "Vista Hermosa",
           "tipo": "barrio",
+          "area_m2": 421542,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0102.pdf",
           "lugares": []
         },
         {
@@ -74,6 +79,8 @@
           "codigo": "0103",
           "nombre": "Patio Bonito",
           "tipo": "barrio",
+          "area_m2": 174105,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0103.pdf",
           "lugares": []
         },
         {
@@ -81,6 +88,8 @@
           "codigo": "0104",
           "nombre": "Aguacatal",
           "tipo": "barrio",
+          "area_m2": 1273634,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0104.pdf",
           "lugares": []
         }
       ]
@@ -95,6 +104,8 @@
           "codigo": "0201",
           "nombre": "Santa Rita",
           "tipo": "barrio",
+          "area_m2": 177509,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0201.pdf",
           "lugares": []
         },
         {
@@ -102,6 +113,8 @@
           "codigo": "0202",
           "nombre": "Santa Teresita",
           "tipo": "barrio",
+          "area_m2": 275622,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0202.pdf",
           "lugares": []
         },
         {
@@ -109,6 +122,8 @@
           "codigo": "0203",
           "nombre": "Arboledas",
           "tipo": "barrio",
+          "area_m2": 396365,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0203.pdf",
           "lugares": []
         },
         {
@@ -116,6 +131,8 @@
           "codigo": "0204",
           "nombre": "Normandía",
           "tipo": "barrio",
+          "area_m2": 296604,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0204.pdf",
           "lugares": []
         },
         {
@@ -123,6 +140,8 @@
           "codigo": "0205",
           "nombre": "Juanambú",
           "tipo": "barrio",
+          "area_m2": 216387,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0205.pdf",
           "lugares": []
         },
         {
@@ -130,6 +149,8 @@
           "codigo": "0206",
           "nombre": "Centenario",
           "tipo": "barrio",
+          "area_m2": 213702,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0206.pdf",
           "lugares": []
         },
         {
@@ -137,6 +158,8 @@
           "codigo": "0207",
           "nombre": "Granada",
           "tipo": "barrio",
+          "area_m2": 469232,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0207.pdf",
           "lugares": []
         },
         {
@@ -144,6 +167,8 @@
           "codigo": "0208",
           "nombre": "Versalles",
           "tipo": "barrio",
+          "area_m2": 218169,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0208.pdf",
           "lugares": []
         },
         {
@@ -151,6 +176,8 @@
           "codigo": "0209",
           "nombre": "San Vicente",
           "tipo": "barrio",
+          "area_m2": 808626,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0209.pdf",
           "lugares": []
         },
         {
@@ -158,6 +185,8 @@
           "codigo": "0210",
           "nombre": "Santa Mónica",
           "tipo": "barrio",
+          "area_m2": 722119,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0210.pdf",
           "lugares": []
         },
         {
@@ -165,6 +194,8 @@
           "codigo": "0211",
           "nombre": "Prados del Norte",
           "tipo": "barrio",
+          "area_m2": 958241,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0211.pdf",
           "lugares": []
         },
         {
@@ -172,6 +203,8 @@
           "codigo": "0212",
           "nombre": "La Flora",
           "tipo": "barrio",
+          "area_m2": 730796,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0212.pdf",
           "lugares": []
         },
         {
@@ -179,6 +212,8 @@
           "codigo": "0213",
           "nombre": "La Campiña",
           "tipo": "barrio",
+          "area_m2": 139069,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0213.pdf",
           "lugares": []
         },
         {
@@ -186,6 +221,8 @@
           "codigo": "0214",
           "nombre": "La Paz",
           "tipo": "barrio",
+          "area_m2": 61151,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0214.pdf",
           "lugares": []
         },
         {
@@ -193,6 +230,8 @@
           "codigo": "0215",
           "nombre": "El Bosque",
           "tipo": "barrio",
+          "area_m2": 402179,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0215.pdf",
           "lugares": []
         },
         {
@@ -200,6 +239,8 @@
           "codigo": "0216",
           "nombre": "Menga",
           "tipo": "barrio",
+          "area_m2": 510671,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0216.pdf",
           "lugares": []
         },
         {
@@ -207,6 +248,8 @@
           "codigo": "0217",
           "nombre": "Ciudad Los Álamos",
           "tipo": "barrio",
+          "area_m2": 732937,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0217.pdf",
           "lugares": []
         },
         {
@@ -214,6 +257,8 @@
           "codigo": "0218",
           "nombre": "Chipichape",
           "tipo": "barrio",
+          "area_m2": 307112,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0218.pdf",
           "lugares": []
         },
         {
@@ -221,6 +266,8 @@
           "codigo": "0219",
           "nombre": "Brisas de los Álamos",
           "tipo": "barrio",
+          "area_m2": 620681,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0219.pdf",
           "lugares": []
         },
         {
@@ -228,6 +275,8 @@
           "codigo": "0220",
           "nombre": "Urbanización La Merced",
           "tipo": "barrio",
+          "area_m2": 363498,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0220.pdf",
           "lugares": []
         },
         {
@@ -235,6 +284,8 @@
           "codigo": "0221",
           "nombre": "Vipasa",
           "tipo": "barrio",
+          "area_m2": 852195,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0221.pdf",
           "lugares": []
         },
         {
@@ -242,6 +293,8 @@
           "codigo": "0222",
           "nombre": "Urbanización La Flora",
           "tipo": "barrio",
+          "area_m2": 764278,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0222.pdf",
           "lugares": []
         },
         {
@@ -249,6 +302,8 @@
           "codigo": "0223",
           "nombre": "Sector Altos de Menga",
           "tipo": "sector",
+          "area_m2": 178433,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0223.pdf",
           "lugares": []
         },
         {
@@ -256,6 +311,8 @@
           "codigo": "0224",
           "nombre": "Alto Normandía",
           "tipo": "barrio",
+          "area_m2": 60094,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0224.pdf",
           "lugares": []
         },
         {
@@ -263,6 +320,8 @@
           "codigo": "0225",
           "nombre": "Senderos de La Flora",
           "tipo": "barrio",
+          "area_m2": 383903,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0225.pdf",
           "lugares": []
         }
       ]
@@ -277,6 +336,8 @@
           "codigo": "0301",
           "nombre": "El Nacional",
           "tipo": "barrio",
+          "area_m2": 62593,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0301.pdf",
           "lugares": []
         },
         {
@@ -284,6 +345,8 @@
           "codigo": "0302",
           "nombre": "El Peñón",
           "tipo": "barrio",
+          "area_m2": 165101,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0302.pdf",
           "lugares": []
         },
         {
@@ -291,6 +354,8 @@
           "codigo": "0303",
           "nombre": "San Antonio",
           "tipo": "barrio",
+          "area_m2": 460286,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0303.pdf",
           "lugares": []
         },
         {
@@ -298,6 +363,8 @@
           "codigo": "0304",
           "nombre": "San Cayetano",
           "tipo": "barrio",
+          "area_m2": 227483,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0304.pdf",
           "lugares": []
         },
         {
@@ -305,6 +372,8 @@
           "codigo": "0305",
           "nombre": "Los Libertadores",
           "tipo": "barrio",
+          "area_m2": 186621,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0305.pdf",
           "lugares": []
         },
         {
@@ -312,6 +381,8 @@
           "codigo": "0306",
           "nombre": "San Juan Bosco",
           "tipo": "barrio",
+          "area_m2": 296396,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0306.pdf",
           "lugares": []
         },
         {
@@ -319,6 +390,8 @@
           "codigo": "0307",
           "nombre": "Santa Rosa",
           "tipo": "barrio",
+          "area_m2": 189782,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0307.pdf",
           "lugares": []
         },
         {
@@ -326,6 +399,8 @@
           "codigo": "0308",
           "nombre": "La Merced",
           "tipo": "barrio",
+          "area_m2": 172637,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0308.pdf",
           "lugares": []
         },
         {
@@ -333,6 +408,8 @@
           "codigo": "0309",
           "nombre": "San Pascual",
           "tipo": "barrio",
+          "area_m2": 133398,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0309.pdf",
           "lugares": []
         },
         {
@@ -340,6 +417,8 @@
           "codigo": "0310",
           "nombre": "Ciudad Paraíso",
           "tipo": "barrio",
+          "area_m2": 197254,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0310.pdf",
           "lugares": []
         },
         {
@@ -347,6 +426,8 @@
           "codigo": "0311",
           "nombre": "San Pedro",
           "tipo": "barrio",
+          "area_m2": 370368,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0311.pdf",
           "lugares": []
         },
         {
@@ -354,6 +435,8 @@
           "codigo": "0312",
           "nombre": "San Nicolás",
           "tipo": "barrio",
+          "area_m2": 858315,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0312.pdf",
           "lugares": []
         },
         {
@@ -361,6 +444,8 @@
           "codigo": "0313",
           "nombre": "El Manantial",
           "tipo": "barrio",
+          "area_m2": 137093,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0313.pdf",
           "lugares": []
         },
         {
@@ -368,6 +453,8 @@
           "codigo": "0314",
           "nombre": "El Piloto",
           "tipo": "barrio",
+          "area_m2": 148988,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0314.pdf",
           "lugares": []
         },
         {
@@ -375,6 +462,8 @@
           "codigo": "0315",
           "nombre": "Navarro - La Chanca",
           "tipo": "barrio",
+          "area_m2": 97942,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0315.pdf",
           "lugares": []
         }
       ]
@@ -389,6 +478,8 @@
           "codigo": "0401",
           "nombre": "Jorge Isaacs",
           "tipo": "barrio",
+          "area_m2": 275723,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0401.pdf",
           "lugares": []
         },
         {
@@ -396,6 +487,8 @@
           "codigo": "0402",
           "nombre": "Santander",
           "tipo": "barrio",
+          "area_m2": 338532,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0402.pdf",
           "lugares": []
         },
         {
@@ -403,6 +496,8 @@
           "codigo": "0403",
           "nombre": "Porvenir",
           "tipo": "barrio",
+          "area_m2": 292585,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0403.pdf",
           "lugares": []
         },
         {
@@ -410,6 +505,8 @@
           "codigo": "0404",
           "nombre": "Las Delicias",
           "tipo": "barrio",
+          "area_m2": 267327,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0404.pdf",
           "lugares": []
         },
         {
@@ -417,6 +514,8 @@
           "codigo": "0405",
           "nombre": "Manzanares",
           "tipo": "barrio",
+          "area_m2": 275037,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0405.pdf",
           "lugares": []
         },
         {
@@ -424,6 +523,8 @@
           "codigo": "0406",
           "nombre": "Salomia",
           "tipo": "barrio",
+          "area_m2": 473806,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0406.pdf",
           "lugares": []
         },
         {
@@ -431,6 +532,8 @@
           "codigo": "0407",
           "nombre": "Fátima",
           "tipo": "barrio",
+          "area_m2": 34397,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0407.pdf",
           "lugares": []
         },
         {
@@ -438,6 +541,8 @@
           "codigo": "0408",
           "nombre": "Sultana - Berlín - San Francisco",
           "tipo": "barrio",
+          "area_m2": 122895,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0408.pdf",
           "lugares": []
         },
         {
@@ -445,6 +550,8 @@
           "codigo": "0410",
           "nombre": "Popular",
           "tipo": "barrio",
+          "area_m2": 68598,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0410.pdf",
           "lugares": []
         },
         {
@@ -452,6 +559,8 @@
           "codigo": "0411",
           "nombre": "Ignacio Rengifo",
           "tipo": "barrio",
+          "area_m2": 75432,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0411.pdf",
           "lugares": []
         },
         {
@@ -459,6 +568,8 @@
           "codigo": "0412",
           "nombre": "Guillermo Valencia",
           "tipo": "barrio",
+          "area_m2": 153550,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0412.pdf",
           "lugares": []
         },
         {
@@ -466,6 +577,8 @@
           "codigo": "0413",
           "nombre": "La Isla",
           "tipo": "barrio",
+          "area_m2": 155255,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0413.pdf",
           "lugares": []
         },
         {
@@ -473,6 +586,8 @@
           "codigo": "0414",
           "nombre": "Marco Fidel Suárez",
           "tipo": "barrio",
+          "area_m2": 31795,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0414.pdf",
           "lugares": []
         },
         {
@@ -480,6 +595,8 @@
           "codigo": "0415",
           "nombre": "Evaristo García",
           "tipo": "barrio",
+          "area_m2": 132284,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0415.pdf",
           "lugares": []
         },
         {
@@ -487,6 +604,8 @@
           "codigo": "0416",
           "nombre": "La Esmeralda",
           "tipo": "barrio",
+          "area_m2": 191050,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0416.pdf",
           "lugares": []
         },
         {
@@ -494,6 +613,8 @@
           "codigo": "0417",
           "nombre": "Bolivariano",
           "tipo": "barrio",
+          "area_m2": 159531,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0417.pdf",
           "lugares": []
         },
         {
@@ -501,6 +622,8 @@
           "codigo": "0418",
           "nombre": "Olaya Herrera",
           "tipo": "barrio",
+          "area_m2": 203516,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0418.pdf",
           "lugares": []
         },
         {
@@ -508,6 +631,8 @@
           "codigo": "0419",
           "nombre": "Unidad Residencial Bueno Madrid",
           "tipo": "barrio",
+          "area_m2": 62045,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0419.pdf",
           "lugares": []
         },
         {
@@ -515,6 +640,8 @@
           "codigo": "0420",
           "nombre": "Flora Industrial",
           "tipo": "barrio",
+          "area_m2": 503484,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0420.pdf",
           "lugares": []
         },
         {
@@ -522,6 +649,8 @@
           "codigo": "0421",
           "nombre": "Calima",
           "tipo": "barrio",
+          "area_m2": 445431,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0421.pdf",
           "lugares": []
         },
         {
@@ -529,6 +658,8 @@
           "codigo": "0422",
           "nombre": "La Alianza",
           "tipo": "barrio",
+          "area_m2": 203517,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0422.pdf",
           "lugares": []
         },
         {
@@ -536,6 +667,8 @@
           "codigo": "0423",
           "nombre": "Sector Industria de Licores",
           "tipo": "sector",
+          "area_m2": 56877,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0423.pdf",
           "lugares": []
         }
       ]
@@ -550,6 +683,8 @@
           "codigo": "0501",
           "nombre": "El Sena",
           "tipo": "barrio",
+          "area_m2": 714647,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0501.pdf",
           "lugares": []
         },
         {
@@ -557,6 +692,8 @@
           "codigo": "0502",
           "nombre": "Los Andes",
           "tipo": "barrio",
+          "area_m2": 358875,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0502.pdf",
           "lugares": []
         },
         {
@@ -564,6 +701,8 @@
           "codigo": "0503",
           "nombre": "Los Guayacanes",
           "tipo": "barrio",
+          "area_m2": 450897,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0503.pdf",
           "lugares": []
         },
         {
@@ -571,6 +710,8 @@
           "codigo": "0504",
           "nombre": "Chiminangos Segunda Etapa",
           "tipo": "barrio",
+          "area_m2": 204183,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0504.pdf",
           "lugares": []
         },
         {
@@ -578,6 +719,8 @@
           "codigo": "0505",
           "nombre": "Chiminangos Primera Etapa",
           "tipo": "barrio",
+          "area_m2": 100747,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0505.pdf",
           "lugares": []
         },
         {
@@ -585,6 +728,8 @@
           "codigo": "0506",
           "nombre": "Metropolitano del Norte",
           "tipo": "barrio",
+          "area_m2": 372171,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0506.pdf",
           "lugares": []
         },
         {
@@ -592,6 +737,8 @@
           "codigo": "0507",
           "nombre": "Los Parques - Barranquilla",
           "tipo": "barrio",
+          "area_m2": 292402,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0507.pdf",
           "lugares": []
         },
         {
@@ -599,6 +746,8 @@
           "codigo": "0508",
           "nombre": "Villa del Sol",
           "tipo": "barrio",
+          "area_m2": 166272,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0508.pdf",
           "lugares": []
         },
         {
@@ -606,6 +755,8 @@
           "codigo": "0509",
           "nombre": "Paseo de Los Almendros",
           "tipo": "barrio",
+          "area_m2": 90312,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0509.pdf",
           "lugares": []
         },
         {
@@ -613,6 +764,8 @@
           "codigo": "0510",
           "nombre": "Los Andes B - La Riviera",
           "tipo": "barrio",
+          "area_m2": 218723,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0510.pdf",
           "lugares": []
         },
         {
@@ -620,6 +773,8 @@
           "codigo": "0511",
           "nombre": "Torres de Comfandi",
           "tipo": "barrio",
+          "area_m2": 443973,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0511.pdf",
           "lugares": []
         },
         {
@@ -627,6 +782,8 @@
           "codigo": "0512",
           "nombre": "Villa del Prado - El Guabito",
           "tipo": "barrio",
+          "area_m2": 786440,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0512.pdf",
           "lugares": []
         }
       ]
@@ -641,6 +798,8 @@
           "codigo": "0601",
           "nombre": "San Luis",
           "tipo": "barrio",
+          "area_m2": 445917,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0601.pdf",
           "lugares": []
         },
         {
@@ -648,6 +807,8 @@
           "codigo": "0602",
           "nombre": "Jorge Eliécer Gaitán",
           "tipo": "barrio",
+          "area_m2": 850817,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0602.pdf",
           "lugares": []
         },
         {
@@ -655,6 +816,8 @@
           "codigo": "0603",
           "nombre": "Paso del Comercio",
           "tipo": "barrio",
+          "area_m2": 395205,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0603.pdf",
           "lugares": []
         },
         {
@@ -662,6 +825,8 @@
           "codigo": "0604",
           "nombre": "Los Alcázares Primera Etapa",
           "tipo": "barrio",
+          "area_m2": 49129,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0604.pdf",
           "lugares": []
         },
         {
@@ -669,6 +834,8 @@
           "codigo": "0605",
           "nombre": "Petecuy Primera Etapa",
           "tipo": "barrio",
+          "area_m2": 243440,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0605.pdf",
           "lugares": []
         },
         {
@@ -676,6 +843,8 @@
           "codigo": "0606",
           "nombre": "Petecuy Segunda Etapa",
           "tipo": "barrio",
+          "area_m2": 262311,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0606.pdf",
           "lugares": []
         },
         {
@@ -683,6 +852,8 @@
           "codigo": "0607",
           "nombre": "La Rivera Primera Etapa",
           "tipo": "barrio",
+          "area_m2": 148321,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0607.pdf",
           "lugares": []
         },
         {
@@ -690,6 +861,8 @@
           "codigo": "0608",
           "nombre": "Los Guaduales",
           "tipo": "barrio",
+          "area_m2": 364832,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0608.pdf",
           "lugares": []
         },
         {
@@ -697,6 +870,8 @@
           "codigo": "0609",
           "nombre": "Petecuy Tercera Etapa",
           "tipo": "barrio",
+          "area_m2": 167845,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0609.pdf",
           "lugares": []
         },
         {
@@ -704,6 +879,8 @@
           "codigo": "0610",
           "nombre": "Ciudadela Floralia",
           "tipo": "barrio",
+          "area_m2": 1175997,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0610.pdf",
           "lugares": []
         },
         {
@@ -711,6 +888,8 @@
           "codigo": "0611",
           "nombre": "Los Alcázares Segunda Etapa",
           "tipo": "barrio",
+          "area_m2": 58741,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0611.pdf",
           "lugares": []
         },
         {
@@ -718,6 +897,8 @@
           "codigo": "0612",
           "nombre": "Los Alcázares Tercera Etapa",
           "tipo": "barrio",
+          "area_m2": 74487,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0612.pdf",
           "lugares": []
         },
         {
@@ -725,6 +906,8 @@
           "codigo": "0613",
           "nombre": "Fonaviemcali",
           "tipo": "barrio",
+          "area_m2": 66044,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0613.pdf",
           "lugares": []
         },
         {
@@ -732,6 +915,8 @@
           "codigo": "0614",
           "nombre": "San Luis II",
           "tipo": "barrio",
+          "area_m2": 390317,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0614.pdf",
           "lugares": []
         },
         {
@@ -739,6 +924,8 @@
           "codigo": "0615",
           "nombre": "Urbanización Calimio",
           "tipo": "barrio",
+          "area_m2": 378217,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0615.pdf",
           "lugares": []
         },
         {
@@ -746,6 +933,8 @@
           "codigo": "0616",
           "nombre": "Puente del Comercio",
           "tipo": "barrio",
+          "area_m2": 213050,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0616.pdf",
           "lugares": []
         },
         {
@@ -753,6 +942,8 @@
           "codigo": "0617",
           "nombre": "Portada de Comfandi - Las Encinas",
           "tipo": "barrio",
+          "area_m2": 95971,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0617.pdf",
           "lugares": []
         }
       ]
@@ -767,6 +958,8 @@
           "codigo": "0701",
           "nombre": "Alfonso Lopez Pumarejo 1a Etapa",
           "tipo": "barrio",
+          "area_m2": 568139,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0701.pdf",
           "lugares": []
         },
         {
@@ -774,6 +967,8 @@
           "codigo": "0702",
           "nombre": "Alfonso Lopez Pumarejo 2a Etapa",
           "tipo": "barrio",
+          "area_m2": 381612,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0702.pdf",
           "lugares": []
         },
         {
@@ -781,6 +976,8 @@
           "codigo": "0703",
           "nombre": "Alfonso Lopez Pumarejo 3a Etapa",
           "tipo": "barrio",
+          "area_m2": 699191,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0703.pdf",
           "lugares": []
         },
         {
@@ -788,6 +985,8 @@
           "codigo": "0705",
           "nombre": "Puerto Mallarino",
           "tipo": "barrio",
+          "area_m2": 136762,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0705.pdf",
           "lugares": []
         },
         {
@@ -795,6 +994,8 @@
           "codigo": "0706",
           "nombre": "Urbanización El Ángel del Hogar",
           "tipo": "barrio",
+          "area_m2": 204297,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0706.pdf",
           "lugares": []
         },
         {
@@ -802,6 +1003,8 @@
           "codigo": "0707",
           "nombre": "Siete de Agosto",
           "tipo": "barrio",
+          "area_m2": 516871,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0707.pdf",
           "lugares": []
         },
         {
@@ -809,6 +1012,8 @@
           "codigo": "0708",
           "nombre": "Los Pinos",
           "tipo": "barrio",
+          "area_m2": 115250,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0708.pdf",
           "lugares": []
         },
         {
@@ -816,6 +1021,8 @@
           "codigo": "0709",
           "nombre": "San Marino",
           "tipo": "barrio",
+          "area_m2": 105787,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0709.pdf",
           "lugares": []
         },
         {
@@ -823,6 +1030,8 @@
           "codigo": "0710",
           "nombre": "Las Ceibas",
           "tipo": "barrio",
+          "area_m2": 337496,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0710.pdf",
           "lugares": []
         },
         {
@@ -830,6 +1039,8 @@
           "codigo": "0711",
           "nombre": "Sector Base Aérea",
           "tipo": "sector",
+          "area_m2": 1694379,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0711.pdf",
           "lugares": []
         },
         {
@@ -837,6 +1048,8 @@
           "codigo": "0712",
           "nombre": "Sector Parque de la Caña",
           "tipo": "sector",
+          "area_m2": 207669,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0712.pdf",
           "lugares": []
         },
         {
@@ -844,6 +1057,8 @@
           "codigo": "0713",
           "nombre": "Fepicol",
           "tipo": "barrio",
+          "area_m2": 280732,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0713.pdf",
           "lugares": []
         }
       ]
@@ -858,6 +1073,8 @@
           "codigo": "0801",
           "nombre": "Primitivo Crespo",
           "tipo": "barrio",
+          "area_m2": 264743,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0801.pdf",
           "lugares": []
         },
         {
@@ -865,6 +1082,8 @@
           "codigo": "0802",
           "nombre": "Simón Bolívar",
           "tipo": "barrio",
+          "area_m2": 89207,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0802.pdf",
           "lugares": []
         },
         {
@@ -872,6 +1091,8 @@
           "codigo": "0803",
           "nombre": "Saavedra Galindo",
           "tipo": "barrio",
+          "area_m2": 261843,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0803.pdf",
           "lugares": []
         },
         {
@@ -879,6 +1100,8 @@
           "codigo": "0804",
           "nombre": "Rafael Uribe Uribe",
           "tipo": "barrio",
+          "area_m2": 95253,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0804.pdf",
           "lugares": []
         },
         {
@@ -886,6 +1109,8 @@
           "codigo": "0805",
           "nombre": "Santa Mónica Popular",
           "tipo": "barrio",
+          "area_m2": 215931,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0805.pdf",
           "lugares": []
         },
         {
@@ -893,6 +1118,8 @@
           "codigo": "0806",
           "nombre": "La Floresta",
           "tipo": "barrio",
+          "area_m2": 279263,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0806.pdf",
           "lugares": []
         },
         {
@@ -900,6 +1127,8 @@
           "codigo": "0807",
           "nombre": "Benjamín Herrera",
           "tipo": "barrio",
+          "area_m2": 178455,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0807.pdf",
           "lugares": []
         },
         {
@@ -907,6 +1136,8 @@
           "codigo": "0808",
           "nombre": "Municipal",
           "tipo": "barrio",
+          "area_m2": 151266,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0808.pdf",
           "lugares": []
         },
         {
@@ -914,6 +1145,8 @@
           "codigo": "0809",
           "nombre": "Industrial",
           "tipo": "barrio",
+          "area_m2": 603004,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0809.pdf",
           "lugares": []
         },
         {
@@ -921,6 +1154,8 @@
           "codigo": "0810",
           "nombre": "El Troncal",
           "tipo": "barrio",
+          "area_m2": 591426,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0810.pdf",
           "lugares": []
         },
         {
@@ -928,6 +1163,8 @@
           "codigo": "0811",
           "nombre": "Las Américas",
           "tipo": "barrio",
+          "area_m2": 156229,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0811.pdf",
           "lugares": []
         },
         {
@@ -935,6 +1172,8 @@
           "codigo": "0812",
           "nombre": "Atanasio Girardot",
           "tipo": "barrio",
+          "area_m2": 292683,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0812.pdf",
           "lugares": []
         },
         {
@@ -942,6 +1181,8 @@
           "codigo": "0813",
           "nombre": "Santa Fé",
           "tipo": "barrio",
+          "area_m2": 305195,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0813.pdf",
           "lugares": []
         },
         {
@@ -949,6 +1190,8 @@
           "codigo": "0814",
           "nombre": "Chapinero",
           "tipo": "barrio",
+          "area_m2": 270666,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0814.pdf",
           "lugares": []
         },
         {
@@ -956,6 +1199,8 @@
           "codigo": "0815",
           "nombre": "Villa Colombia",
           "tipo": "barrio",
+          "area_m2": 397020,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0815.pdf",
           "lugares": []
         },
         {
@@ -963,6 +1208,8 @@
           "codigo": "0816",
           "nombre": "El Trébol",
           "tipo": "barrio",
+          "area_m2": 225019,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0816.pdf",
           "lugares": []
         },
         {
@@ -970,6 +1217,8 @@
           "codigo": "0817",
           "nombre": "La Base",
           "tipo": "barrio",
+          "area_m2": 330097,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0817.pdf",
           "lugares": []
         },
         {
@@ -977,6 +1226,8 @@
           "codigo": "0818",
           "nombre": "Urbanización La Nueva Base",
           "tipo": "barrio",
+          "area_m2": 563031,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0818.pdf",
           "lugares": []
         }
       ]
@@ -991,6 +1242,8 @@
           "codigo": "0901",
           "nombre": "Alameda",
           "tipo": "barrio",
+          "area_m2": 258821,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0901.pdf",
           "lugares": []
         },
         {
@@ -998,6 +1251,8 @@
           "codigo": "0902",
           "nombre": "Bretaña",
           "tipo": "barrio",
+          "area_m2": 383876,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0902.pdf",
           "lugares": []
         },
         {
@@ -1005,6 +1260,8 @@
           "codigo": "0903",
           "nombre": "Junín",
           "tipo": "barrio",
+          "area_m2": 249097,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0903.pdf",
           "lugares": []
         },
         {
@@ -1012,6 +1269,8 @@
           "codigo": "0904",
           "nombre": "Guayaquil",
           "tipo": "barrio",
+          "area_m2": 486813,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0904.pdf",
           "lugares": []
         },
         {
@@ -1019,6 +1278,8 @@
           "codigo": "0905",
           "nombre": "Aranjuez",
           "tipo": "barrio",
+          "area_m2": 105656,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0905.pdf",
           "lugares": []
         },
         {
@@ -1026,6 +1287,8 @@
           "codigo": "0906",
           "nombre": "Manuel María Buenaventura",
           "tipo": "barrio",
+          "area_m2": 109744,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0906.pdf",
           "lugares": []
         },
         {
@@ -1033,6 +1296,8 @@
           "codigo": "0907",
           "nombre": "Santa Mónica Belalcázar",
           "tipo": "barrio",
+          "area_m2": 65247,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0907.pdf",
           "lugares": []
         },
         {
@@ -1040,6 +1305,8 @@
           "codigo": "0908",
           "nombre": "Belalcázar",
           "tipo": "barrio",
+          "area_m2": 327604,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0908.pdf",
           "lugares": []
         },
         {
@@ -1047,6 +1314,8 @@
           "codigo": "0909",
           "nombre": "Sucre",
           "tipo": "barrio",
+          "area_m2": 496191,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0909.pdf",
           "lugares": []
         },
         {
@@ -1054,6 +1323,8 @@
           "codigo": "0910",
           "nombre": "Barrio Obrero",
           "tipo": "barrio",
+          "area_m2": 418160,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/0910.pdf",
           "lugares": []
         }
       ]
@@ -1068,6 +1339,8 @@
           "codigo": "1001",
           "nombre": "El Dorado",
           "tipo": "barrio",
+          "area_m2": 155725,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1001.pdf",
           "lugares": []
         },
         {
@@ -1075,6 +1348,8 @@
           "codigo": "1002",
           "nombre": "El Guabal",
           "tipo": "barrio",
+          "area_m2": 590528,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1002.pdf",
           "lugares": []
         },
         {
@@ -1082,6 +1357,8 @@
           "codigo": "1003",
           "nombre": "La Libertad",
           "tipo": "barrio",
+          "area_m2": 74646,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1003.pdf",
           "lugares": []
         },
         {
@@ -1089,6 +1366,8 @@
           "codigo": "1004",
           "nombre": "Santa Elena",
           "tipo": "barrio",
+          "area_m2": 410209,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1004.pdf",
           "lugares": []
         },
         {
@@ -1096,6 +1375,8 @@
           "codigo": "1005",
           "nombre": "Las Acacias",
           "tipo": "barrio",
+          "area_m2": 100715,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1005.pdf",
           "lugares": []
         },
         {
@@ -1103,6 +1384,8 @@
           "codigo": "1006",
           "nombre": "Santo Domingo",
           "tipo": "barrio",
+          "area_m2": 79568,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1006.pdf",
           "lugares": []
         },
         {
@@ -1110,6 +1393,8 @@
           "codigo": "1007",
           "nombre": "Jorge Zawadsky",
           "tipo": "barrio",
+          "area_m2": 126237,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1007.pdf",
           "lugares": []
         },
         {
@@ -1117,6 +1402,8 @@
           "codigo": "1008",
           "nombre": "Olímpico",
           "tipo": "barrio",
+          "area_m2": 224657,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1008.pdf",
           "lugares": []
         },
         {
@@ -1124,6 +1411,8 @@
           "codigo": "1009",
           "nombre": "Cristóbal Colón",
           "tipo": "barrio",
+          "area_m2": 514927,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1009.pdf",
           "lugares": []
         },
         {
@@ -1131,6 +1420,8 @@
           "codigo": "1010",
           "nombre": "La Selva",
           "tipo": "barrio",
+          "area_m2": 237783,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1010.pdf",
           "lugares": []
         },
         {
@@ -1138,6 +1429,8 @@
           "codigo": "1011",
           "nombre": "Departamental",
           "tipo": "barrio",
+          "area_m2": 319747,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1011.pdf",
           "lugares": []
         },
         {
@@ -1145,6 +1438,8 @@
           "codigo": "1012",
           "nombre": "Pasoancho",
           "tipo": "barrio",
+          "area_m2": 75600,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1012.pdf",
           "lugares": []
         },
         {
@@ -1152,6 +1447,8 @@
           "codigo": "1013",
           "nombre": "Panamericano",
           "tipo": "barrio",
+          "area_m2": 214502,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1013.pdf",
           "lugares": []
         },
         {
@@ -1159,6 +1456,8 @@
           "codigo": "1014",
           "nombre": "Colseguros Andes",
           "tipo": "barrio",
+          "area_m2": 358707,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1014.pdf",
           "lugares": []
         },
         {
@@ -1166,6 +1465,8 @@
           "codigo": "1015",
           "nombre": "San Cristóbal",
           "tipo": "barrio",
+          "area_m2": 213826,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1015.pdf",
           "lugares": []
         },
         {
@@ -1173,6 +1474,8 @@
           "codigo": "1016",
           "nombre": "Las Granjas",
           "tipo": "barrio",
+          "area_m2": 130044,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1016.pdf",
           "lugares": []
         },
         {
@@ -1180,6 +1483,8 @@
           "codigo": "1017",
           "nombre": "San Judas Tadeo I",
           "tipo": "barrio",
+          "area_m2": 301369,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1017.pdf",
           "lugares": []
         },
         {
@@ -1187,6 +1492,8 @@
           "codigo": "1018",
           "nombre": "San Judas Tadeo II",
           "tipo": "barrio",
+          "area_m2": 168963,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1018.pdf",
           "lugares": []
         }
       ]
@@ -1201,6 +1508,8 @@
           "codigo": "1101",
           "nombre": "San Carlos",
           "tipo": "barrio",
+          "area_m2": 307062,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1101.pdf",
           "lugares": []
         },
         {
@@ -1208,6 +1517,8 @@
           "codigo": "1102",
           "nombre": "Maracaibo",
           "tipo": "barrio",
+          "area_m2": 46651,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1102.pdf",
           "lugares": []
         },
         {
@@ -1215,6 +1526,8 @@
           "codigo": "1103",
           "nombre": "La Independencia",
           "tipo": "barrio",
+          "area_m2": 313090,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1103.pdf",
           "lugares": []
         },
         {
@@ -1222,6 +1535,8 @@
           "codigo": "1104",
           "nombre": "La Esperanza",
           "tipo": "barrio",
+          "area_m2": 51044,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1104.pdf",
           "lugares": []
         },
         {
@@ -1229,6 +1544,8 @@
           "codigo": "1105",
           "nombre": "Urbanización Boyaca",
           "tipo": "barrio",
+          "area_m2": 106009,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1105.pdf",
           "lugares": []
         },
         {
@@ -1236,6 +1553,8 @@
           "codigo": "1106",
           "nombre": "El Jardín",
           "tipo": "barrio",
+          "area_m2": 439512,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1106.pdf",
           "lugares": []
         },
         {
@@ -1243,6 +1562,8 @@
           "codigo": "1107",
           "nombre": "La Fortaleza",
           "tipo": "barrio",
+          "area_m2": 204025,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1107.pdf",
           "lugares": []
         },
         {
@@ -1250,6 +1571,8 @@
           "codigo": "1108",
           "nombre": "El Recuerdo",
           "tipo": "barrio",
+          "area_m2": 85417,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1108.pdf",
           "lugares": []
         },
         {
@@ -1257,6 +1580,8 @@
           "codigo": "1109",
           "nombre": "Aguablanca",
           "tipo": "barrio",
+          "area_m2": 233795,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1109.pdf",
           "lugares": []
         },
         {
@@ -1264,6 +1589,8 @@
           "codigo": "1110",
           "nombre": "El Prado",
           "tipo": "barrio",
+          "area_m2": 102030,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1110.pdf",
           "lugares": []
         },
         {
@@ -1271,6 +1598,8 @@
           "codigo": "1111",
           "nombre": "20 de Julio",
           "tipo": "barrio",
+          "area_m2": 92319,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1111.pdf",
           "lugares": []
         },
         {
@@ -1278,6 +1607,8 @@
           "codigo": "1112",
           "nombre": "Prados de Oriente",
           "tipo": "barrio",
+          "area_m2": 282935,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1112.pdf",
           "lugares": []
         },
         {
@@ -1285,6 +1616,8 @@
           "codigo": "1113",
           "nombre": "Los Sauces - Ciudad Modelo",
           "tipo": "barrio",
+          "area_m2": 329143,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1113.pdf",
           "lugares": []
         },
         {
@@ -1292,6 +1625,8 @@
           "codigo": "1114",
           "nombre": "Villa del Sur",
           "tipo": "barrio",
+          "area_m2": 350332,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1114.pdf",
           "lugares": []
         },
         {
@@ -1299,6 +1634,8 @@
           "codigo": "1115",
           "nombre": "José Holguín Garcés",
           "tipo": "barrio",
+          "area_m2": 117335,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1115.pdf",
           "lugares": []
         },
         {
@@ -1306,6 +1643,8 @@
           "codigo": "1116",
           "nombre": "León XIII",
           "tipo": "barrio",
+          "area_m2": 102858,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1116.pdf",
           "lugares": []
         },
         {
@@ -1313,6 +1652,8 @@
           "codigo": "1117",
           "nombre": "José María Córdoba",
           "tipo": "barrio",
+          "area_m2": 53874,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1117.pdf",
           "lugares": []
         },
         {
@@ -1320,6 +1661,8 @@
           "codigo": "1118",
           "nombre": "San Pedro Claver",
           "tipo": "barrio",
+          "area_m2": 94560,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1118.pdf",
           "lugares": []
         },
         {
@@ -1327,6 +1670,8 @@
           "codigo": "1119",
           "nombre": "Los Conquistadores",
           "tipo": "barrio",
+          "area_m2": 100887,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1119.pdf",
           "lugares": []
         },
         {
@@ -1334,6 +1679,8 @@
           "codigo": "1120",
           "nombre": "La Gran Colombia",
           "tipo": "barrio",
+          "area_m2": 78903,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1120.pdf",
           "lugares": []
         },
         {
@@ -1341,6 +1688,8 @@
           "codigo": "1121",
           "nombre": "San Benito",
           "tipo": "barrio",
+          "area_m2": 80401,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1121.pdf",
           "lugares": []
         },
         {
@@ -1348,6 +1697,8 @@
           "codigo": "1122",
           "nombre": "Primavera",
           "tipo": "barrio",
+          "area_m2": 141635,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1122.pdf",
           "lugares": []
         }
       ]
@@ -1362,6 +1713,8 @@
           "codigo": "1201",
           "nombre": "Villanueva",
           "tipo": "barrio",
+          "area_m2": 129832,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1201.pdf",
           "lugares": []
         },
         {
@@ -1369,6 +1722,8 @@
           "codigo": "1202",
           "nombre": "Asturias",
           "tipo": "barrio",
+          "area_m2": 137912,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1202.pdf",
           "lugares": []
         },
         {
@@ -1376,6 +1731,8 @@
           "codigo": "1203",
           "nombre": "Eduardo Santos",
           "tipo": "barrio",
+          "area_m2": 103232,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1203.pdf",
           "lugares": []
         },
         {
@@ -1383,6 +1740,8 @@
           "codigo": "1204",
           "nombre": "Alfonso Barberena A.",
           "tipo": "barrio",
+          "area_m2": 97724,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1204.pdf",
           "lugares": []
         },
         {
@@ -1390,6 +1749,8 @@
           "codigo": "1205",
           "nombre": "El Paraíso",
           "tipo": "barrio",
+          "area_m2": 151597,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1205.pdf",
           "lugares": []
         },
         {
@@ -1397,6 +1758,8 @@
           "codigo": "1206",
           "nombre": "Fenalco Kennedy",
           "tipo": "barrio",
+          "area_m2": 62212,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1206.pdf",
           "lugares": []
         },
         {
@@ -1404,6 +1767,8 @@
           "codigo": "1207",
           "nombre": "Nueva Floresta",
           "tipo": "barrio",
+          "area_m2": 873427,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1207.pdf",
           "lugares": []
         },
         {
@@ -1411,6 +1776,8 @@
           "codigo": "1208",
           "nombre": "Julio Rincón",
           "tipo": "barrio",
+          "area_m2": 89192,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1208.pdf",
           "lugares": []
         },
         {
@@ -1418,6 +1785,8 @@
           "codigo": "1209",
           "nombre": "Doce de Octubre",
           "tipo": "barrio",
+          "area_m2": 130624,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1209.pdf",
           "lugares": []
         },
         {
@@ -1425,6 +1794,8 @@
           "codigo": "1210",
           "nombre": "El Rodeo",
           "tipo": "barrio",
+          "area_m2": 346003,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1210.pdf",
           "lugares": []
         },
         {
@@ -1432,6 +1803,8 @@
           "codigo": "1211",
           "nombre": "Sindical",
           "tipo": "barrio",
+          "area_m2": 167198,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1211.pdf",
           "lugares": []
         },
         {
@@ -1439,6 +1812,8 @@
           "codigo": "1212",
           "nombre": "Bello Horizonte",
           "tipo": "barrio",
+          "area_m2": 40280,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1212.pdf",
           "lugares": []
         }
       ]
@@ -1453,6 +1828,8 @@
           "codigo": "1301",
           "nombre": "Ulpiano Lloreda",
           "tipo": "barrio",
+          "area_m2": 249764,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1301.pdf",
           "lugares": []
         },
         {
@@ -1460,6 +1837,8 @@
           "codigo": "1302",
           "nombre": "El Vergel",
           "tipo": "barrio",
+          "area_m2": 381079,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1302.pdf",
           "lugares": []
         },
         {
@@ -1467,6 +1846,8 @@
           "codigo": "1303",
           "nombre": "El Poblado I",
           "tipo": "barrio",
+          "area_m2": 291884,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1303.pdf",
           "lugares": []
         },
         {
@@ -1474,6 +1855,8 @@
           "codigo": "1304",
           "nombre": "El Poblado II",
           "tipo": "barrio",
+          "area_m2": 403138,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1304.pdf",
           "lugares": []
         },
         {
@@ -1481,6 +1864,8 @@
           "codigo": "1305",
           "nombre": "Los Comuneros II Etapa",
           "tipo": "barrio",
+          "area_m2": 338229,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1305.pdf",
           "lugares": []
         },
         {
@@ -1488,6 +1873,8 @@
           "codigo": "1306",
           "nombre": "Ricardo Balcázar",
           "tipo": "barrio",
+          "area_m2": 134703,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1306.pdf",
           "lugares": []
         },
         {
@@ -1495,6 +1882,8 @@
           "codigo": "1307",
           "nombre": "Omar Torrijos",
           "tipo": "barrio",
+          "area_m2": 148105,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1307.pdf",
           "lugares": []
         },
         {
@@ -1502,6 +1891,8 @@
           "codigo": "1308",
           "nombre": "El Diamante",
           "tipo": "barrio",
+          "area_m2": 393555,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1308.pdf",
           "lugares": []
         },
         {
@@ -1509,6 +1900,8 @@
           "codigo": "1309",
           "nombre": "Lleras Restrepo",
           "tipo": "barrio",
+          "area_m2": 77983,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1309.pdf",
           "lugares": []
         },
         {
@@ -1516,6 +1909,8 @@
           "codigo": "1310",
           "nombre": "Villa del Lago",
           "tipo": "barrio",
+          "area_m2": 195191,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1310.pdf",
           "lugares": []
         },
         {
@@ -1523,6 +1918,8 @@
           "codigo": "1311",
           "nombre": "Los Robles",
           "tipo": "barrio",
+          "area_m2": 148936,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1311.pdf",
           "lugares": []
         },
         {
@@ -1530,6 +1927,8 @@
           "codigo": "1312",
           "nombre": "Rodrigo Lara Bonilla",
           "tipo": "barrio",
+          "area_m2": 104316,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1312.pdf",
           "lugares": []
         },
         {
@@ -1537,6 +1936,8 @@
           "codigo": "1313",
           "nombre": "Charco Azul",
           "tipo": "barrio",
+          "area_m2": 126900,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1313.pdf",
           "lugares": []
         },
         {
@@ -1544,6 +1945,8 @@
           "codigo": "1314",
           "nombre": "Villablanca",
           "tipo": "barrio",
+          "area_m2": 73517,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1314.pdf",
           "lugares": []
         },
         {
@@ -1551,6 +1954,8 @@
           "codigo": "1315",
           "nombre": "Calipso",
           "tipo": "barrio",
+          "area_m2": 168699,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1315.pdf",
           "lugares": []
         },
         {
@@ -1558,6 +1963,8 @@
           "codigo": "1316",
           "nombre": "Yira Castro",
           "tipo": "barrio",
+          "area_m2": 73444,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1316.pdf",
           "lugares": []
         },
         {
@@ -1565,6 +1972,8 @@
           "codigo": "1317",
           "nombre": "Lleras Restrepo II",
           "tipo": "barrio",
+          "area_m2": 115274,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1317.pdf",
           "lugares": []
         },
         {
@@ -1572,6 +1981,8 @@
           "codigo": "1318",
           "nombre": "Marroquín III",
           "tipo": "barrio",
+          "area_m2": 108199,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1318.pdf",
           "lugares": []
         },
         {
@@ -1579,6 +1990,8 @@
           "codigo": "1319",
           "nombre": "Los Lagos",
           "tipo": "barrio",
+          "area_m2": 279027,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1319.pdf",
           "lugares": []
         },
         {
@@ -1586,6 +1999,8 @@
           "codigo": "1320",
           "nombre": "Sector Laguna del Pondaje",
           "tipo": "sector",
+          "area_m2": 722625,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1320.pdf",
           "lugares": []
         },
         {
@@ -1593,6 +2008,8 @@
           "codigo": "1321",
           "nombre": "El Pondaje",
           "tipo": "barrio",
+          "area_m2": 149106,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1321.pdf",
           "lugares": []
         },
         {
@@ -1600,6 +2017,8 @@
           "codigo": "1322",
           "nombre": "Asprosocial - Diamante",
           "tipo": "barrio",
+          "area_m2": 57349,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1322.pdf",
           "lugares": []
         }
       ]
@@ -1614,6 +2033,8 @@
           "codigo": "1401",
           "nombre": "Alfonso Bonilla Aragón",
           "tipo": "barrio",
+          "area_m2": 718683,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1401.pdf",
           "lugares": []
         },
         {
@@ -1621,6 +2042,8 @@
           "codigo": "1402",
           "nombre": "Alirio Mora Beltrán",
           "tipo": "barrio",
+          "area_m2": 397518,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1402.pdf",
           "lugares": []
         },
         {
@@ -1628,6 +2051,8 @@
           "codigo": "1403",
           "nombre": "Manuela Beltrán",
           "tipo": "barrio",
+          "area_m2": 798173,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1403.pdf",
           "lugares": []
         },
         {
@@ -1635,6 +2060,8 @@
           "codigo": "1404",
           "nombre": "Las Orquídeas",
           "tipo": "barrio",
+          "area_m2": 380918,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1404.pdf",
           "lugares": []
         },
         {
@@ -1642,6 +2069,8 @@
           "codigo": "1405",
           "nombre": "José Manuel Marroquín Segunda Etapa",
           "tipo": "barrio",
+          "area_m2": 517567,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1405.pdf",
           "lugares": []
         },
         {
@@ -1649,6 +2078,8 @@
           "codigo": "1406",
           "nombre": "José Manuel Marroquín Primera Etapa",
           "tipo": "barrio",
+          "area_m2": 588443,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1406.pdf",
           "lugares": []
         },
         {
@@ -1656,6 +2087,8 @@
           "codigo": "1407",
           "nombre": "Puerta del Sol",
           "tipo": "barrio",
+          "area_m2": 218277,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1407.pdf",
           "lugares": []
         },
         {
@@ -1663,6 +2096,8 @@
           "codigo": "1408",
           "nombre": "Los Naranjos I",
           "tipo": "barrio",
+          "area_m2": 82976,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1408.pdf",
           "lugares": []
         },
         {
@@ -1670,6 +2105,8 @@
           "codigo": "1409",
           "nombre": "Promociones Populares B",
           "tipo": "barrio",
+          "area_m2": 596148,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1409.pdf",
           "lugares": []
         },
         {
@@ -1677,6 +2114,8 @@
           "codigo": "1410",
           "nombre": "Los Naranjos II",
           "tipo": "barrio",
+          "area_m2": 263965,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1410.pdf",
           "lugares": []
         }
       ]
@@ -1691,6 +2130,8 @@
           "codigo": "1501",
           "nombre": "El Retiro",
           "tipo": "barrio",
+          "area_m2": 238663,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1501.pdf",
           "lugares": []
         },
         {
@@ -1698,6 +2139,8 @@
           "codigo": "1502",
           "nombre": "Los Comuneros I",
           "tipo": "barrio",
+          "area_m2": 456364,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1502.pdf",
           "lugares": []
         },
         {
@@ -1705,6 +2148,8 @@
           "codigo": "1503",
           "nombre": "Laureano Gómez",
           "tipo": "barrio",
+          "area_m2": 228582,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1503.pdf",
           "lugares": []
         },
         {
@@ -1712,6 +2157,8 @@
           "codigo": "1504",
           "nombre": "El Vallado",
           "tipo": "barrio",
+          "area_m2": 422546,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1504.pdf",
           "lugares": []
         },
         {
@@ -1719,6 +2166,8 @@
           "codigo": "1505",
           "nombre": "Ciudad Córdoba",
           "tipo": "barrio",
+          "area_m2": 917348,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1505.pdf",
           "lugares": []
         },
         {
@@ -1726,6 +2175,8 @@
           "codigo": "1506",
           "nombre": "Mojica",
           "tipo": "barrio",
+          "area_m2": 677713,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1506.pdf",
           "lugares": []
         },
         {
@@ -1733,6 +2184,8 @@
           "codigo": "1507",
           "nombre": "El Morichal",
           "tipo": "barrio",
+          "area_m2": 1195561,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1507.pdf",
           "lugares": []
         }
       ]
@@ -1747,6 +2200,8 @@
           "codigo": "1601",
           "nombre": "Mariano Ramos",
           "tipo": "barrio",
+          "area_m2": 924252,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1601.pdf",
           "lugares": []
         },
         {
@@ -1754,6 +2209,8 @@
           "codigo": "1602",
           "nombre": "República de Israel",
           "tipo": "barrio",
+          "area_m2": 571727,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1602.pdf",
           "lugares": []
         },
         {
@@ -1761,6 +2218,8 @@
           "codigo": "1603",
           "nombre": "Unión de Vivienda Popular",
           "tipo": "barrio",
+          "area_m2": 646714,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1603.pdf",
           "lugares": []
         },
         {
@@ -1768,6 +2227,8 @@
           "codigo": "1604",
           "nombre": "Antonio Nariño",
           "tipo": "barrio",
+          "area_m2": 780130,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1604.pdf",
           "lugares": []
         },
         {
@@ -1775,6 +2236,8 @@
           "codigo": "1605",
           "nombre": "Brisas del Limonar",
           "tipo": "barrio",
+          "area_m2": 71006,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1605.pdf",
           "lugares": []
         },
         {
@@ -1782,6 +2245,8 @@
           "codigo": "1606",
           "nombre": "Sector Vendimia",
           "tipo": "sector",
+          "area_m2": 230688,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1606.pdf",
           "lugares": []
         },
         {
@@ -1789,6 +2254,8 @@
           "codigo": "1607",
           "nombre": "Ciudad 2000",
           "tipo": "barrio",
+          "area_m2": 970360,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1607.pdf",
           "lugares": []
         },
         {
@@ -1796,6 +2263,8 @@
           "codigo": "1608",
           "nombre": "La Alborada",
           "tipo": "barrio",
+          "area_m2": 67450,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1608.pdf",
           "lugares": []
         }
       ]
@@ -1810,6 +2279,8 @@
           "codigo": "1701",
           "nombre": "La Playa",
           "tipo": "barrio",
+          "area_m2": 24987,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1701.pdf",
           "lugares": []
         },
         {
@@ -1817,6 +2288,8 @@
           "codigo": "1702",
           "nombre": "Primero de Mayo",
           "tipo": "barrio",
+          "area_m2": 308867,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1702.pdf",
           "lugares": []
         },
         {
@@ -1824,6 +2297,8 @@
           "codigo": "1703",
           "nombre": "Ciudadela Comfandi",
           "tipo": "barrio",
+          "area_m2": 315958,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1703.pdf",
           "lugares": []
         },
         {
@@ -1831,6 +2306,8 @@
           "codigo": "1705",
           "nombre": "Sector Ciudad Universitaria",
           "tipo": "sector",
+          "area_m2": 1071629,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1705.pdf",
           "lugares": []
         },
         {
@@ -1838,6 +2315,8 @@
           "codigo": "1706",
           "nombre": "Caney",
           "tipo": "barrio",
+          "area_m2": 1061924,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1706.pdf",
           "lugares": []
         },
         {
@@ -1845,6 +2324,8 @@
           "codigo": "1707",
           "nombre": "Lili",
           "tipo": "barrio",
+          "area_m2": 2067701,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1707.pdf",
           "lugares": []
         },
         {
@@ -1852,6 +2333,8 @@
           "codigo": "1708",
           "nombre": "Santa Anita - La Selva",
           "tipo": "barrio",
+          "area_m2": 473803,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1708.pdf",
           "lugares": []
         },
         {
@@ -1859,6 +2342,8 @@
           "codigo": "1709",
           "nombre": "El Ingenio",
           "tipo": "barrio",
+          "area_m2": 1042127,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1709.pdf",
           "lugares": []
         },
         {
@@ -1866,6 +2351,8 @@
           "codigo": "1710",
           "nombre": "Mayapan - Las Vegas",
           "tipo": "barrio",
+          "area_m2": 504893,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1710.pdf",
           "lugares": []
         },
         {
@@ -1873,6 +2360,8 @@
           "codigo": "1711",
           "nombre": "Las Quintas de Don Simón",
           "tipo": "barrio",
+          "area_m2": 338856,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1711.pdf",
           "lugares": []
         },
         {
@@ -1880,6 +2369,8 @@
           "codigo": "1712",
           "nombre": "Ciudad Capri",
           "tipo": "barrio",
+          "area_m2": 478792,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1712.pdf",
           "lugares": []
         },
         {
@@ -1887,6 +2378,8 @@
           "codigo": "1713",
           "nombre": "La Hacienda",
           "tipo": "barrio",
+          "area_m2": 721668,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1713.pdf",
           "lugares": []
         },
         {
@@ -1894,6 +2387,8 @@
           "codigo": "1714",
           "nombre": "Los Portales - Nuevo Rey",
           "tipo": "barrio",
+          "area_m2": 380870,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1714.pdf",
           "lugares": []
         },
         {
@@ -1901,6 +2396,8 @@
           "codigo": "1715",
           "nombre": "Cañaverales - Los Samanes",
           "tipo": "barrio",
+          "area_m2": 489470,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1715.pdf",
           "lugares": []
         },
         {
@@ -1908,6 +2405,8 @@
           "codigo": "1716",
           "nombre": "El Limonar",
           "tipo": "barrio",
+          "area_m2": 466207,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1716.pdf",
           "lugares": []
         },
         {
@@ -1915,6 +2414,8 @@
           "codigo": "1717",
           "nombre": "Bosques del Limonar",
           "tipo": "barrio",
+          "area_m2": 375403,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1717.pdf",
           "lugares": []
         },
         {
@@ -1922,6 +2423,8 @@
           "codigo": "1718",
           "nombre": "El Gran Limonar - Cataya",
           "tipo": "barrio",
+          "area_m2": 347646,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1718.pdf",
           "lugares": []
         },
         {
@@ -1929,6 +2432,8 @@
           "codigo": "1719",
           "nombre": "El Gran Limonar",
           "tipo": "barrio",
+          "area_m2": 315067,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1719.pdf",
           "lugares": []
         },
         {
@@ -1936,6 +2441,8 @@
           "codigo": "1720",
           "nombre": "Unicentro Cali",
           "tipo": "barrio",
+          "area_m2": 422921,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1720.pdf",
           "lugares": []
         },
         {
@@ -1943,6 +2450,8 @@
           "codigo": "1721",
           "nombre": "Ciudadela Pasoancho",
           "tipo": "barrio",
+          "area_m2": 183190,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1721.pdf",
           "lugares": []
         },
         {
@@ -1950,6 +2459,8 @@
           "codigo": "1722",
           "nombre": "Prados del Limonar",
           "tipo": "barrio",
+          "area_m2": 566471,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1722.pdf",
           "lugares": []
         },
         {
@@ -1957,6 +2468,8 @@
           "codigo": "1723",
           "nombre": "Urbanización San Joaquín",
           "tipo": "barrio",
+          "area_m2": 719389,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1723.pdf",
           "lugares": []
         }
       ]
@@ -1971,6 +2484,8 @@
           "codigo": "1801",
           "nombre": "Buenos Aires",
           "tipo": "barrio",
+          "area_m2": 209696,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1801.pdf",
           "lugares": []
         },
         {
@@ -1978,6 +2493,8 @@
           "codigo": "1802",
           "nombre": "Caldas",
           "tipo": "barrio",
+          "area_m2": 151616,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1802.pdf",
           "lugares": []
         },
         {
@@ -1985,6 +2502,8 @@
           "codigo": "1803",
           "nombre": "Los Chorros",
           "tipo": "barrio",
+          "area_m2": 99372,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1803.pdf",
           "lugares": []
         },
         {
@@ -1992,6 +2511,8 @@
           "codigo": "1804",
           "nombre": "Meléndez",
           "tipo": "barrio",
+          "area_m2": 229194,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1804.pdf",
           "lugares": []
         },
         {
@@ -1999,6 +2520,8 @@
           "codigo": "1805",
           "nombre": "Los Farallones",
           "tipo": "barrio",
+          "area_m2": 53061,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1805.pdf",
           "lugares": []
         },
         {
@@ -2006,6 +2529,8 @@
           "codigo": "1807",
           "nombre": "Francisco Eladio Ramírez",
           "tipo": "barrio",
+          "area_m2": 121173,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1807.pdf",
           "lugares": []
         },
         {
@@ -2013,6 +2538,8 @@
           "codigo": "1808",
           "nombre": "Prados del Sur",
           "tipo": "barrio",
+          "area_m2": 138013,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1808.pdf",
           "lugares": []
         },
         {
@@ -2020,6 +2547,8 @@
           "codigo": "1809",
           "nombre": "Horizontes",
           "tipo": "barrio",
+          "area_m2": 108485,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1809.pdf",
           "lugares": []
         },
         {
@@ -2027,6 +2556,8 @@
           "codigo": "1810",
           "nombre": "Mario Correa Rengifo",
           "tipo": "barrio",
+          "area_m2": 123918,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1810.pdf",
           "lugares": []
         },
         {
@@ -2034,6 +2565,8 @@
           "codigo": "1811",
           "nombre": "Lourdes",
           "tipo": "barrio",
+          "area_m2": 133602,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1811.pdf",
           "lugares": []
         },
         {
@@ -2041,6 +2574,8 @@
           "codigo": "1812",
           "nombre": "Colinas del Sur",
           "tipo": "barrio",
+          "area_m2": 28104,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1812.pdf",
           "lugares": []
         },
         {
@@ -2048,6 +2583,8 @@
           "codigo": "1813",
           "nombre": "Alférez Real",
           "tipo": "barrio",
+          "area_m2": 225908,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1813.pdf",
           "lugares": []
         },
         {
@@ -2055,6 +2592,8 @@
           "codigo": "1814",
           "nombre": "Nápoles",
           "tipo": "barrio",
+          "area_m2": 83788,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1814.pdf",
           "lugares": []
         },
         {
@@ -2062,6 +2601,8 @@
           "codigo": "1815",
           "nombre": "El Jordán",
           "tipo": "barrio",
+          "area_m2": 239231,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1815.pdf",
           "lugares": []
         },
         {
@@ -2069,6 +2610,8 @@
           "codigo": "1816",
           "nombre": "Sector Cuarteles de Nápoles",
           "tipo": "sector",
+          "area_m2": 1089854,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1816.pdf",
           "lugares": []
         },
         {
@@ -2076,6 +2619,8 @@
           "codigo": "1817",
           "nombre": "Sector Alto de los Chorros",
           "tipo": "sector",
+          "area_m2": 436731,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1817.pdf",
           "lugares": []
         },
         {
@@ -2083,6 +2628,8 @@
           "codigo": "1818",
           "nombre": "Sector Polvorines",
           "tipo": "sector",
+          "area_m2": 386127,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1818.pdf",
           "lugares": []
         },
         {
@@ -2090,6 +2637,8 @@
           "codigo": "1819",
           "nombre": "Altos de Santa Elena",
           "tipo": "barrio",
+          "area_m2": 126107,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1819.pdf",
           "lugares": []
         },
         {
@@ -2097,6 +2646,8 @@
           "codigo": "1820",
           "nombre": "Altos del Madrigal",
           "tipo": "barrio",
+          "area_m2": 314487,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1820.pdf",
           "lugares": []
         },
         {
@@ -2104,6 +2655,8 @@
           "codigo": "1821",
           "nombre": "Bajo Meléndez",
           "tipo": "barrio",
+          "area_m2": 255782,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1821.pdf",
           "lugares": []
         },
         {
@@ -2111,6 +2664,8 @@
           "codigo": "1822",
           "nombre": "Sector Alto Jordán",
           "tipo": "sector",
+          "area_m2": 567429,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1822.pdf",
           "lugares": []
         },
         {
@@ -2118,6 +2673,8 @@
           "codigo": "1823",
           "nombre": "Sector Alto Nápoles",
           "tipo": "sector",
+          "area_m2": 467904,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1823.pdf",
           "lugares": []
         }
       ]
@@ -2132,6 +2689,8 @@
           "codigo": "1901",
           "nombre": "El Refugio",
           "tipo": "barrio",
+          "area_m2": 578388,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1901.pdf",
           "lugares": []
         },
         {
@@ -2139,6 +2698,8 @@
           "codigo": "1902",
           "nombre": "La Cascada",
           "tipo": "barrio",
+          "area_m2": 252716,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1902.pdf",
           "lugares": []
         },
         {
@@ -2146,6 +2707,8 @@
           "codigo": "1903",
           "nombre": "El Lido",
           "tipo": "barrio",
+          "area_m2": 568733,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1903.pdf",
           "lugares": []
         },
         {
@@ -2153,6 +2716,8 @@
           "codigo": "1904",
           "nombre": "Urbanización Tequendama",
           "tipo": "barrio",
+          "area_m2": 369876,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1904.pdf",
           "lugares": []
         },
         {
@@ -2160,6 +2725,8 @@
           "codigo": "1905",
           "nombre": "Eucarístico",
           "tipo": "barrio",
+          "area_m2": 292440,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1905.pdf",
           "lugares": []
         },
         {
@@ -2167,6 +2734,8 @@
           "codigo": "1906",
           "nombre": "San Fernando Nuevo",
           "tipo": "barrio",
+          "area_m2": 444630,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1906.pdf",
           "lugares": []
         },
         {
@@ -2174,6 +2743,8 @@
           "codigo": "1907",
           "nombre": "Urbanización Nueva Granada",
           "tipo": "barrio",
+          "area_m2": 134822,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1907.pdf",
           "lugares": []
         },
         {
@@ -2181,6 +2752,8 @@
           "codigo": "1908",
           "nombre": "Santa Isabel",
           "tipo": "barrio",
+          "area_m2": 518187,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1908.pdf",
           "lugares": []
         },
         {
@@ -2188,6 +2761,8 @@
           "codigo": "1909",
           "nombre": "Bellavista",
           "tipo": "barrio",
+          "area_m2": 506137,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1909.pdf",
           "lugares": []
         },
         {
@@ -2195,6 +2770,8 @@
           "codigo": "1910",
           "nombre": "San Fernando Viejo",
           "tipo": "barrio",
+          "area_m2": 674683,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1910.pdf",
           "lugares": []
         },
         {
@@ -2202,6 +2779,8 @@
           "codigo": "1911",
           "nombre": "Miraflores",
           "tipo": "barrio",
+          "area_m2": 208970,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1911.pdf",
           "lugares": []
         },
         {
@@ -2209,6 +2788,8 @@
           "codigo": "1912",
           "nombre": "3 de Julio",
           "tipo": "barrio",
+          "area_m2": 210674,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1912.pdf",
           "lugares": []
         },
         {
@@ -2216,6 +2797,8 @@
           "codigo": "1913",
           "nombre": "El Cedro",
           "tipo": "barrio",
+          "area_m2": 345832,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1913.pdf",
           "lugares": []
         },
         {
@@ -2223,6 +2806,8 @@
           "codigo": "1914",
           "nombre": "Champagnat",
           "tipo": "barrio",
+          "area_m2": 229768,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1914.pdf",
           "lugares": []
         },
         {
@@ -2230,6 +2815,8 @@
           "codigo": "1915",
           "nombre": "Urbanización Colseguros",
           "tipo": "barrio",
+          "area_m2": 369767,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1915.pdf",
           "lugares": []
         },
         {
@@ -2237,6 +2824,8 @@
           "codigo": "1916",
           "nombre": "Los Cámbulos",
           "tipo": "barrio",
+          "area_m2": 412878,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1916.pdf",
           "lugares": []
         },
         {
@@ -2244,6 +2833,8 @@
           "codigo": "1917",
           "nombre": "El Mortiñal",
           "tipo": "barrio",
+          "area_m2": 146823,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1917.pdf",
           "lugares": []
         },
         {
@@ -2251,6 +2842,8 @@
           "codigo": "1918",
           "nombre": "Urbanización Militar",
           "tipo": "barrio",
+          "area_m2": 219627,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1918.pdf",
           "lugares": []
         },
         {
@@ -2258,6 +2851,8 @@
           "codigo": "1919",
           "nombre": "Cuarto de Legua - Guadalupe",
           "tipo": "barrio",
+          "area_m2": 352068,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1919.pdf",
           "lugares": []
         },
         {
@@ -2265,6 +2860,8 @@
           "codigo": "1921",
           "nombre": "Nueva Tequendama",
           "tipo": "barrio",
+          "area_m2": 453164,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1921.pdf",
           "lugares": []
         },
         {
@@ -2272,6 +2869,8 @@
           "codigo": "1922",
           "nombre": "Camino Real - Joaquín Borrero Sinisterra",
           "tipo": "barrio",
+          "area_m2": 294892,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1922.pdf",
           "lugares": []
         },
         {
@@ -2279,6 +2878,8 @@
           "codigo": "1923",
           "nombre": "Camino Real - Los Fundadores",
           "tipo": "barrio",
+          "area_m2": 200485,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1923.pdf",
           "lugares": []
         },
         {
@@ -2286,6 +2887,8 @@
           "codigo": "1924",
           "nombre": "Altos de Santa Isabel",
           "tipo": "barrio",
+          "area_m2": 292989,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1924.pdf",
           "lugares": []
         },
         {
@@ -2293,6 +2896,8 @@
           "codigo": "1925",
           "nombre": "Santa Bárbara",
           "tipo": "barrio",
+          "area_m2": 33767,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1925.pdf",
           "lugares": []
         },
         {
@@ -2300,6 +2905,8 @@
           "codigo": "1926",
           "nombre": "Tejares - Cristales",
           "tipo": "barrio",
+          "area_m2": 396998,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1926.pdf",
           "lugares": []
         },
         {
@@ -2307,6 +2914,8 @@
           "codigo": "1927",
           "nombre": "Unidad Residencial Santiago de Cali",
           "tipo": "barrio",
+          "area_m2": 197347,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1927.pdf",
           "lugares": []
         },
         {
@@ -2314,6 +2923,8 @@
           "codigo": "1928",
           "nombre": "Unidad Residencial El Coliseo",
           "tipo": "barrio",
+          "area_m2": 99664,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1928.pdf",
           "lugares": []
         },
         {
@@ -2321,6 +2932,8 @@
           "codigo": "1929",
           "nombre": "Cañaveralejo - Seguros Patria",
           "tipo": "barrio",
+          "area_m2": 305236,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1929.pdf",
           "lugares": []
         },
         {
@@ -2328,6 +2941,8 @@
           "codigo": "1930",
           "nombre": "Cañaveral",
           "tipo": "barrio",
+          "area_m2": 100092,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1930.pdf",
           "lugares": []
         },
         {
@@ -2335,6 +2950,8 @@
           "codigo": "1931",
           "nombre": "Pampa Linda",
           "tipo": "barrio",
+          "area_m2": 574966,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1931.pdf",
           "lugares": []
         },
         {
@@ -2342,6 +2959,8 @@
           "codigo": "1932",
           "nombre": "Cañaveralejo Guadalupe",
           "tipo": "barrio",
+          "area_m2": 436711,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1932.pdf",
           "lugares": []
         },
         {
@@ -2349,6 +2968,8 @@
           "codigo": "1933",
           "nombre": "Sector Unidad Deportiva Jaime Aparicio",
           "tipo": "sector",
+          "area_m2": 252196,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1933.pdf",
           "lugares": []
         },
         {
@@ -2356,6 +2977,8 @@
           "codigo": "1934",
           "nombre": "Sector Unidad Deportiva Alberto Galindo Plaza de Toros",
           "tipo": "sector",
+          "area_m2": 327496,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/1934.pdf",
           "lugares": []
         }
       ]
@@ -2370,6 +2993,8 @@
           "codigo": "2001",
           "nombre": "El Cortijo",
           "tipo": "barrio",
+          "area_m2": 64601,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/2001.pdf",
           "lugares": []
         },
         {
@@ -2377,6 +3002,8 @@
           "codigo": "2002",
           "nombre": "Belisario Caicedo",
           "tipo": "barrio",
+          "area_m2": 126097,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/2002.pdf",
           "lugares": []
         },
         {
@@ -2384,6 +3011,8 @@
           "codigo": "2003",
           "nombre": "Siloé",
           "tipo": "barrio",
+          "area_m2": 612780,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/2003.pdf",
           "lugares": []
         },
         {
@@ -2391,6 +3020,8 @@
           "codigo": "2004",
           "nombre": "Lleras Camargo",
           "tipo": "barrio",
+          "area_m2": 315072,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/2004.pdf",
           "lugares": []
         },
         {
@@ -2398,6 +3029,8 @@
           "codigo": "2005",
           "nombre": "Belén",
           "tipo": "barrio",
+          "area_m2": 203450,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/2005.pdf",
           "lugares": []
         },
         {
@@ -2405,6 +3038,8 @@
           "codigo": "2006",
           "nombre": "Brisas de Mayo",
           "tipo": "barrio",
+          "area_m2": 236764,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/2006.pdf",
           "lugares": []
         },
         {
@@ -2412,6 +3047,8 @@
           "codigo": "2007",
           "nombre": "Tierra Blanca",
           "tipo": "barrio",
+          "area_m2": 125001,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/2007.pdf",
           "lugares": []
         },
         {
@@ -2419,6 +3056,8 @@
           "codigo": "2008",
           "nombre": "Pueblo Joven",
           "tipo": "barrio",
+          "area_m2": 75268,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/2008.pdf",
           "lugares": []
         },
         {
@@ -2426,6 +3065,8 @@
           "codigo": "2009",
           "nombre": "Cañaveralejo",
           "tipo": "barrio",
+          "area_m2": 132795,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/2009.pdf",
           "lugares": []
         },
         {
@@ -2433,6 +3074,8 @@
           "codigo": "2010",
           "nombre": "Venezuela",
           "tipo": "barrio",
+          "area_m2": 86448,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/2010.pdf",
           "lugares": []
         },
         {
@@ -2440,6 +3083,8 @@
           "codigo": "2011",
           "nombre": "Sector La Sultana",
           "tipo": "sector",
+          "area_m2": 94228,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/2011.pdf",
           "lugares": []
         }
       ]
@@ -2454,6 +3099,8 @@
           "codigo": "2101",
           "nombre": "Pizamos I",
           "tipo": "barrio",
+          "area_m2": 174385,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/2101.pdf",
           "lugares": []
         },
         {
@@ -2461,6 +3108,8 @@
           "codigo": "2102",
           "nombre": "Pizamos II",
           "tipo": "barrio",
+          "area_m2": 262710,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/2102.pdf",
           "lugares": []
         },
         {
@@ -2468,6 +3117,8 @@
           "codigo": "2103",
           "nombre": "Calimio Desepaz",
           "tipo": "barrio",
+          "area_m2": 486229,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/2103.pdf",
           "lugares": []
         },
         {
@@ -2475,6 +3126,8 @@
           "codigo": "2104",
           "nombre": "El Remanso",
           "tipo": "barrio",
+          "area_m2": 130047,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/2104.pdf",
           "lugares": []
         },
         {
@@ -2482,6 +3135,8 @@
           "codigo": "2105",
           "nombre": "Los Líderes",
           "tipo": "barrio",
+          "area_m2": 87727,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/2105.pdf",
           "lugares": []
         },
         {
@@ -2489,6 +3144,8 @@
           "codigo": "2106",
           "nombre": "Desepaz Invicali",
           "tipo": "barrio",
+          "area_m2": 292342,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/2106.pdf",
           "lugares": []
         },
         {
@@ -2496,6 +3153,8 @@
           "codigo": "2107",
           "nombre": "Compartir",
           "tipo": "barrio",
+          "area_m2": 305537,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/2107.pdf",
           "lugares": []
         },
         {
@@ -2503,6 +3162,8 @@
           "codigo": "2108",
           "nombre": "Ciudad Talanga",
           "tipo": "barrio",
+          "area_m2": 324597,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/2108.pdf",
           "lugares": []
         },
         {
@@ -2510,6 +3171,8 @@
           "codigo": "2109",
           "nombre": "Sector Villamercedes I - Villa Luz - Las Garzas",
           "tipo": "sector",
+          "area_m2": 245742,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/2109.pdf",
           "lugares": []
         },
         {
@@ -2517,6 +3180,8 @@
           "codigo": "2110",
           "nombre": "Pizamos III - Las Dalias",
           "tipo": "barrio",
+          "area_m2": 107148,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/2110.pdf",
           "lugares": []
         },
         {
@@ -2524,6 +3189,8 @@
           "codigo": "2111",
           "nombre": "Nuevo Amanecer",
           "tipo": "barrio",
+          "area_m2": 604086,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/2111.pdf",
           "lugares": []
         },
         {
@@ -2531,6 +3198,8 @@
           "codigo": "2112",
           "nombre": "Ciudadela del Rio",
           "tipo": "barrio",
+          "area_m2": 390819,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/2112.pdf",
           "lugares": []
         },
         {
@@ -2538,6 +3207,8 @@
           "codigo": "2113",
           "nombre": "Valle Grande",
           "tipo": "barrio",
+          "area_m2": 625372,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/2113.pdf",
           "lugares": []
         },
         {
@@ -2545,6 +3216,8 @@
           "codigo": "2114",
           "nombre": "Sector Planta de Tratamiento",
           "tipo": "sector",
+          "area_m2": 567187,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/2114.pdf",
           "lugares": []
         },
         {
@@ -2552,6 +3225,8 @@
           "codigo": "2115",
           "nombre": "Ciudadela Río Cauca",
           "tipo": "barrio",
+          "area_m2": 162179,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/2115.pdf",
           "lugares": []
         }
       ]
@@ -2566,6 +3241,8 @@
           "codigo": "2201",
           "nombre": "Urbanización Ciudad Jardín",
           "tipo": "barrio",
+          "area_m2": 1694399,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/2201.pdf",
           "lugares": []
         },
         {
@@ -2573,6 +3250,8 @@
           "codigo": "2202",
           "nombre": "Parcelaciones Pance",
           "tipo": "barrio",
+          "area_m2": 7968927,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/2202.pdf",
           "lugares": []
         },
         {
@@ -2580,6 +3259,8 @@
           "codigo": "2203",
           "nombre": "Urbanización Río Lili",
           "tipo": "barrio",
+          "area_m2": 227896,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/2203.pdf",
           "lugares": []
         },
         {
@@ -2587,6 +3268,8 @@
           "codigo": "2204",
           "nombre": "Ciudad Campestre",
           "tipo": "barrio",
+          "area_m2": 233118,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/2204.pdf",
           "lugares": []
         },
         {
@@ -2594,6 +3277,8 @@
           "codigo": "2205",
           "nombre": "Club Campestre",
           "tipo": "sector",
+          "area_m2": 596884,
+          "plano_oficial": "https://idesc.cali.gov.co/download/divipola/2205.pdf",
           "lugares": []
         }
       ]
