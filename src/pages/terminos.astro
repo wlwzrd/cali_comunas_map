@@ -1,0 +1,25 @@
+---
+import Documento from '../components/Documento.astro';
+import { DATOS } from '../lib/datos';
+---
+<Documento title="Términos de uso" description="Condiciones para usar Cali en Datos y reutilizar sus datos y su código.">
+  <h2>Uso del sitio</h2>
+  <p>Cali en Datos es un servicio gratuito de información de <strong>Julieta Labs Co</strong>. Al usarlo aceptas estos términos. No es un sitio oficial de la Alcaldía de Santiago de Cali ni del DANE.</p>
+
+  <h2>Exactitud de la información</h2>
+  <p>Los datos vienen de fuentes públicas y se procesan con el método descrito en <a href="/acerca/">Acerca de</a>. Hacemos lo posible por que sean correctos, pero se ofrecen <strong>tal como están, sin garantía</strong>. No sustituyen certificados ni documentos oficiales: para trámites (por ejemplo, el estrato de un predio) consulta a la entidad correspondiente.</p>
+
+  <h2>Reutilización de los datos</h2>
+  <p>Puedes descargar y reutilizar los datos (<a href="/data/cali.json">cali.json</a> y los archivos de <code>/data/geo/</code>). Al hacerlo, cita la fuente original de cada dato y a Cali en Datos, por ejemplo:</p>
+  <p class="nota">Fuente: {DATOS.fuente_barrios.nombre}; DANE, Censo Nacional de Población y Vivienda 2018. Procesado por Cali en Datos (Julieta Labs Co).</p>
+  <p>El mapa base es © colaboradores de <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> y <a href="https://openfreemap.org" target="_blank" rel="noopener">OpenFreeMap</a>.</p>
+
+  <h2>Código</h2>
+  <p>El código del sitio es software libre bajo la <a href="https://github.com/wlwzrd/cali_comunas_map/blob/master/LICENSE" target="_blank" rel="noopener">licencia MIT</a> (© 2026 Julieta Labs Co).</p>
+
+  <h2>Enlaces externos</h2>
+  <p>El sitio enlaza a páginas de otras entidades (IDESC, DANE, planos oficiales en PDF). No controlamos su contenido ni su disponibilidad.</p>
+
+  <h2>Contacto</h2>
+  <p>Preguntas sobre estos términos: <strong>julieta.labs.co@gmail.com</strong>.</p>
+</Documento>

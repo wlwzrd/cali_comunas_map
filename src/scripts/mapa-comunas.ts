@@ -14,6 +14,9 @@ const porN = new Map(datos.map((d) => [d.n, d]));
 const miles = (n: number) => Math.round(n).toLocaleString('es-CO');
 const NOMBRE_ESTRATO = ['', 'Bajo-bajo', 'Bajo', 'Medio-bajo', 'Medio', 'Medio-alto', 'Alto'];
 
+// Etiquetas que se tocan porque los centros de sus comunas están muy cerca.
+const DESPLAZAR: Record<number, [number, number]> = { 14: [-9, 0], 21: [9, 0] };
+
 let modo: Modo = 'estrato';
 let sel = 0;
 let mapa: MLMap | null = null;
@@ -95,7 +98,7 @@ async function iniciarMapa(geo: GeoJSON.FeatureCollection) {
     el.className = 'etiqueta-comuna';
     el.textContent = String(n);
     el.setAttribute('aria-hidden', 'true');
-    new maplibregl.Marker({ element: el }).setLngLat((f.geometry as GeoJSON.Point).coordinates as [number, number]).addTo(mapa);
+    new maplibregl.Marker({ element: el, offset: DESPLAZAR[n] ?? [0, 0] }).setLngLat((f.geometry as GeoJSON.Point).coordinates as [number, number]).addTo(mapa);
     el.addEventListener('click', () => mostrarFicha(n, matchMedia('(max-width: 900px)').matches));
   }
 

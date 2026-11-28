@@ -1,0 +1,29 @@
+---
+import Documento from '../components/Documento.astro';
+---
+<Documento title="Declaración de accesibilidad" description="Cómo hacemos que Cali en Datos sea usable por todas las personas, qué probamos y cómo reportar un problema.">
+  <p>Queremos que cualquier persona pueda usar Cali en Datos, incluidas quienes navegan con teclado, lector de pantalla, ampliación o baja visión de colores. Nuestro objetivo es cumplir las <a href="https://www.w3.org/TR/WCAG22/" target="_blank" rel="noopener">Pautas de Accesibilidad para el Contenido Web (WCAG) 2.2, nivel AA</a>.</p>
+
+  <h2>Qué hicimos</h2>
+  <ul>
+    <li><strong>Alternativa a los mapas:</strong> todo lo que muestra un mapa también está en una tabla ordenable o filtrable, con encabezados y descripción para lectores de pantalla.</li>
+    <li><strong>Teclado:</strong> enlace para saltar al contenido, foco visible en todos los controles, buscador manejable con flechas, Enter y Escape, y tablas cuyas filas se abren con un enlace.</li>
+    <li><strong>Color:</strong> contraste de texto de al menos 4,5:1 en modo claro y oscuro. Las escalas de los mapas usan un solo tono de claro a oscuro, legibles con daltonismo, y siempre van con una leyenda con números.</li>
+    <li><strong>Gráficas:</strong> cada gráfica tiene una descripción en texto con sus valores, y los valores también aparecen escritos junto a las barras.</li>
+    <li><strong>Lenguaje claro:</strong> nombres en español sencillo, números con formato colombiano y unidades siempre visibles.</li>
+    <li><strong>Movimiento:</strong> se respetan las preferencias del sistema para reducir animaciones.</li>
+  </ul>
+
+  <h2>Cómo lo probamos</h2>
+  <p>Cada cambio al sitio pasa automáticamente por una auditoría con axe-core (WCAG 2.2 A y AA) en modo claro y oscuro, y por Lighthouse, antes de publicarse. Además revisamos a mano la navegación con teclado.</p>
+
+  <h2>Limitaciones conocidas</h2>
+  <ul>
+    <li>Dentro del mapa interactivo se puede mover y acercar con teclado, pero elegir una comuna o barrio en el mapa requiere ratón o pantalla táctil. Con teclado se hace desde las tablas o el buscador, que ofrecen la misma información.</li>
+    <li>Los nombres de lugares del mapa base vienen de OpenStreetMap y no se leen con lector de pantalla.</li>
+    <li>Los planos oficiales en PDF son de la Alcaldía y pueden no ser accesibles.</li>
+  </ul>
+
+  <h2>Reporta un problema</h2>
+  <p class="nota">Si algo no te funciona, escríbenos a <strong>julieta.labs.co@gmail.com</strong> contando qué página, qué intentabas hacer y qué tecnología usas (por ejemplo, el lector de pantalla). Intentamos responder en menos de 10 días hábiles.</p>
+</Documento>

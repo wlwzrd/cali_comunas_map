@@ -1,0 +1,27 @@
+---
+// Plantilla de páginas de texto (Acerca de, Privacidad, Términos, Accesibilidad).
+import Base from '../layouts/Base.astro';
+
+interface Props { title: string; description: string; actualizado?: string }
+const { title, description, actualizado = '28 de noviembre de 2026' } = Astro.props;
+---
+<Base title={title} description={description}>
+  <article class="wrap doc">
+    <nav aria-label="Ruta de navegación" class="crumbs"><a href="/">Cali</a><span aria-hidden="true">›</span><span aria-current="page">{title}</span></nav>
+    <h1>{title}</h1>
+    <p class="upd">Última actualización: {actualizado}</p>
+    <slot />
+  </article>
+</Base>
+
+<style>
+  .doc { padding-block: 20px 8px; max-width: 780px; }
+  .crumbs { display: flex; gap: 8px; font-size: 14px; color: var(--muted); }
+  h1 { font-size: clamp(28px, 3.6vw, 38px); line-height: 1.1; letter-spacing: -.02em; margin: 6px 0 4px; font-weight: 800; }
+  .upd { color: var(--muted); font-size: 14px; margin: 0 0 24px; }
+  .doc :global(h2) { font-size: 20px; margin: 32px 0 8px; letter-spacing: -.01em; }
+  .doc :global(p), .doc :global(li) { max-width: 68ch; }
+  .doc :global(ul) { padding-left: 22px; }
+  .doc :global(li) { margin-bottom: 6px; }
+  .doc :global(.nota) { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r); padding: 14px 16px; }
+</style>
