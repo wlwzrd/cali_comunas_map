@@ -1029,7 +1029,7 @@ for (var i = 0, len = zones.length; i < len; i++) {
 
     el.mouseout(function(e){
         this.attr({
-            fill: '#E38100'
+            fill: this.data('fill') || '#E38100'
         });
     });
 

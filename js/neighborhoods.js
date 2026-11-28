@@ -37,6 +37,88 @@
     return ha.toLocaleString('es-CO', { maximumFractionDigits: ha < 10 ? 1 : 0 }) + ' ha';
   }
 
+  function miles(n) { return Number(n).toLocaleString('es-CO'); }
+
+  function pct(parte, total) {
+    if (!total) return '0 %';
+    var v = parte * 100 / total;
+    return v.toLocaleString('es-CO', { maximumFractionDigits: v < 10 ? 1 : 0 }) + ' %';
+  }
+
+  var ESTRATOS = ['', 'Bajo-bajo', 'Bajo', 'Medio-bajo', 'Medio', 'Medio-alto', 'Alto'];
+  var EDADES = [['0_9', '0-9'], ['10_19', '10-19'], ['20_29', '20-29'], ['30_39', '30-39'], ['40_49', '40-49'],
+    ['50_59', '50-59'], ['60_69', '60-69'], ['70_79', '70-79'], ['80_mas', '80+']];
+
+  function areaComuna(c) {
+    return c.barrios.reduce(function (t, b) { return t + (b.area_m2 || 0); }, 0);
+  }
+
+  // Bloque de demografía (Censo 2018 + estrato) para un barrio o una comuna.
+  function renderDemografia(d, areaM2) {
+    if (!d) return '';
+    var fuente = state.data.fuente_demografia || {};
+    var tarjetas = [];
+    function tarjeta(icono, valor, etiqueta) {
+      tarjetas.push('<div class="dm-card"><i class="material-icons">' + icono + '</i><strong>' + valor +
+        '</strong><span>' + etiqueta + '</span></div>');
+    }
+    tarjeta('groups', miles(d.poblacion), 'habitantes');
+    tarjeta('family_restroom', miles(d.hogares), 'hogares');
+    tarjeta('house', miles(d.viviendas), 'viviendas');
+    if (areaM2 && d.poblacion) {
+      tarjeta('density_medium', miles(Math.round(d.poblacion / (areaM2 / 10000))), 'hab/ha');
+    }
+    if (d.hogares) {
+      tarjeta('person', (d.poblacion / d.hogares).toLocaleString('es-CO', { maximumFractionDigits: 1 }), 'personas por hogar');
+    }
+
+    var html = '<section class="dm"><h5 class="dm-title"><i class="material-icons">insights</i>Demografía</h5>';
+
+    if (d.poblacion) {
+      html += '<div class="dm-cards">' + tarjetas.join('') + '</div>';
+      var sexo = d.hombres + d.mujeres;
+      html += '<div class="dm-row"><h6>Sexo</h6><div class="dm-sexo">' +
+        '<span class="dm-sexo-m" style="width:' + (sexo ? d.mujeres * 100 / sexo : 50) + '%"></span>' +
+        '<span class="dm-sexo-h"></span></div>' +
+        '<div class="dm-legend"><span><i class="dm-dot m"></i>Mujeres ' + pct(d.mujeres, sexo) + '</span>' +
+        '<span><i class="dm-dot h"></i>Hombres ' + pct(d.hombres, sexo) + '</span></div></div>';
+
+      var maxEdad = Math.max.apply(null, EDADES.map(function (e) { return d.edades[e[0]] || 0; })) || 1;
+      html += '<div class="dm-row"><h6>Edades</h6><div class="dm-edades">' + EDADES.map(function (e) {
+        var n = d.edades[e[0]] || 0;
+        return '<div class="dm-edad"><span class="dm-edad-label">' + e[1] + '</span>' +
+          '<span class="dm-edad-bar"><span style="width:' + (n * 100 / maxEdad) + '%"></span></span>' +
+          '<span class="dm-edad-val">' + pct(n, d.poblacion) + '</span></div>';
+      }).join('') + '</div></div>';
+    } else {
+      html += '<p class="dm-nodata">El Censo 2018 no registra población en este territorio.</p>';
+    }
+
+    if (d.predios_residenciales) {
+      var segs = '', leyenda = '';
+      for (var i = 1; i <= 6; i++) {
+        var n = d.estratos[String(i)] || 0;
+        if (n) segs += '<span class="e' + i + '" style="width:' + (n * 100 / d.predios_residenciales) +
+          '%" title="Estrato ' + i + ': ' + pct(n, d.predios_residenciales) + '"></span>';
+        if (n) leyenda += '<span' + (i === d.estrato_predominante ? ' class="pred"' : '') + '><i class="dm-dot e' + i + '"></i>' +
+          i + ' ' + ESTRATOS[i] + ' ' + pct(n, d.predios_residenciales) + '</span>';
+      }
+      html += '<div class="dm-row"><h6>Estrato <span class="dm-pred e' + d.estrato_predominante + '">Predomina ' +
+        d.estrato_predominante + ' · ' + ESTRATOS[d.estrato_predominante] + '</span></h6>' +
+        '<div class="dm-estratos">' + segs + '</div><div class="dm-legend">' + leyenda + '</div>' +
+        '<p class="dm-note">' + plural(d.predios_residenciales, 'predio residencial', 'predios residenciales').replace(/^\d+/, miles(d.predios_residenciales)) + '</p></div>';
+    } else {
+      html += '<p class="dm-nodata">No hay predios residenciales estratificados.</p>';
+    }
+
+    html += '<p class="dm-source">Fuentes: ' +
+      (fuente.poblacion ? '<a target="_blank" rel="noopener" href="' + esc(fuente.poblacion.url) + '">DANE, Censo 2018</a>' : 'DANE, Censo 2018') +
+      ' (población por manzana) y ' +
+      (fuente.estrato ? '<a target="_blank" rel="noopener" href="' + esc(fuente.estrato.url) + '">IDESC, estratificación</a>' : 'IDESC, estratificación') +
+      ' (predios residenciales).</p></section>';
+    return html;
+  }
+
   function getParams() {
     var params = {};
     window.location.search.replace(/^\?/, '').split('&').forEach(function (pair) {
@@ -86,6 +168,8 @@
       '<span class="nb-stat"><i class="material-icons">home_work</i>' + plural(nBarrios, 'barrio', 'barrios') + '</span>' +
       (nSectores ? '<span class="nb-stat sector"><i class="material-icons">domain</i>' + plural(nSectores, 'sector', 'sectores') + '</span>' : '') +
       (areaTotal ? '<span class="nb-stat"><i class="material-icons">square_foot</i>' + hectareas(areaTotal) + '</span>' : '') +
+      (c.demografia && c.demografia.poblacion ? '<span class="nb-stat"><i class="material-icons">groups</i>' + miles(c.demografia.poblacion) + ' habitantes</span>' : '') +
+      (c.demografia && c.demografia.estrato_predominante ? '<span class="nb-stat"><i class="material-icons">stairs</i>Estrato predominante ' + c.demografia.estrato_predominante + '</span>' : '') +
       '<span class="nb-stat"><i class="material-icons">place</i>' + plural(contarLugares(c), 'lugar', 'lugares') + '</span>';
 
     var crumbWrap = $('crumb-barrio-wrap');
@@ -122,6 +206,9 @@
         '" data-id="' + esc(b.id) + '">' +
         (sector ? '<i class="material-icons nb-sector-icon">domain</i>' : '') +
         '<span class="nb-barrio-name">' + esc(b.nombre) + '</span>' +
+        (b.demografia && b.demografia.estrato_predominante ?
+          '<span class="nb-estrato e' + b.demografia.estrato_predominante + '" title="Estrato predominante ' +
+          b.demografia.estrato_predominante + '">E' + b.demografia.estrato_predominante + '</span>' : '') +
         '<span class="nb-count' + (n ? '' : ' zero') + '">' + n + '</span>' +
         '</button></li>';
     }
@@ -163,7 +250,8 @@
     if (!b) {
       box.innerHTML = '<div class="nb-empty"><i class="material-icons">place</i>' +
         '<p>' + (state.comuna.barrios.length ? 'Selecciona un barrio para ver sus lugares de interés.' :
-          'Esta comuna todavía no tiene barrios cargados.') + '</p></div>';
+          'Esta comuna todavía no tiene barrios cargados.') + '</p></div>' +
+        renderDemografia(state.comuna.demografia, areaComuna(state.comuna));
       return;
     }
 
@@ -206,6 +294,8 @@
         (b.plano_oficial ? '<a class="nb-fact nb-plano" target="_blank" rel="noopener" href="' + esc(b.plano_oficial) + '">' +
           '<i class="material-icons">picture_as_pdf</i>Ver plano oficial</a>' : '') +
       '</div>' +
+      renderDemografia(b.demografia, b.area_m2) +
+      '<h5 class="dm-title"><i class="material-icons">place</i>Lugares de interés</h5>' +
       '<div class="nb-chips">' + chips + '</div>' +
       body;
   }
