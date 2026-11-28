@@ -107,7 +107,8 @@
       var n = (b.lugares || []).length;
       var active = state.barrio && state.barrio.id === b.id ? ' active' : '';
       return '<li><button type="button" class="nb-barrio' + active + '" data-id="' + esc(b.id) + '">' +
-        '<span class="nb-barrio-name">' + esc(b.nombre) + '</span>' +
+        '<span class="nb-barrio-name">' + esc(b.nombre) +
+          (b.tipo === 'sector' ? ' <small class="nb-tag">Sector</small>' : '') + '</span>' +
         '<span class="nb-count' + (n ? '' : ' zero') + '">' + n + '</span>' +
         '</button></li>';
     }).join('');
@@ -174,7 +175,9 @@
 
     box.innerHTML =
       '<div class="nb-detail-head">' +
-        '<div><h4>' + esc(b.nombre) + '</h4><code class="nb-id">' + esc(b.id) + '</code></div>' +
+        '<div><h4>' + esc(b.nombre) + '</h4><code class="nb-id">' + esc(b.id) + '</code>' +
+          (b.codigo ? ' <span class="nb-codigo">Código oficial ' + esc(b.codigo) + '</span>' : '') +
+          (b.tipo === 'sector' ? ' <small class="nb-tag">Sector</small>' : '') + '</div>' +
         '<span class="nb-stat"><i class="material-icons">place</i>' + plural(lugares.length, 'lugar', 'lugares') + '</span>' +
       '</div>' +
       '<div class="nb-chips">' + chips + '</div>' +

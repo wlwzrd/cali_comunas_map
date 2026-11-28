@@ -1,6 +1,12 @@
 {
   "version": 1,
   "ciudad": "Santiago de Cali",
+  "fuente_barrios": {
+    "nombre": "IDESC - Alcaldía de Santiago de Cali, capa dapm:pdt_dpa_barrios_sectores",
+    "normativa": "Decreto 0636 de 2026",
+    "actualizado": "2026-07-24",
+    "url": "https://datos.cali.gov.co/dataset/servicio-wms-barrios-de-cali"
+  },
   "categorias": [
     {
       "id": "supermercado",
@@ -48,97 +54,1751 @@
       "id": "C01",
       "numero": 1,
       "nombre": "Comuna 1",
-      "barrios": []
+      "barrios": [
+        {
+          "id": "C01-B01",
+          "codigo": "0101",
+          "nombre": "Terrón Colorado",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C01-B02",
+          "codigo": "0102",
+          "nombre": "Vista Hermosa",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C01-B03",
+          "codigo": "0103",
+          "nombre": "Patio Bonito",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C01-B04",
+          "codigo": "0104",
+          "nombre": "Aguacatal",
+          "tipo": "barrio",
+          "lugares": []
+        }
+      ]
     },
     {
       "id": "C02",
       "numero": 2,
       "nombre": "Comuna 2",
-      "barrios": []
+      "barrios": [
+        {
+          "id": "C02-B01",
+          "codigo": "0201",
+          "nombre": "Santa Rita",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C02-B02",
+          "codigo": "0202",
+          "nombre": "Santa Teresita",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C02-B03",
+          "codigo": "0203",
+          "nombre": "Arboledas",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C02-B04",
+          "codigo": "0204",
+          "nombre": "Normandía",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C02-B05",
+          "codigo": "0205",
+          "nombre": "Juanambú",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C02-B06",
+          "codigo": "0206",
+          "nombre": "Centenario",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C02-B07",
+          "codigo": "0207",
+          "nombre": "Granada",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C02-B08",
+          "codigo": "0208",
+          "nombre": "Versalles",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C02-B09",
+          "codigo": "0209",
+          "nombre": "San Vicente",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C02-B10",
+          "codigo": "0210",
+          "nombre": "Santa Mónica",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C02-B11",
+          "codigo": "0211",
+          "nombre": "Prados del Norte",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C02-B12",
+          "codigo": "0212",
+          "nombre": "La Flora",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C02-B13",
+          "codigo": "0213",
+          "nombre": "La Campiña",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C02-B14",
+          "codigo": "0214",
+          "nombre": "La Paz",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C02-B15",
+          "codigo": "0215",
+          "nombre": "El Bosque",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C02-B16",
+          "codigo": "0216",
+          "nombre": "Menga",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C02-B17",
+          "codigo": "0217",
+          "nombre": "Ciudad Los Álamos",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C02-B18",
+          "codigo": "0218",
+          "nombre": "Chipichape",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C02-B19",
+          "codigo": "0219",
+          "nombre": "Brisas de los Álamos",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C02-B20",
+          "codigo": "0220",
+          "nombre": "Urbanización La Merced",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C02-B21",
+          "codigo": "0221",
+          "nombre": "Vipasa",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C02-B22",
+          "codigo": "0222",
+          "nombre": "Urbanización La Flora",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C02-B23",
+          "codigo": "0223",
+          "nombre": "Sector Altos de Menga",
+          "tipo": "sector",
+          "lugares": []
+        },
+        {
+          "id": "C02-B24",
+          "codigo": "0224",
+          "nombre": "Alto Normandía",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C02-B25",
+          "codigo": "0225",
+          "nombre": "Senderos de La Flora",
+          "tipo": "barrio",
+          "lugares": []
+        }
+      ]
     },
     {
       "id": "C03",
       "numero": 3,
       "nombre": "Comuna 3",
-      "barrios": []
+      "barrios": [
+        {
+          "id": "C03-B01",
+          "codigo": "0301",
+          "nombre": "El Nacional",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C03-B02",
+          "codigo": "0302",
+          "nombre": "El Peñón",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C03-B03",
+          "codigo": "0303",
+          "nombre": "San Antonio",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C03-B04",
+          "codigo": "0304",
+          "nombre": "San Cayetano",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C03-B05",
+          "codigo": "0305",
+          "nombre": "Los Libertadores",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C03-B06",
+          "codigo": "0306",
+          "nombre": "San Juan Bosco",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C03-B07",
+          "codigo": "0307",
+          "nombre": "Santa Rosa",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C03-B08",
+          "codigo": "0308",
+          "nombre": "La Merced",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C03-B09",
+          "codigo": "0309",
+          "nombre": "San Pascual",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C03-B10",
+          "codigo": "0310",
+          "nombre": "Ciudad Paraíso",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C03-B11",
+          "codigo": "0311",
+          "nombre": "San Pedro",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C03-B12",
+          "codigo": "0312",
+          "nombre": "San Nicolás",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C03-B13",
+          "codigo": "0313",
+          "nombre": "El Manantial",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C03-B14",
+          "codigo": "0314",
+          "nombre": "El Piloto",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C03-B15",
+          "codigo": "0315",
+          "nombre": "Navarro - La Chanca",
+          "tipo": "barrio",
+          "lugares": []
+        }
+      ]
     },
     {
       "id": "C04",
       "numero": 4,
       "nombre": "Comuna 4",
-      "barrios": []
+      "barrios": [
+        {
+          "id": "C04-B01",
+          "codigo": "0401",
+          "nombre": "Jorge Isaacs",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C04-B02",
+          "codigo": "0402",
+          "nombre": "Santander",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C04-B03",
+          "codigo": "0403",
+          "nombre": "Porvenir",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C04-B04",
+          "codigo": "0404",
+          "nombre": "Las Delicias",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C04-B05",
+          "codigo": "0405",
+          "nombre": "Manzanares",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C04-B06",
+          "codigo": "0406",
+          "nombre": "Salomia",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C04-B07",
+          "codigo": "0407",
+          "nombre": "Fátima",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C04-B08",
+          "codigo": "0408",
+          "nombre": "Sultana - Berlín - San Francisco",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C04-B10",
+          "codigo": "0410",
+          "nombre": "Popular",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C04-B11",
+          "codigo": "0411",
+          "nombre": "Ignacio Rengifo",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C04-B12",
+          "codigo": "0412",
+          "nombre": "Guillermo Valencia",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C04-B13",
+          "codigo": "0413",
+          "nombre": "La Isla",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C04-B14",
+          "codigo": "0414",
+          "nombre": "Marco Fidel Suárez",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C04-B15",
+          "codigo": "0415",
+          "nombre": "Evaristo García",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C04-B16",
+          "codigo": "0416",
+          "nombre": "La Esmeralda",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C04-B17",
+          "codigo": "0417",
+          "nombre": "Bolivariano",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C04-B18",
+          "codigo": "0418",
+          "nombre": "Olaya Herrera",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C04-B19",
+          "codigo": "0419",
+          "nombre": "Unidad Residencial Bueno Madrid",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C04-B20",
+          "codigo": "0420",
+          "nombre": "Flora Industrial",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C04-B21",
+          "codigo": "0421",
+          "nombre": "Calima",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C04-B22",
+          "codigo": "0422",
+          "nombre": "La Alianza",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C04-B23",
+          "codigo": "0423",
+          "nombre": "Sector Industria de Licores",
+          "tipo": "sector",
+          "lugares": []
+        }
+      ]
     },
     {
       "id": "C05",
       "numero": 5,
       "nombre": "Comuna 5",
-      "barrios": []
+      "barrios": [
+        {
+          "id": "C05-B01",
+          "codigo": "0501",
+          "nombre": "El Sena",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C05-B02",
+          "codigo": "0502",
+          "nombre": "Los Andes",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C05-B03",
+          "codigo": "0503",
+          "nombre": "Los Guayacanes",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C05-B04",
+          "codigo": "0504",
+          "nombre": "Chiminangos Segunda Etapa",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C05-B05",
+          "codigo": "0505",
+          "nombre": "Chiminangos Primera Etapa",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C05-B06",
+          "codigo": "0506",
+          "nombre": "Metropolitano del Norte",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C05-B07",
+          "codigo": "0507",
+          "nombre": "Los Parques - Barranquilla",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C05-B08",
+          "codigo": "0508",
+          "nombre": "Villa del Sol",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C05-B09",
+          "codigo": "0509",
+          "nombre": "Paseo de Los Almendros",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C05-B10",
+          "codigo": "0510",
+          "nombre": "Los Andes B - La Riviera",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C05-B11",
+          "codigo": "0511",
+          "nombre": "Torres de Comfandi",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C05-B12",
+          "codigo": "0512",
+          "nombre": "Villa del Prado - El Guabito",
+          "tipo": "barrio",
+          "lugares": []
+        }
+      ]
     },
     {
       "id": "C06",
       "numero": 6,
       "nombre": "Comuna 6",
-      "barrios": []
+      "barrios": [
+        {
+          "id": "C06-B01",
+          "codigo": "0601",
+          "nombre": "San Luis",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C06-B02",
+          "codigo": "0602",
+          "nombre": "Jorge Eliécer Gaitán",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C06-B03",
+          "codigo": "0603",
+          "nombre": "Paso del Comercio",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C06-B04",
+          "codigo": "0604",
+          "nombre": "Los Alcázares Primera Etapa",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C06-B05",
+          "codigo": "0605",
+          "nombre": "Petecuy Primera Etapa",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C06-B06",
+          "codigo": "0606",
+          "nombre": "Petecuy Segunda Etapa",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C06-B07",
+          "codigo": "0607",
+          "nombre": "La Rivera Primera Etapa",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C06-B08",
+          "codigo": "0608",
+          "nombre": "Los Guaduales",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C06-B09",
+          "codigo": "0609",
+          "nombre": "Petecuy Tercera Etapa",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C06-B10",
+          "codigo": "0610",
+          "nombre": "Ciudadela Floralia",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C06-B11",
+          "codigo": "0611",
+          "nombre": "Los Alcázares Segunda Etapa",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C06-B12",
+          "codigo": "0612",
+          "nombre": "Los Alcázares Tercera Etapa",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C06-B13",
+          "codigo": "0613",
+          "nombre": "Fonaviemcali",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C06-B14",
+          "codigo": "0614",
+          "nombre": "San Luis II",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C06-B15",
+          "codigo": "0615",
+          "nombre": "Urbanización Calimio",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C06-B16",
+          "codigo": "0616",
+          "nombre": "Puente del Comercio",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C06-B17",
+          "codigo": "0617",
+          "nombre": "Portada de Comfandi - Las Encinas",
+          "tipo": "barrio",
+          "lugares": []
+        }
+      ]
     },
     {
       "id": "C07",
       "numero": 7,
       "nombre": "Comuna 7",
-      "barrios": []
+      "barrios": [
+        {
+          "id": "C07-B01",
+          "codigo": "0701",
+          "nombre": "Alfonso Lopez Pumarejo 1a Etapa",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C07-B02",
+          "codigo": "0702",
+          "nombre": "Alfonso Lopez Pumarejo 2a Etapa",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C07-B03",
+          "codigo": "0703",
+          "nombre": "Alfonso Lopez Pumarejo 3a Etapa",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C07-B05",
+          "codigo": "0705",
+          "nombre": "Puerto Mallarino",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C07-B06",
+          "codigo": "0706",
+          "nombre": "Urbanización El Ángel del Hogar",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C07-B07",
+          "codigo": "0707",
+          "nombre": "Siete de Agosto",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C07-B08",
+          "codigo": "0708",
+          "nombre": "Los Pinos",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C07-B09",
+          "codigo": "0709",
+          "nombre": "San Marino",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C07-B10",
+          "codigo": "0710",
+          "nombre": "Las Ceibas",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C07-B11",
+          "codigo": "0711",
+          "nombre": "Sector Base Aérea",
+          "tipo": "sector",
+          "lugares": []
+        },
+        {
+          "id": "C07-B12",
+          "codigo": "0712",
+          "nombre": "Sector Parque de la Caña",
+          "tipo": "sector",
+          "lugares": []
+        },
+        {
+          "id": "C07-B13",
+          "codigo": "0713",
+          "nombre": "Fepicol",
+          "tipo": "barrio",
+          "lugares": []
+        }
+      ]
     },
     {
       "id": "C08",
       "numero": 8,
       "nombre": "Comuna 8",
-      "barrios": []
+      "barrios": [
+        {
+          "id": "C08-B01",
+          "codigo": "0801",
+          "nombre": "Primitivo Crespo",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C08-B02",
+          "codigo": "0802",
+          "nombre": "Simón Bolívar",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C08-B03",
+          "codigo": "0803",
+          "nombre": "Saavedra Galindo",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C08-B04",
+          "codigo": "0804",
+          "nombre": "Rafael Uribe Uribe",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C08-B05",
+          "codigo": "0805",
+          "nombre": "Santa Mónica Popular",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C08-B06",
+          "codigo": "0806",
+          "nombre": "La Floresta",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C08-B07",
+          "codigo": "0807",
+          "nombre": "Benjamín Herrera",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C08-B08",
+          "codigo": "0808",
+          "nombre": "Municipal",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C08-B09",
+          "codigo": "0809",
+          "nombre": "Industrial",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C08-B10",
+          "codigo": "0810",
+          "nombre": "El Troncal",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C08-B11",
+          "codigo": "0811",
+          "nombre": "Las Américas",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C08-B12",
+          "codigo": "0812",
+          "nombre": "Atanasio Girardot",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C08-B13",
+          "codigo": "0813",
+          "nombre": "Santa Fé",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C08-B14",
+          "codigo": "0814",
+          "nombre": "Chapinero",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C08-B15",
+          "codigo": "0815",
+          "nombre": "Villa Colombia",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C08-B16",
+          "codigo": "0816",
+          "nombre": "El Trébol",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C08-B17",
+          "codigo": "0817",
+          "nombre": "La Base",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C08-B18",
+          "codigo": "0818",
+          "nombre": "Urbanización La Nueva Base",
+          "tipo": "barrio",
+          "lugares": []
+        }
+      ]
     },
     {
       "id": "C09",
       "numero": 9,
       "nombre": "Comuna 9",
-      "barrios": []
+      "barrios": [
+        {
+          "id": "C09-B01",
+          "codigo": "0901",
+          "nombre": "Alameda",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C09-B02",
+          "codigo": "0902",
+          "nombre": "Bretaña",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C09-B03",
+          "codigo": "0903",
+          "nombre": "Junín",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C09-B04",
+          "codigo": "0904",
+          "nombre": "Guayaquil",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C09-B05",
+          "codigo": "0905",
+          "nombre": "Aranjuez",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C09-B06",
+          "codigo": "0906",
+          "nombre": "Manuel María Buenaventura",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C09-B07",
+          "codigo": "0907",
+          "nombre": "Santa Mónica Belalcázar",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C09-B08",
+          "codigo": "0908",
+          "nombre": "Belalcázar",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C09-B09",
+          "codigo": "0909",
+          "nombre": "Sucre",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C09-B10",
+          "codigo": "0910",
+          "nombre": "Barrio Obrero",
+          "tipo": "barrio",
+          "lugares": []
+        }
+      ]
     },
     {
       "id": "C10",
       "numero": 10,
       "nombre": "Comuna 10",
-      "barrios": []
+      "barrios": [
+        {
+          "id": "C10-B01",
+          "codigo": "1001",
+          "nombre": "El Dorado",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C10-B02",
+          "codigo": "1002",
+          "nombre": "El Guabal",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C10-B03",
+          "codigo": "1003",
+          "nombre": "La Libertad",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C10-B04",
+          "codigo": "1004",
+          "nombre": "Santa Elena",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C10-B05",
+          "codigo": "1005",
+          "nombre": "Las Acacias",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C10-B06",
+          "codigo": "1006",
+          "nombre": "Santo Domingo",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C10-B07",
+          "codigo": "1007",
+          "nombre": "Jorge Zawadsky",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C10-B08",
+          "codigo": "1008",
+          "nombre": "Olímpico",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C10-B09",
+          "codigo": "1009",
+          "nombre": "Cristóbal Colón",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C10-B10",
+          "codigo": "1010",
+          "nombre": "La Selva",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C10-B11",
+          "codigo": "1011",
+          "nombre": "Departamental",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C10-B12",
+          "codigo": "1012",
+          "nombre": "Pasoancho",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C10-B13",
+          "codigo": "1013",
+          "nombre": "Panamericano",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C10-B14",
+          "codigo": "1014",
+          "nombre": "Colseguros Andes",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C10-B15",
+          "codigo": "1015",
+          "nombre": "San Cristóbal",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C10-B16",
+          "codigo": "1016",
+          "nombre": "Las Granjas",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C10-B17",
+          "codigo": "1017",
+          "nombre": "San Judas Tadeo I",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C10-B18",
+          "codigo": "1018",
+          "nombre": "San Judas Tadeo II",
+          "tipo": "barrio",
+          "lugares": []
+        }
+      ]
     },
     {
       "id": "C11",
       "numero": 11,
       "nombre": "Comuna 11",
-      "barrios": []
+      "barrios": [
+        {
+          "id": "C11-B01",
+          "codigo": "1101",
+          "nombre": "San Carlos",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C11-B02",
+          "codigo": "1102",
+          "nombre": "Maracaibo",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C11-B03",
+          "codigo": "1103",
+          "nombre": "La Independencia",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C11-B04",
+          "codigo": "1104",
+          "nombre": "La Esperanza",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C11-B05",
+          "codigo": "1105",
+          "nombre": "Urbanización Boyaca",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C11-B06",
+          "codigo": "1106",
+          "nombre": "El Jardín",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C11-B07",
+          "codigo": "1107",
+          "nombre": "La Fortaleza",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C11-B08",
+          "codigo": "1108",
+          "nombre": "El Recuerdo",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C11-B09",
+          "codigo": "1109",
+          "nombre": "Aguablanca",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C11-B10",
+          "codigo": "1110",
+          "nombre": "El Prado",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C11-B11",
+          "codigo": "1111",
+          "nombre": "20 de Julio",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C11-B12",
+          "codigo": "1112",
+          "nombre": "Prados de Oriente",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C11-B13",
+          "codigo": "1113",
+          "nombre": "Los Sauces - Ciudad Modelo",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C11-B14",
+          "codigo": "1114",
+          "nombre": "Villa del Sur",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C11-B15",
+          "codigo": "1115",
+          "nombre": "José Holguín Garcés",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C11-B16",
+          "codigo": "1116",
+          "nombre": "León XIII",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C11-B17",
+          "codigo": "1117",
+          "nombre": "José María Córdoba",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C11-B18",
+          "codigo": "1118",
+          "nombre": "San Pedro Claver",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C11-B19",
+          "codigo": "1119",
+          "nombre": "Los Conquistadores",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C11-B20",
+          "codigo": "1120",
+          "nombre": "La Gran Colombia",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C11-B21",
+          "codigo": "1121",
+          "nombre": "San Benito",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C11-B22",
+          "codigo": "1122",
+          "nombre": "Primavera",
+          "tipo": "barrio",
+          "lugares": []
+        }
+      ]
     },
     {
       "id": "C12",
       "numero": 12,
       "nombre": "Comuna 12",
-      "barrios": []
+      "barrios": [
+        {
+          "id": "C12-B01",
+          "codigo": "1201",
+          "nombre": "Villanueva",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C12-B02",
+          "codigo": "1202",
+          "nombre": "Asturias",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C12-B03",
+          "codigo": "1203",
+          "nombre": "Eduardo Santos",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C12-B04",
+          "codigo": "1204",
+          "nombre": "Alfonso Barberena A.",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C12-B05",
+          "codigo": "1205",
+          "nombre": "El Paraíso",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C12-B06",
+          "codigo": "1206",
+          "nombre": "Fenalco Kennedy",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C12-B07",
+          "codigo": "1207",
+          "nombre": "Nueva Floresta",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C12-B08",
+          "codigo": "1208",
+          "nombre": "Julio Rincón",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C12-B09",
+          "codigo": "1209",
+          "nombre": "Doce de Octubre",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C12-B10",
+          "codigo": "1210",
+          "nombre": "El Rodeo",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C12-B11",
+          "codigo": "1211",
+          "nombre": "Sindical",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C12-B12",
+          "codigo": "1212",
+          "nombre": "Bello Horizonte",
+          "tipo": "barrio",
+          "lugares": []
+        }
+      ]
     },
     {
       "id": "C13",
       "numero": 13,
       "nombre": "Comuna 13",
-      "barrios": []
+      "barrios": [
+        {
+          "id": "C13-B01",
+          "codigo": "1301",
+          "nombre": "Ulpiano Lloreda",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C13-B02",
+          "codigo": "1302",
+          "nombre": "El Vergel",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C13-B03",
+          "codigo": "1303",
+          "nombre": "El Poblado I",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C13-B04",
+          "codigo": "1304",
+          "nombre": "El Poblado II",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C13-B05",
+          "codigo": "1305",
+          "nombre": "Los Comuneros II Etapa",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C13-B06",
+          "codigo": "1306",
+          "nombre": "Ricardo Balcázar",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C13-B07",
+          "codigo": "1307",
+          "nombre": "Omar Torrijos",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C13-B08",
+          "codigo": "1308",
+          "nombre": "El Diamante",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C13-B09",
+          "codigo": "1309",
+          "nombre": "Lleras Restrepo",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C13-B10",
+          "codigo": "1310",
+          "nombre": "Villa del Lago",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C13-B11",
+          "codigo": "1311",
+          "nombre": "Los Robles",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C13-B12",
+          "codigo": "1312",
+          "nombre": "Rodrigo Lara Bonilla",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C13-B13",
+          "codigo": "1313",
+          "nombre": "Charco Azul",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C13-B14",
+          "codigo": "1314",
+          "nombre": "Villablanca",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C13-B15",
+          "codigo": "1315",
+          "nombre": "Calipso",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C13-B16",
+          "codigo": "1316",
+          "nombre": "Yira Castro",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C13-B17",
+          "codigo": "1317",
+          "nombre": "Lleras Restrepo II",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C13-B18",
+          "codigo": "1318",
+          "nombre": "Marroquín III",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C13-B19",
+          "codigo": "1319",
+          "nombre": "Los Lagos",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C13-B20",
+          "codigo": "1320",
+          "nombre": "Sector Laguna del Pondaje",
+          "tipo": "sector",
+          "lugares": []
+        },
+        {
+          "id": "C13-B21",
+          "codigo": "1321",
+          "nombre": "El Pondaje",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C13-B22",
+          "codigo": "1322",
+          "nombre": "Asprosocial - Diamante",
+          "tipo": "barrio",
+          "lugares": []
+        }
+      ]
     },
     {
       "id": "C14",
       "numero": 14,
       "nombre": "Comuna 14",
-      "barrios": []
+      "barrios": [
+        {
+          "id": "C14-B01",
+          "codigo": "1401",
+          "nombre": "Alfonso Bonilla Aragón",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C14-B02",
+          "codigo": "1402",
+          "nombre": "Alirio Mora Beltrán",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C14-B03",
+          "codigo": "1403",
+          "nombre": "Manuela Beltrán",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C14-B04",
+          "codigo": "1404",
+          "nombre": "Las Orquídeas",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C14-B05",
+          "codigo": "1405",
+          "nombre": "José Manuel Marroquín Segunda Etapa",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C14-B06",
+          "codigo": "1406",
+          "nombre": "José Manuel Marroquín Primera Etapa",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C14-B07",
+          "codigo": "1407",
+          "nombre": "Puerta del Sol",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C14-B08",
+          "codigo": "1408",
+          "nombre": "Los Naranjos I",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C14-B09",
+          "codigo": "1409",
+          "nombre": "Promociones Populares B",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C14-B10",
+          "codigo": "1410",
+          "nombre": "Los Naranjos II",
+          "tipo": "barrio",
+          "lugares": []
+        }
+      ]
     },
     {
       "id": "C15",
       "numero": 15,
       "nombre": "Comuna 15",
-      "barrios": []
+      "barrios": [
+        {
+          "id": "C15-B01",
+          "codigo": "1501",
+          "nombre": "El Retiro",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C15-B02",
+          "codigo": "1502",
+          "nombre": "Los Comuneros I",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C15-B03",
+          "codigo": "1503",
+          "nombre": "Laureano Gómez",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C15-B04",
+          "codigo": "1504",
+          "nombre": "El Vallado",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C15-B05",
+          "codigo": "1505",
+          "nombre": "Ciudad Córdoba",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C15-B06",
+          "codigo": "1506",
+          "nombre": "Mojica",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C15-B07",
+          "codigo": "1507",
+          "nombre": "El Morichal",
+          "tipo": "barrio",
+          "lugares": []
+        }
+      ]
     },
     {
       "id": "C16",
       "numero": 16,
       "nombre": "Comuna 16",
-      "barrios": []
+      "barrios": [
+        {
+          "id": "C16-B01",
+          "codigo": "1601",
+          "nombre": "Mariano Ramos",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C16-B02",
+          "codigo": "1602",
+          "nombre": "República de Israel",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C16-B03",
+          "codigo": "1603",
+          "nombre": "Unión de Vivienda Popular",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C16-B04",
+          "codigo": "1604",
+          "nombre": "Antonio Nariño",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C16-B05",
+          "codigo": "1605",
+          "nombre": "Brisas del Limonar",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C16-B06",
+          "codigo": "1606",
+          "nombre": "Sector Vendimia",
+          "tipo": "sector",
+          "lugares": []
+        },
+        {
+          "id": "C16-B07",
+          "codigo": "1607",
+          "nombre": "Ciudad 2000",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C16-B08",
+          "codigo": "1608",
+          "nombre": "La Alborada",
+          "tipo": "barrio",
+          "lugares": []
+        }
+      ]
     },
     {
       "id": "C17",
@@ -147,42 +1807,156 @@
       "barrios": [
         {
           "id": "C17-B01",
+          "codigo": "1701",
           "nombre": "La Playa",
+          "tipo": "barrio",
           "lugares": []
         },
         {
           "id": "C17-B02",
-          "nombre": "El Limonar",
+          "codigo": "1702",
+          "nombre": "Primero de Mayo",
+          "tipo": "barrio",
           "lugares": []
         },
         {
           "id": "C17-B03",
-          "nombre": "Primero de Mayo",
-          "lugares": []
-        },
-        {
-          "id": "C17-B04",
+          "codigo": "1703",
           "nombre": "Ciudadela Comfandi",
+          "tipo": "barrio",
           "lugares": []
         },
         {
           "id": "C17-B05",
-          "nombre": "El Caney",
+          "codigo": "1705",
+          "nombre": "Sector Ciudad Universitaria",
+          "tipo": "sector",
           "lugares": []
         },
         {
           "id": "C17-B06",
-          "nombre": "Valle del Lili",
+          "codigo": "1706",
+          "nombre": "Caney",
+          "tipo": "barrio",
           "lugares": []
         },
         {
           "id": "C17-B07",
-          "nombre": "La Hacienda",
+          "codigo": "1707",
+          "nombre": "Lili",
+          "tipo": "barrio",
           "lugares": []
         },
         {
           "id": "C17-B08",
+          "codigo": "1708",
+          "nombre": "Santa Anita - La Selva",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C17-B09",
+          "codigo": "1709",
           "nombre": "El Ingenio",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C17-B10",
+          "codigo": "1710",
+          "nombre": "Mayapan - Las Vegas",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C17-B11",
+          "codigo": "1711",
+          "nombre": "Las Quintas de Don Simón",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C17-B12",
+          "codigo": "1712",
+          "nombre": "Ciudad Capri",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C17-B13",
+          "codigo": "1713",
+          "nombre": "La Hacienda",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C17-B14",
+          "codigo": "1714",
+          "nombre": "Los Portales - Nuevo Rey",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C17-B15",
+          "codigo": "1715",
+          "nombre": "Cañaverales - Los Samanes",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C17-B16",
+          "codigo": "1716",
+          "nombre": "El Limonar",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C17-B17",
+          "codigo": "1717",
+          "nombre": "Bosques del Limonar",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C17-B18",
+          "codigo": "1718",
+          "nombre": "El Gran Limonar - Cataya",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C17-B19",
+          "codigo": "1719",
+          "nombre": "El Gran Limonar",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C17-B20",
+          "codigo": "1720",
+          "nombre": "Unicentro Cali",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C17-B21",
+          "codigo": "1721",
+          "nombre": "Ciudadela Pasoancho",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C17-B22",
+          "codigo": "1722",
+          "nombre": "Prados del Limonar",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C17-B23",
+          "codigo": "1723",
+          "nombre": "Urbanización San Joaquín",
+          "tipo": "barrio",
           "lugares": []
         }
       ]
@@ -191,31 +1965,638 @@
       "id": "C18",
       "numero": 18,
       "nombre": "Comuna 18",
-      "barrios": []
+      "barrios": [
+        {
+          "id": "C18-B01",
+          "codigo": "1801",
+          "nombre": "Buenos Aires",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C18-B02",
+          "codigo": "1802",
+          "nombre": "Caldas",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C18-B03",
+          "codigo": "1803",
+          "nombre": "Los Chorros",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C18-B04",
+          "codigo": "1804",
+          "nombre": "Meléndez",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C18-B05",
+          "codigo": "1805",
+          "nombre": "Los Farallones",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C18-B07",
+          "codigo": "1807",
+          "nombre": "Francisco Eladio Ramírez",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C18-B08",
+          "codigo": "1808",
+          "nombre": "Prados del Sur",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C18-B09",
+          "codigo": "1809",
+          "nombre": "Horizontes",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C18-B10",
+          "codigo": "1810",
+          "nombre": "Mario Correa Rengifo",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C18-B11",
+          "codigo": "1811",
+          "nombre": "Lourdes",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C18-B12",
+          "codigo": "1812",
+          "nombre": "Colinas del Sur",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C18-B13",
+          "codigo": "1813",
+          "nombre": "Alférez Real",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C18-B14",
+          "codigo": "1814",
+          "nombre": "Nápoles",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C18-B15",
+          "codigo": "1815",
+          "nombre": "El Jordán",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C18-B16",
+          "codigo": "1816",
+          "nombre": "Sector Cuarteles de Nápoles",
+          "tipo": "sector",
+          "lugares": []
+        },
+        {
+          "id": "C18-B17",
+          "codigo": "1817",
+          "nombre": "Sector Alto de los Chorros",
+          "tipo": "sector",
+          "lugares": []
+        },
+        {
+          "id": "C18-B18",
+          "codigo": "1818",
+          "nombre": "Sector Polvorines",
+          "tipo": "sector",
+          "lugares": []
+        },
+        {
+          "id": "C18-B19",
+          "codigo": "1819",
+          "nombre": "Altos de Santa Elena",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C18-B20",
+          "codigo": "1820",
+          "nombre": "Altos del Madrigal",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C18-B21",
+          "codigo": "1821",
+          "nombre": "Bajo Meléndez",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C18-B22",
+          "codigo": "1822",
+          "nombre": "Sector Alto Jordán",
+          "tipo": "sector",
+          "lugares": []
+        },
+        {
+          "id": "C18-B23",
+          "codigo": "1823",
+          "nombre": "Sector Alto Nápoles",
+          "tipo": "sector",
+          "lugares": []
+        }
+      ]
     },
     {
       "id": "C19",
       "numero": 19,
       "nombre": "Comuna 19",
-      "barrios": []
+      "barrios": [
+        {
+          "id": "C19-B01",
+          "codigo": "1901",
+          "nombre": "El Refugio",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C19-B02",
+          "codigo": "1902",
+          "nombre": "La Cascada",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C19-B03",
+          "codigo": "1903",
+          "nombre": "El Lido",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C19-B04",
+          "codigo": "1904",
+          "nombre": "Urbanización Tequendama",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C19-B05",
+          "codigo": "1905",
+          "nombre": "Eucarístico",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C19-B06",
+          "codigo": "1906",
+          "nombre": "San Fernando Nuevo",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C19-B07",
+          "codigo": "1907",
+          "nombre": "Urbanización Nueva Granada",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C19-B08",
+          "codigo": "1908",
+          "nombre": "Santa Isabel",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C19-B09",
+          "codigo": "1909",
+          "nombre": "Bellavista",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C19-B10",
+          "codigo": "1910",
+          "nombre": "San Fernando Viejo",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C19-B11",
+          "codigo": "1911",
+          "nombre": "Miraflores",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C19-B12",
+          "codigo": "1912",
+          "nombre": "3 de Julio",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C19-B13",
+          "codigo": "1913",
+          "nombre": "El Cedro",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C19-B14",
+          "codigo": "1914",
+          "nombre": "Champagnat",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C19-B15",
+          "codigo": "1915",
+          "nombre": "Urbanización Colseguros",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C19-B16",
+          "codigo": "1916",
+          "nombre": "Los Cámbulos",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C19-B17",
+          "codigo": "1917",
+          "nombre": "El Mortiñal",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C19-B18",
+          "codigo": "1918",
+          "nombre": "Urbanización Militar",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C19-B19",
+          "codigo": "1919",
+          "nombre": "Cuarto de Legua - Guadalupe",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C19-B21",
+          "codigo": "1921",
+          "nombre": "Nueva Tequendama",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C19-B22",
+          "codigo": "1922",
+          "nombre": "Camino Real - Joaquín Borrero Sinisterra",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C19-B23",
+          "codigo": "1923",
+          "nombre": "Camino Real - Los Fundadores",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C19-B24",
+          "codigo": "1924",
+          "nombre": "Altos de Santa Isabel",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C19-B25",
+          "codigo": "1925",
+          "nombre": "Santa Bárbara",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C19-B26",
+          "codigo": "1926",
+          "nombre": "Tejares - Cristales",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C19-B27",
+          "codigo": "1927",
+          "nombre": "Unidad Residencial Santiago de Cali",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C19-B28",
+          "codigo": "1928",
+          "nombre": "Unidad Residencial El Coliseo",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C19-B29",
+          "codigo": "1929",
+          "nombre": "Cañaveralejo - Seguros Patria",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C19-B30",
+          "codigo": "1930",
+          "nombre": "Cañaveral",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C19-B31",
+          "codigo": "1931",
+          "nombre": "Pampa Linda",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C19-B32",
+          "codigo": "1932",
+          "nombre": "Cañaveralejo Guadalupe",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C19-B33",
+          "codigo": "1933",
+          "nombre": "Sector Unidad Deportiva Jaime Aparicio",
+          "tipo": "sector",
+          "lugares": []
+        },
+        {
+          "id": "C19-B34",
+          "codigo": "1934",
+          "nombre": "Sector Unidad Deportiva Alberto Galindo Plaza de Toros",
+          "tipo": "sector",
+          "lugares": []
+        }
+      ]
     },
     {
       "id": "C20",
       "numero": 20,
       "nombre": "Comuna 20",
-      "barrios": []
+      "barrios": [
+        {
+          "id": "C20-B01",
+          "codigo": "2001",
+          "nombre": "El Cortijo",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C20-B02",
+          "codigo": "2002",
+          "nombre": "Belisario Caicedo",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C20-B03",
+          "codigo": "2003",
+          "nombre": "Siloé",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C20-B04",
+          "codigo": "2004",
+          "nombre": "Lleras Camargo",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C20-B05",
+          "codigo": "2005",
+          "nombre": "Belén",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C20-B06",
+          "codigo": "2006",
+          "nombre": "Brisas de Mayo",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C20-B07",
+          "codigo": "2007",
+          "nombre": "Tierra Blanca",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C20-B08",
+          "codigo": "2008",
+          "nombre": "Pueblo Joven",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C20-B09",
+          "codigo": "2009",
+          "nombre": "Cañaveralejo",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C20-B10",
+          "codigo": "2010",
+          "nombre": "Venezuela",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C20-B11",
+          "codigo": "2011",
+          "nombre": "Sector La Sultana",
+          "tipo": "sector",
+          "lugares": []
+        }
+      ]
     },
     {
       "id": "C21",
       "numero": 21,
       "nombre": "Comuna 21",
-      "barrios": []
+      "barrios": [
+        {
+          "id": "C21-B01",
+          "codigo": "2101",
+          "nombre": "Pizamos I",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C21-B02",
+          "codigo": "2102",
+          "nombre": "Pizamos II",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C21-B03",
+          "codigo": "2103",
+          "nombre": "Calimio Desepaz",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C21-B04",
+          "codigo": "2104",
+          "nombre": "El Remanso",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C21-B05",
+          "codigo": "2105",
+          "nombre": "Los Líderes",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C21-B06",
+          "codigo": "2106",
+          "nombre": "Desepaz Invicali",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C21-B07",
+          "codigo": "2107",
+          "nombre": "Compartir",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C21-B08",
+          "codigo": "2108",
+          "nombre": "Ciudad Talanga",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C21-B09",
+          "codigo": "2109",
+          "nombre": "Sector Villamercedes I - Villa Luz - Las Garzas",
+          "tipo": "sector",
+          "lugares": []
+        },
+        {
+          "id": "C21-B10",
+          "codigo": "2110",
+          "nombre": "Pizamos III - Las Dalias",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C21-B11",
+          "codigo": "2111",
+          "nombre": "Nuevo Amanecer",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C21-B12",
+          "codigo": "2112",
+          "nombre": "Ciudadela del Rio",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C21-B13",
+          "codigo": "2113",
+          "nombre": "Valle Grande",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C21-B14",
+          "codigo": "2114",
+          "nombre": "Sector Planta de Tratamiento",
+          "tipo": "sector",
+          "lugares": []
+        },
+        {
+          "id": "C21-B15",
+          "codigo": "2115",
+          "nombre": "Ciudadela Río Cauca",
+          "tipo": "barrio",
+          "lugares": []
+        }
+      ]
     },
     {
       "id": "C22",
       "numero": 22,
       "nombre": "Comuna 22",
-      "barrios": []
+      "barrios": [
+        {
+          "id": "C22-B01",
+          "codigo": "2201",
+          "nombre": "Urbanización Ciudad Jardín",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C22-B02",
+          "codigo": "2202",
+          "nombre": "Parcelaciones Pance",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C22-B03",
+          "codigo": "2203",
+          "nombre": "Urbanización Río Lili",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C22-B04",
+          "codigo": "2204",
+          "nombre": "Ciudad Campestre",
+          "tipo": "barrio",
+          "lugares": []
+        },
+        {
+          "id": "C22-B05",
+          "codigo": "2205",
+          "nombre": "Club Campestre",
+          "tipo": "sector",
+          "lugares": []
+        }
+      ]
     }
   ]
 }

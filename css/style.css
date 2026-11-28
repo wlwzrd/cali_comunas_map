@@ -99,3 +99,6 @@ main {
 @media only screen and (max-width: 600px) {
   nav .brand-logo { font-size: 1.25rem; }
 }
+.nb-tag { font-size: 0.7rem; text-transform: uppercase; letter-spacing: .04em; background: #eceff1; color: #546e7a; border-radius: 4px; padding: 1px 5px; }
+.nb-barrio.active .nb-tag { background: rgba(255,255,255,0.25); color: #fff; }
+.nb-codigo { font-size: 0.8rem; color: #757575; margin-left: 6px; }

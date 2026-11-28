@@ -12,7 +12,7 @@ Jerarquía: **comuna → barrios → lugares de interés**. La vista `neighborho
       "id": "C17", "numero": 17, "nombre": "Comuna 17",
       "barrios": [
         {
-          "id": "C17-B01", "nombre": "La Playa",
+          "id": "C17-B01", "codigo": "1701", "nombre": "La Playa", "tipo": "barrio",
           "lugares": [
             {
               "id": "C17-B01-L001",
@@ -38,10 +38,19 @@ Cada id es único y se construye a partir del de su padre:
 | Nivel   | Formato          | Ejemplo        |
 |---------|------------------|----------------|
 | Comuna  | `C` + 2 dígitos  | `C17`          |
-| Barrio  | `<comuna>-B` + 2 | `C17-B01`      |
+| Barrio  | `<comuna>-B` + 2 últimos dígitos del código oficial | `C17-B01` (código 1701) |
 | Lugar   | `<barrio>-L` + 3 | `C17-B01-L001` |
 
-Un id no se reutiliza aunque el lugar se borre.
+Un id no se reutiliza aunque el lugar se borre. Los números de barrio no son consecutivos porque siguen el código oficial de la Alcaldía (por ejemplo, en la Comuna 17 no existe el 1704).
+
+## Fuente de los barrios
+
+Los 342 barrios y sectores de las comunas 1 a 22 vienen de la capa oficial **Barrios de Santiago de Cali** del geoportal IDESC (Departamento Administrativo de Planeación), según el Decreto 0636 de 2026, actualizada el 24 de julio de 2026:
+
+- Conjunto de datos: https://datos.cali.gov.co/dataset/servicio-wms-barrios-de-cali
+- Servicio WFS (capa `dapm:pdt_dpa_barrios_sectores`): https://ws-idesc.cali.gov.co/geoserver/dapm/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=dapm:pdt_dpa_barrios_sectores&outputFormat=csv&propertyName=barcodigo,barnombre,barcomuna,barcategor
+
+La copia usada está en `fuentes/idesc_barrios_sectores.tsv`. Cada barrio guarda su `codigo` oficial y su `tipo`: `barrio` (324) o `sector` (18, zonas como bases militares, unidades deportivas o plantas que la Alcaldía registra aparte). Los corregimientos rurales no están incluidos.
 
 ## Lugares
 
