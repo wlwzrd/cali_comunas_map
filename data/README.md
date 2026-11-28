@@ -1,6 +1,6 @@
 # Datos: `cali.json`
 
-Jerarquía: **comuna → barrios → lugares de interés**. La vista `neighborhoods.html` lee este archivo.
+Jerarquía: **comuna → barrios → lugares de interés**. El sitio (Astro) lee este archivo en el build para generar la portada y una página por comuna (`/comunas/N/`), y lo publica tal cual en `/data/cali.json`.
 
 ```json
 {
@@ -56,7 +56,7 @@ La copia usada está en `fuentes/idesc_barrios_sectores.tsv`. El área (`area_m2
 
 ## Polígonos de barrios (`geo/`)
 
-`geo/comuna_NN.geojson` tiene los polígonos de los barrios y sectores de cada comuna, en latitud/longitud (EPSG:4326), con las propiedades `codigo` (código oficial, el mismo `codigo` de `cali.json`) y `comuna`. La vista de barrios los dibuja con Leaflet sobre OpenStreetMap.
+`geo/comuna_NN.geojson` tiene los polígonos de los barrios y sectores de cada comuna, en latitud/longitud (EPSG:4326), con las propiedades `codigo` (código oficial, el mismo `codigo` de `cali.json`) y `comuna`. La página de cada comuna los dibuja con MapLibre sobre el mapa base de OpenFreeMap.
 
 Salen de la misma capa IDESC (`dapm:pdt_dpa_barrios_sectores`), descargada con `srsName=EPSG:4326`. La copia original está en `fuentes/idesc_barrios.geojson` (342 polígonos, SHA-256 `95577330dfaac8bd8492965ec6601372b1b369bfc86b4e8a4a39c6a2ed6a7b8a`). Para regenerarlos se simplifican con mapshaper conservando los bordes compartidos entre barrios:
 

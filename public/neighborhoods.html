@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="es-CO">
+<head>
+  <meta charset="utf-8">
+  <title>Cali en Datos</title>
+  <meta name="robots" content="noindex">
+  <!-- Enlaces antiguos: neighborhoods.html?comuna=N ahora es /comunas/N/ -->
+  <script>
+    (function () {
+      var m = /[?&]comuna=(\d+)/.exec(location.search);
+      var n = m ? parseInt(m[1], 10) : 0;
+      location.replace(n >= 1 && n <= 22 ? '/comunas/' + n + '/' : '/');
+    })();
+  </script>
+  <noscript><meta http-equiv="refresh" content="0; url=/"></noscript>
+</head>
+<body><p>Esta página cambió de lugar. <a href="/">Ir a Cali en Datos</a>.</p></body>
+</html>

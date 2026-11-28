@@ -1,0 +1,101 @@
+---
+import '@fontsource-variable/public-sans';
+import '../styles/global.css';
+import { DATOS, fecha } from '../lib/datos';
+
+interface Props { title?: string; description?: string }
+const { title, description = 'Población, densidad y estrato de las 22 comunas y los 342 barrios y sectores de Santiago de Cali, con la fuente de cada dato.' } = Astro.props;
+const fullTitle = title ? `${title} · Cali en Datos` : 'Cali en Datos · Comunas y barrios de Santiago de Cali';
+const actualizado = fecha(DATOS.fuente_barrios.actualizado);
+---
+<!doctype html>
+<html lang="es-CO">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>{fullTitle}</title>
+  <meta name="description" content={description} />
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#151d25" media="(prefers-color-scheme: dark)" />
+  <meta property="og:title" content={fullTitle} />
+  <meta property="og:description" content={description} />
+  <meta property="og:locale" content="es_CO" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="canonical" href={new URL(Astro.url.pathname, Astro.site)} />
+  <script is:inline>
+    try { var t = localStorage.getItem('cali-tema'); if (t === 'dark' || t === 'light') document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="/">
+        <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="8" fill="var(--accent)"/><path d="M9 23l5-12 4 7 3-4 4 9z" fill="var(--accent-fg)"/></svg>
+        <span><strong>Cali en Datos</strong><span>Comunas y barrios de Santiago de Cali</span></span>
+      </a>
+      <div class="search" role="search">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <label class="sr" for="q">Buscar barrio o comuna</label>
+        <input id="q" type="search" placeholder="Busca tu barrio: San Fernando, Siloé…" autocomplete="off"
+          role="combobox" aria-expanded="false" aria-controls="q-res" aria-autocomplete="list" />
+        <ul id="q-res" class="results" role="listbox" aria-label="Resultados" hidden></ul>
+      </div>
+      <button class="icon-btn" id="tema" type="button" aria-label="Cambiar entre tema claro y oscuro">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        <span id="tema-l">Tema</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="contenido" tabindex="-1">
+    <slot />
+  </main>
+
+  <footer class="site">
+    <div class="wrap">
+      <div>
+        <strong>Cali en Datos</strong>
+        <p>Proyecto cívico abierto. No es un sitio oficial de la Alcaldía de Santiago de Cali.</p>
+      </div>
+      <div>
+        <p>Datos: <a href={DATOS.fuente_barrios.url} target="_blank" rel="noopener">IDESC</a> y <a href={DATOS.fuente_demografia.poblacion.url} target="_blank" rel="noopener">DANE</a>. Límites actualizados el {actualizado}.</p>
+        <p><a href="/data/cali.json">Descargar datos (JSON)</a> · <a href="https://github.com/wlwzrd/cali_comunas_map" target="_blank" rel="noopener">Código en GitHub</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    import '../scripts/tema';
+    import '../scripts/buscador';
+  </script>
+</body>
+</html>
+
+<style is:global>
+  header.top { background: var(--surface); border-bottom: 1px solid var(--line); position: sticky; top: env(safe-area-inset-top, 0px); z-index: 20; }
+  body::before { content: ''; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 20; background: var(--surface); }
+  .top .wrap { display: flex; gap: 12px 16px; align-items: center; padding-block: 12px; flex-wrap: wrap; }
+  .brand { display: flex; gap: 10px; align-items: center; text-decoration: none; color: var(--fg); margin-right: auto; }
+  .brand svg { flex: none; }
+  .brand strong { display: block; font-size: 17px; font-weight: 700; letter-spacing: -.01em; line-height: 1.2; }
+  .brand span span { display: block; font-size: 12.5px; color: var(--muted); line-height: 1.2; }
+  .search { position: relative; flex: 1 1 320px; max-width: 440px; }
+  @media (max-width: 640px) { .search { order: 3; flex-basis: 100%; max-width: none; } }
+  .search input { width: 100%; height: 44px; border: 1px solid var(--line); border-radius: 8px; background: var(--bg); color: var(--fg); font: inherit; padding: 0 12px 0 40px; }
+  .search input::placeholder { color: var(--muted); }
+  .search > svg { position: absolute; left: 12px; top: 12px; color: var(--muted); }
+  .results { position: absolute; left: 0; right: 0; top: 48px; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; box-shadow: 0 12px 32px rgba(0, 0, 0, .18); list-style: none; margin: 0; padding: 4px; max-height: 360px; overflow: auto; z-index: 30; }
+  .results li { padding: 8px 10px; border-radius: 6px; cursor: pointer; display: flex; justify-content: space-between; gap: 12px; }
+  .results li[aria-selected='true'], .results li:hover { background: var(--surface-2); }
+  .results small { color: var(--muted); white-space: nowrap; }
+  .icon-btn { height: 44px; min-width: 44px; border: 1px solid var(--line); background: var(--surface); color: var(--fg); border-radius: 8px; display: inline-flex; align-items: center; justify-content: center; gap: 6px; padding: 0 12px; font: inherit; font-size: 14px; cursor: pointer; }
+  .icon-btn:hover { background: var(--surface-2); }
+  @media (max-width: 640px) { #tema-l { display: none; } .brand span span { font-size: 12px; } }
+  main:focus { outline: none; }
+  footer.site { border-top: 1px solid var(--line); background: var(--surface); font-size: 13px; color: var(--muted); margin-top: 32px; }
+  footer.site .wrap { padding-block: 20px; display: flex; gap: 8px 32px; flex-wrap: wrap; justify-content: space-between; }
+  footer.site p { margin: 4px 0 0; }
+  footer.site strong { color: var(--fg); }
+</style>

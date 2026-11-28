@@ -1,0 +1,159 @@
+---
+import Base from '../layouts/Base.astro';
+import Demografia from '../components/Demografia.astro';
+import {
+  COMUNAS, DATOS, NOMBRE_ESTRATO, miles, areaComuna, densidad, puesto, totalesCiudad, fecha
+} from '../lib/datos';
+
+const filas = COMUNAS.map((c) => {
+  const area = areaComuna(c);
+  return {
+    c, area,
+    dens: densidad(c.demografia.poblacion, area),
+    barrios: c.barrios.filter((b) => b.tipo === 'barrio').length,
+    sectores: c.barrios.filter((b) => b.tipo === 'sector').length
+  };
+});
+const ciudad = totalesCiudad();
+const datosMapa = filas.map((f) => ({ n: f.c.numero, pob: f.c.demografia.poblacion, dens: Math.round(f.dens), ep: f.c.demografia.estrato_predominante }));
+const fb = DATOS.fuente_barrios;
+const fp = DATOS.fuente_demografia.poblacion;
+const fe = DATOS.fuente_demografia.estrato;
+const totalBarrios = filas.reduce((t, f) => t + f.barrios, 0);
+const totalSectores = filas.reduce((t, f) => t + f.sectores, 0);
+---
+<Base>
+  <div class="wrap intro">
+    <h1>¿Cómo vive cada comuna de Cali?</h1>
+    <p>Población, densidad y estrato de las 22 comunas y sus {totalBarrios + totalSectores} barrios y sectores, con la fuente y la fecha de cada dato. Elige una comuna en el mapa, en la tabla o con el buscador.</p>
+  </div>
+
+  <div class="wrap grid">
+    <section class="panel" aria-labelledby="mapa-t">
+      <div class="panel-h">
+        <h2 id="mapa-t">Mapa de comunas</h2>
+        <div class="seg" role="group" aria-label="Colorear el mapa por">
+          <button type="button" data-modo="estrato" aria-pressed="true">Estrato</button>
+          <button type="button" data-modo="poblacion" aria-pressed="false">Población</button>
+          <button type="button" data-modo="densidad" aria-pressed="false">Densidad</button>
+        </div>
+      </div>
+      <div id="mapa" class="map" role="region" aria-label="Mapa interactivo de las 22 comunas. La tabla de comunas, más abajo, tiene la misma información."></div>
+      <p class="map-msg" id="mapa-aviso" hidden>No se pudo cargar el mapa base; las comunas se muestran sobre un fondo liso.</p>
+      <div class="legend" id="leyenda" aria-live="polite"></div>
+      <script type="application/json" id="datos-mapa" set:html={JSON.stringify(datosMapa)}></script>
+    </section>
+
+    <section class="panel ficha" id="ficha" aria-live="polite" tabindex="-1">
+      <div data-ficha="0">
+        <div class="ficha-h">
+          <div class="eyebrow">Toda la ciudad</div>
+          <h2>Santiago de Cali</h2>
+          <p>22 comunas · {totalBarrios} barrios y {totalSectores} sectores · {miles(ciudad.hogares)} hogares</p>
+        </div>
+        <Demografia d={ciudad} areaM2={ciudad.area_m2} />
+        <p class="ficha-tip">Toca una comuna en el mapa para ver su ficha.</p>
+      </div>
+      {filas.map((f) => (
+        <div data-ficha={f.c.numero} hidden>
+          <div class="ficha-h">
+            <div class="eyebrow">Ficha de la comuna</div>
+            <h2>{f.c.nombre}</h2>
+            <p>{f.barrios} {f.barrios === 1 ? 'barrio' : 'barrios'}{f.sectores ? ` y ${f.sectores} ${f.sectores === 1 ? 'sector' : 'sectores'}` : ''} · {miles(f.c.demografia.hogares)} hogares · {miles(f.c.demografia.viviendas)} viviendas</p>
+          </div>
+          <Demografia d={f.c.demografia} areaM2={f.area} notas={{
+            poblacion: `Puesto ${puesto(f.c, (x) => x.demografia.poblacion)} de 22`,
+            densidad: `Puesto ${puesto(f.c, (x) => densidad(x.demografia.poblacion, areaComuna(x)))} de 22`
+          }} />
+          <div class="actions">
+            <a class="btn primary" href={`/comunas/${f.c.numero}/`}>Ver barrios de la {f.c.nombre}</a>
+            <button class="btn" type="button" data-volver>Ver toda la ciudad</button>
+          </div>
+        </div>
+      ))}
+    </section>
+  </div>
+
+  <div class="wrap section">
+    <section class="panel" aria-labelledby="tabla-t">
+      <div class="panel-h">
+        <h2 id="tabla-t">Las 22 comunas en tabla</h2>
+        <p>La misma información del mapa. Ordena con los encabezados.</p>
+      </div>
+      <div class="tbl-wrap">
+        <table id="tabla-comunas">
+          <caption class="sr">Comunas de Cali con población, hogares, área, densidad, estrato predominante y número de barrios</caption>
+          <thead><tr>
+            <th aria-sort="ascending"><button type="button" data-k="0">Comuna</button></th>
+            <th class="r" aria-sort="none"><button type="button" data-k="1">Población</button></th>
+            <th class="r" aria-sort="none"><button type="button" data-k="2">Hogares</button></th>
+            <th class="r" aria-sort="none"><button type="button" data-k="3">Área (ha)</button></th>
+            <th class="r" aria-sort="none"><button type="button" data-k="4">Hab/ha</button></th>
+            <th aria-sort="none"><button type="button" data-k="5">Estrato pred.</button></th>
+            <th class="r" aria-sort="none"><button type="button" data-k="6">Barrios</button></th>
+          </tr></thead>
+          <tbody>
+            {filas.map((f) => {
+              const ep = f.c.demografia.estrato_predominante || 0;
+              return (
+                <tr data-n={f.c.numero} data-v={JSON.stringify([f.c.numero, f.c.demografia.poblacion, f.c.demografia.hogares, Math.round(f.area / 1e4), Math.round(f.dens), ep, f.barrios + f.sectores])}>
+                  <td><a href={`/comunas/${f.c.numero}/`}><b>{f.c.nombre}</b></a></td>
+                  <td class="r num">{miles(f.c.demografia.poblacion)}</td>
+                  <td class="r num">{miles(f.c.demografia.hogares)}</td>
+                  <td class="r num">{miles(f.area / 1e4)}</td>
+                  <td class="r num">{miles(f.dens)}</td>
+                  <td><span class="estr"><i class={`e${ep}`}></i>{ep} {NOMBRE_ESTRATO[ep]}</span></td>
+                  <td class="r num">{f.barrios + f.sectores}</td>
+                </tr>
+              );
+            })}
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </div>
+
+  <div class="wrap section" id="fuentes">
+    <h2 class="eyebrow">De dónde salen los datos</h2>
+    <div class="method">
+      <div class="panel"><h3>Límites de barrios y comunas</h3><p>Capa oficial de barrios y sectores; las comunas son la unión de sus barrios.</p>
+        <dl><dt>Fuente</dt><dd><a href={fb.url} target="_blank" rel="noopener">IDESC, Alcaldía de Cali</a></dd><dt>Norma</dt><dd>{fb.normativa}</dd><dt>Corte</dt><dd>{fecha(fb.actualizado)}</dd></dl></div>
+      <div class="panel"><h3>Población y hogares</h3><p>{fp.metodo}</p>
+        <dl><dt>Fuente</dt><dd><a href={fp.url} target="_blank" rel="noopener">DANE, CNPV {fp.anio}</a></dd><dt>Unidad</dt><dd>Manzana MGN2018</dd><dt>Año</dt><dd>{fp.anio}</dd></dl></div>
+      <div class="panel"><h3>Estrato socioeconómico</h3><p>{fe.metodo}</p>
+        <dl><dt>Fuente</dt><dd><a href={fe.url} target="_blank" rel="noopener">IDESC, estratificación</a></dd><dt>Unidad</dt><dd>Predio residencial</dd><dt>Corte</dt><dd>{fecha(fe.actualizado)}</dd></dl></div>
+    </div>
+    <p class="descargas">Descarga los datos: <a href="/data/cali.json">cali.json</a> · <a href="/data/geo/comunas.geojson">comunas.geojson</a> · <a href="https://github.com/wlwzrd/cali_comunas_map/tree/master/data" target="_blank" rel="noopener">todas las fuentes en GitHub</a></p>
+  </div>
+</Base>
+
+<script>
+  import '../scripts/mapa-comunas';
+</script>
+
+<style>
+  .intro { padding-block: 28px 4px; }
+  .intro h1 { font-size: clamp(26px, 3.4vw, 36px); line-height: 1.15; letter-spacing: -.02em; margin: 0 0 8px; font-weight: 800; }
+  .intro p { margin: 0; color: var(--muted); max-width: 68ch; }
+  .grid { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 20px; padding-block: 20px; align-items: start; }
+  @media (max-width: 900px) { .grid { grid-template-columns: minmax(0, 1fr); } }
+  .ficha:focus { outline: none; }
+  .ficha-h { padding: 18px 16px 14px; }
+  .ficha-h h2 { font-size: 26px; margin: 2px 0 4px; letter-spacing: -.015em; font-weight: 800; }
+  .ficha-h p { margin: 0; color: var(--muted); font-size: 14px; }
+  .ficha-tip { margin: 0; padding: 12px 16px; font-size: 13px; color: var(--muted); border-top: 1px solid var(--line); }
+  .actions { display: flex; gap: 8px; flex-wrap: wrap; padding: 14px 16px; border-top: 1px solid var(--line); }
+  .section { padding-block: 8px 20px; }
+  #tabla-comunas tbody tr { cursor: pointer; }
+  #tabla-comunas tbody tr:hover td { background: var(--surface-2); }
+  .eyebrow { margin: 8px 0 12px; }
+  .method { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+  @media (max-width: 820px) { .method { grid-template-columns: minmax(0, 1fr); } }
+  .method .panel { padding: 16px; }
+  .method h3 { font-size: 15px; margin: 0 0 6px; }
+  .method p { margin: 0 0 10px; font-size: 14px; color: var(--muted); }
+  .method dl { margin: 0; font-size: 13px; display: grid; grid-template-columns: auto 1fr; gap: 2px 10px; }
+  .method dt { color: var(--muted); }
+  .method dd { margin: 0; }
+  .descargas { font-size: 14px; color: var(--muted); margin: 16px 0 0; }
+</style>
