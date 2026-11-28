@@ -23,3 +23,12 @@ mapshaper "$ENTRADA" \
   -split archivo \
   -each 'delete archivo' \
   -o "$SALIDA/" format=geojson extension=.geojson precision=0.00001
+
+# Contorno de las 22 comunas: unión de sus barrios (data/geo/comunas.geojson).
+mapshaper "$ENTRADA" \
+  -filter-fields barcomuna \
+  -each 'comuna = Number(barcomuna)' \
+  -dissolve comuna \
+  -simplify 6% keep-shapes \
+  -clean \
+  -o "$SALIDA/comunas.geojson" format=geojson precision=0.00001

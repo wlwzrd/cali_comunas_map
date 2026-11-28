@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1.0"/>
@@ -8,6 +8,7 @@
   <!-- CSS  -->
   <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
   <link href="css/materialize.css" type="text/css" rel="stylesheet" media="screen,projection"/>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css" rel="stylesheet"/>
   <link href="css/style.css" type="text/css" rel="stylesheet" media="screen,projection"/>
 </head>
 <body>
@@ -41,16 +42,8 @@
       <div class="map-legend" id="map-legend"></div>
       <div class="map-info" id="map-info"></div>
 
-      <div class="row">
-        <div class="col s3">
-        </div>
-        <div class="col s6 ">
-          <div class ="center" id="map">
-            <!-- Raphaël JS Map Here -->
-          </div>
-        </div>
-        <div class="col s3">
-        </div>
+      <div class="nb-panel main-map">
+        <div id="map"></div>
       </div>
       <p class="map-source" id="map-source"></p>
     </div>
@@ -76,12 +69,11 @@
 
 
   <!--  Scripts-->
-  <script src="js/raphael-min.js"></script>
-  <script src="js/map_cali_comunas.js"></script>
   <script src="https://code.jquery.com/jquery-2.1.1.min.js"></script>
   <script src="js/materialize.js"></script>
   <script src="js/init.js"></script>
-  <script src="js/map_demografia.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
+  <script src="js/comunas-map.js"></script>
 
   </body>
 </html>

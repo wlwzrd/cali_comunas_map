@@ -184,3 +184,12 @@ a.nb-plano .material-icons { color: #c62828; }
 .map-legend i { display: inline-block; width: 12px; height: 12px; border-radius: 3px; }
 .map-info { text-align: center; font-size: 0.9rem; color: #424242; min-height: 1.4em; margin-top: 4px; }
 .map-source { text-align: center; font-size: 0.75rem; color: #9e9e9e; }
+
+/* ---------- Mapa principal de comunas (Leaflet) ---------- */
+.main-map { padding: 0; overflow: hidden; margin-top: 8px; }
+#map { height: 620px; z-index: 0; }
+.comuna-label { background: transparent; border: none; box-shadow: none; padding: 0;
+  font-weight: 700; font-size: 0.85rem; color: #212121; text-shadow: 0 0 3px #fff, 0 0 3px #fff; }
+.comuna-label::before { display: none; }
+.map-error { padding: 40px 16px; text-align: center; color: #616161; }
+@media only screen and (max-width: 600px) { #map { height: 460px; } }

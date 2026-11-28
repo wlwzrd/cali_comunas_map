@@ -67,6 +67,8 @@ sh scripts/generar_geo.sh data/fuentes/idesc_barrios.geojson
 
 Pasan de 1,8 MB a unos 236 KB en total (unos 13 KB por comuna).
 
+`geo/comunas.geojson` (unos 42 KB) es el contorno de las 22 comunas que usa el mapa principal. Se obtiene con el mismo script uniendo los barrios de cada comuna, así que coincide exactamente con los polígonos de los barrios. Ojo: cubre solo el área de los barrios. En comunas de ladera, como la 1, el límite oficial de la comuna puede incluir zonas sin barrio que aquí no aparecen.
+
 ## Demografía (`demografia`)
 
 Cada barrio y cada comuna tienen un bloque `demografia`. El de la comuna es la suma de sus barrios.
