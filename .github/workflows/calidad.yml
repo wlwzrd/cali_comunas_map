@@ -25,3 +25,12 @@ jobs:
           npx astro preview --port 4321 &
           for i in $(seq 1 30); do curl -sf http://localhost:4321/ > /dev/null && break; sleep 1; done
           npm run a11y
+      - name: Lighthouse (accesibilidad, SEO, rendimiento)
+        run: npx --yes @lhci/cli@0.16.1 autorun
+      - name: Guardar informes de Lighthouse
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: lighthouse
+          path: lighthouse/
+          if-no-files-found: ignore
