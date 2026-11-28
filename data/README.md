@@ -54,6 +54,37 @@ Los 342 barrios y sectores de las comunas 1 a 22 vienen de la capa oficial **Bar
 
 La copia usada está en `fuentes/idesc_barrios_sectores.tsv`. El área (`area_m2`, campo `shape_area` de la capa, redondeado al metro cuadrado) está en `fuentes/idesc_barrios_area.tsv`, y `plano_oficial` es el PDF del plano que publica la IDESC para cada código (campo `barmapa`). Cada barrio guarda su `codigo` oficial y su `tipo`: `barrio` (324) o `sector` (18, zonas como bases militares, unidades deportivas o plantas que la Alcaldía registra aparte). Los corregimientos rurales no están incluidos.
 
+## Demografía (`demografia`)
+
+Cada barrio y cada comuna tienen un bloque `demografia`. El de la comuna es la suma de sus barrios.
+
+```json
+"demografia": {
+  "poblacion": 222, "hogares": 109, "viviendas": 163, "hombres": 120, "mujeres": 102,
+  "edades": { "0_9": 13, "10_19": 22, "20_29": 61, "30_39": 32, "40_49": 31,
+              "50_59": 24, "60_69": 19, "70_79": 13, "80_mas": 7 },
+  "manzanas": 3,
+  "predios_residenciales": 86,
+  "estratos": { "1": 0, "2": 0, "3": 86, "4": 0, "5": 0, "6": 0 },
+  "estrato_predominante": 3
+}
+```
+
+**Población (DANE, Censo 2018).** Viene de las manzanas del MGN2018 integradas con el CNPV 2018 para Cali (servicio `MGN2018/Serv_CapaManzanaInt_2018` del geoportal del DANE, municipio 76001). Cada manzana urbana se asigna al barrio que contiene su punto de referencia (`LATITUD`, `LONGITUD`) y se suman `TP27_PERSO` (personas), `TP16_HOG` (hogares), `TVIVIENDA` (viviendas), `TP32_*` (sexo) y `TP34_*` (edad). Las cifras son de 2018. De 1.770.254 personas en manzanas urbanas, 1.725.765 caen dentro de algún barrio; el resto (541 manzanas, 44.489 personas) queda en zonas fuera de los barrios oficiales.
+
+**Estrato (IDESC).** Viene de la capa `dapm:pdt_est_estrato_urbano_expansion` (publicada el 27 de abril de 2023), que tiene un registro por predio. Se toman los predios residenciales (estrato 1 a 6), se calcula un punto por predio (promedio de los vértices de su contorno) y se asigna al barrio que lo contiene. `estrato_predominante` es el estrato con más predios. Se asignan 621.794 predios; 45.314 quedan fuera de los barrios y 11.648 no tienen geometría. No se usa el código de barrio de la capa (`estidbar`) porque sigue la DIVIPOLA anterior al Decreto 0636 de 2026.
+
+Siete barrios o sectores no tienen predios residenciales y su `estrato_predominante` es `null` (0423, 0711, 1606, 1705, 1933, 1934 y 2114).
+
+### Cómo regenerarlo
+
+1. Descargar en una carpeta de trabajo (los archivos son grandes y no se guardan en el repo):
+   - `barrios.geojson`: WFS `dapm:pdt_dpa_barrios_sectores` con `srsName=EPSG:4326` y `outputFormat=application/json`.
+   - Estrato: WFS 2.0 `dapm:pdt_est_estrato_urbano_expansion` en GeoJSON EPSG:4326, en páginas (`startIndex`/`count`, `sortBy=estidpredi`) porque el servidor corta cada respuesta en 700.000 registros. Con él, armar `predios_puntos.csv` (`FID,lon,lat,estidestra`) solo con estratos 1 a 6.
+   - `manzanas_cnpv2018_76001.geojson`: `https://geoportal.dane.gov.co/mparcgis/rest/services/MGN2018/Serv_CapaManzanaInt_2018/MapServer/0/query` con `where=MPIO_CDPMP='76001'`, `outFields=*`, `outSR=4326`, `f=geojson`, paginando de 2.000 en 2.000.
+2. `python3 fuentes/agregar_demografia.py --predios predios_puntos.csv --barrios barrios.geojson --manzanas manzanas_cnpv2018_76001.geojson --salida fuentes/demografia_barrios.tsv`
+3. `python3 fuentes/integrar_demografia.py` copia el TSV en `cali.json`.
+
 ## Lugares
 
 `id`, `nombre` y `categoria` son obligatorios; `direccion`, `telefono`, `horario`, `lat` y `lng` son opcionales.
