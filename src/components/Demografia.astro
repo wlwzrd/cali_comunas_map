@@ -1,0 +1,62 @@
+---
+// Indicadores y gráficas de demografía de una comuna, un barrio o la ciudad.
+import { DATOS, EDADES, NOMBRE_ESTRATO, miles, pct, densidad, decimal, fecha, type Demografia } from '../lib/datos';
+
+interface Props {
+  d: Demografia | null | undefined;
+  areaM2: number;
+  /** Texto bajo cada indicador, por ejemplo "Puesto 1 de 22". */
+  notas?: { poblacion?: string; densidad?: string };
+}
+const { d, areaM2, notas = {} } = Astro.props;
+const fp = DATOS.fuente_demografia.poblacion;
+const fe = DATOS.fuente_demografia.estrato;
+const ha = areaM2 / 10000;
+const dens = d ? densidad(d.poblacion, areaM2) : 0;
+const sexo = d ? d.hombres + d.mujeres : 0;
+const maxEdad = d ? Math.max(1, ...EDADES.map(([k]) => d.edades[k] || 0)) : 1;
+const totE = d?.predios_residenciales || 0;
+const ep = d?.estrato_predominante || 0;
+---
+<div class="kpis">
+  <div class="kpi"><div class="l">Población</div><div class="v">{d?.poblacion ? miles(d.poblacion) : '—'}</div><div class="s">{notas.poblacion ?? (d?.hogares ? `${miles(d.hogares)} hogares` : 'Censo 2018')}</div></div>
+  <div class="kpi"><div class="l">Densidad</div><div class="v">{dens ? miles(dens) : '—'} <small>hab/ha</small></div><div class="s">{notas.densidad ?? 'Habitantes por hectárea'}</div></div>
+  <div class="kpi"><div class="l">Estrato predominante</div>
+    <div class="v">{ep ? <span class="estr"><i class={`e${ep}`} style="width:16px;height:16px"></i>{ep} <small>{NOMBRE_ESTRATO[ep]}</small></span> : '—'}</div>
+    <div class="s">Por número de predios</div></div>
+  <div class="kpi"><div class="l">Área</div><div class="v">{ha >= 100 ? miles(ha) : decimal(ha)} <small>ha</small></div><div class="s">{decimal(ha / 100, 2)} km²</div></div>
+</div>
+
+{d && d.poblacion ? (
+  <div class="block">
+    <h3>Población por edad</h3>
+    <div class="ages">
+      {EDADES.map(([k, label]) => (
+        <div class="age"><span>{label}</span><span class="bar"><span style={`width:${((d.edades[k] || 0) / maxEdad) * 100}%`}></span></span><span class="n">{miles(d.edades[k] || 0)}</span></div>
+      ))}
+    </div>
+    <h3 style="margin-top:16px">Sexo</h3>
+    <div class="sexo" role="img" aria-label={`Mujeres ${pct(d.mujeres, sexo)}, hombres ${pct(d.hombres, sexo)}`}><span style={`width:${sexo ? (d.mujeres / sexo) * 100 : 50}%`}></span></div>
+    <div class="stack-l"><span><i style="background:var(--accent)"></i>Mujeres {pct(d.mujeres, sexo)}</span><span><i style="background:var(--d3)"></i>Hombres {pct(d.hombres, sexo)}</span></div>
+    <span class="source">Fuente: <a href={fp.url} target="_blank" rel="noopener">DANE, Censo {fp.anio}</a></span>
+  </div>
+) : (
+  <div class="block"><p class="nodata">El Censo 2018 no registra población en este territorio.</p></div>
+)}
+
+{totE ? (
+  <div class="block">
+    <h3>Predios residenciales por estrato</h3>
+    <div class="stack" role="img" aria-label={[1, 2, 3, 4, 5, 6].map((i) => `Estrato ${i}: ${pct(d!.estratos[i] || 0, totE)}`).join(', ')}>
+      {[1, 2, 3, 4, 5, 6].map((i) => <span class={`e${i}`} style={`width:${((d!.estratos[i] || 0) / totE) * 100}%`}></span>)}
+    </div>
+    <div class="stack-l">
+      {[1, 2, 3, 4, 5, 6].filter((i) => d!.estratos[i]).map((i) => (
+        <span class={i === ep ? 'pred' : ''}><i class={`e${i}`}></i>{i} {NOMBRE_ESTRATO[i]} <span class="num">{pct(d!.estratos[i], totE)}</span></span>
+      ))}
+    </div>
+    <span class="source">{miles(totE)} predios · Fuente: <a href={fe.url} target="_blank" rel="noopener">IDESC, estratificación</a> · corte {fecha(fe.actualizado)}</span>
+  </div>
+) : (
+  <div class="block"><p class="nodata">No hay predios residenciales estratificados.</p></div>
+)}

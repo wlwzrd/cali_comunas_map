@@ -1,0 +1,198 @@
+---
+import Base from '../../layouts/Base.astro';
+import Demografia from '../../components/Demografia.astro';
+import {
+  COMUNAS, DATOS, NOMBRE_ESTRATO, miles, decimal, areaComuna, densidad, puesto, pad2, type Comuna
+} from '../../lib/datos';
+
+export function getStaticPaths() {
+  return COMUNAS.map((c) => ({ params: { n: String(c.numero) }, props: { c } }));
+}
+
+const { c } = Astro.props as { c: Comuna };
+const area = areaComuna(c);
+const barrios = c.barrios.filter((b) => b.tipo === 'barrio');
+const sectores = c.barrios.filter((b) => b.tipo === 'sector');
+const categorias = new Map(DATOS.categorias.map((k) => [k.id, k]));
+const totalLugares = c.barrios.reduce((t, b) => t + (b.lugares?.length || 0), 0);
+const geo = `/data/geo/comuna_${pad2(c.numero)}.geojson`;
+const tiposBarrio = Object.fromEntries(c.barrios.map((b) => [b.codigo, b.tipo]));
+---
+<Base title={c.nombre} description={`${c.nombre} de Santiago de Cali: ${miles(c.demografia.poblacion)} habitantes, ${barrios.length} barrios, estrato predominante ${c.demografia.estrato_predominante}. Mapa, demografía y fuentes.`}>
+  <div class="wrap head">
+    <nav aria-label="Ruta de navegación" class="crumbs">
+      <a href="/">Cali</a><span aria-hidden="true">›</span><span aria-current="page">{c.nombre}</span>
+    </nav>
+    <div class="title-row">
+      <div>
+        <h1>{c.nombre}</h1>
+        <p>{barrios.length} {barrios.length === 1 ? 'barrio' : 'barrios'}{sectores.length ? ` y ${sectores.length} ${sectores.length === 1 ? 'sector' : 'sectores'}` : ''} · {miles(c.demografia.poblacion)} habitantes · {miles(area / 1e4)} ha</p>
+      </div>
+      <label class="cambiar" for="otra-comuna">Ir a otra comuna
+        <select id="otra-comuna">
+          {COMUNAS.map((x) => <option value={x.numero} selected={x.numero === c.numero}>{x.nombre}</option>)}
+        </select>
+      </label>
+    </div>
+  </div>
+
+  <div class="wrap grid">
+    <section class="panel" aria-labelledby="mapa-t">
+      <div class="panel-h">
+        <h2 id="mapa-t">Mapa de barrios</h2>
+        <div class="legend-inline"><span><i class="sw-b"></i>Barrio</span><span><i class="sw-s"></i>Sector</span><span><i class="sw-sel"></i>Seleccionado</span></div>
+      </div>
+      <div id="mapa-barrios" class="map" data-geo={geo} role="region" aria-label={`Mapa de los barrios de la ${c.nombre}. La tabla de barrios, más abajo, tiene la misma información.`}></div>
+      <p class="map-msg" id="mapa-aviso" hidden>No se pudo cargar el mapa base; los barrios se muestran sobre un fondo liso.</p>
+      <script type="application/json" id="tipos-barrio" set:html={JSON.stringify(tiposBarrio)}></script>
+    </section>
+
+    <section class="panel detalle" id="detalle" aria-live="polite" tabindex="-1">
+      <div data-detalle="">
+        <div class="det-h">
+          <div class="eyebrow">Resumen de la comuna</div>
+          <h2>{c.nombre}</h2>
+          <p>Selecciona un barrio en el mapa o en la tabla para ver su ficha.</p>
+        </div>
+        <Demografia d={c.demografia} areaM2={area} notas={{
+          poblacion: `Puesto ${puesto(c, (x) => x.demografia.poblacion)} de 22 comunas`,
+          densidad: `Puesto ${puesto(c, (x) => densidad(x.demografia.poblacion, areaComuna(x)))} de 22 comunas`
+        }} />
+      </div>
+
+      {c.barrios.map((b) => {
+        const lugares = b.lugares || [];
+        const conteo = new Map<string, number>();
+        lugares.forEach((l) => conteo.set(l.categoria, (conteo.get(l.categoria) || 0) + 1));
+        const tipo = b.tipo === 'sector' ? 'sector' : 'barrio';
+        return (
+          <div data-detalle={b.codigo} hidden>
+            <div class="det-h">
+              <div class="eyebrow">Ficha del {tipo}</div>
+              <h2>{b.nombre}</h2>
+              <p class="ids">
+                <span>Código oficial <span class="mono">{b.codigo}</span></span>
+                <span>Id <span class="mono">{b.id}</span></span>
+                {b.tipo === 'sector' && <span class="tag sector">Sector</span>}
+              </p>
+              <div class="det-actions">
+                {b.plano_oficial && <a class="btn" href={b.plano_oficial} target="_blank" rel="noopener">Plano oficial (PDF)</a>}
+                <button class="btn" type="button" data-volver>Volver al resumen</button>
+              </div>
+            </div>
+            <Demografia d={b.demografia} areaM2={b.area_m2 || 0} />
+            <div class="block">
+              <h3>Lugares de interés</h3>
+              {lugares.length ? (
+                <>
+                  <div class="chips" role="group" aria-label="Filtrar lugares por categoría">
+                    <button type="button" class="chip" aria-pressed="true" data-cat="">Todas <span>{lugares.length}</span></button>
+                    {[...conteo].map(([id, n]) => <button type="button" class="chip" aria-pressed="false" data-cat={id}>{categorias.get(id)?.nombre ?? id} <span>{n}</span></button>)}
+                  </div>
+                  <ul class="lugares">
+                    {lugares.map((l) => (
+                      <li data-cat={l.categoria}>
+                        <div class="l-top"><strong>{l.nombre}</strong><span class="mono">{l.id}</span></div>
+                        <div class="l-cat">{categorias.get(l.categoria)?.nombre ?? l.categoria}</div>
+                        <div class="l-meta">
+                          {l.direccion && <span>{l.direccion}</span>}
+                          {l.telefono && <span>{l.telefono}</span>}
+                          {l.horario && <span>{l.horario}</span>}
+                          {l.lat != null && l.lng != null && <a href={`https://www.openstreetmap.org/?mlat=${l.lat}&mlon=${l.lng}#map=18/${l.lat}/${l.lng}`} target="_blank" rel="noopener">Ver en OpenStreetMap</a>}
+                        </div>
+                      </li>
+                    ))}
+                  </ul>
+                </>
+              ) : (
+                <p class="nodata">Aún no hay lugares registrados en este {tipo}.</p>
+              )}
+            </div>
+          </div>
+        );
+      })}
+    </section>
+  </div>
+
+  <div class="wrap section">
+    <section class="panel" aria-labelledby="tabla-t">
+      <div class="panel-h">
+        <h2 id="tabla-t">Barrios y sectores de la {c.nombre}</h2>
+        <div class="filtro">
+          <label class="sr" for="filtro">Filtrar barrios</label>
+          <input id="filtro" type="search" placeholder="Filtrar por nombre o código" autocomplete="off" />
+        </div>
+      </div>
+      <div class="tbl-wrap">
+        <table id="tabla-barrios">
+          <caption class="sr">Barrios y sectores de la {c.nombre} con población, densidad, estrato predominante, área y lugares registrados</caption>
+          <thead><tr>
+            <th>Código</th><th>Nombre</th><th class="r">Población</th><th class="r">Hab/ha</th><th>Estrato pred.</th><th class="r">Área (ha)</th><th class="r">Lugares</th>
+          </tr></thead>
+          <tbody>
+            {c.barrios.map((b) => {
+              const d = b.demografia;
+              const ep = d?.estrato_predominante || 0;
+              return (
+                <tr data-codigo={b.codigo} data-k={`${b.nombre} ${b.codigo}`.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '')}>
+                  <td class="mono">{b.codigo}</td>
+                  <td><a href={`?barrio=${b.codigo}`}>{b.nombre}</a> {b.tipo === 'sector' && <span class="tag sector">Sector</span>}</td>
+                  <td class="r num">{d?.poblacion ? miles(d.poblacion) : '—'}</td>
+                  <td class="r num">{d?.poblacion && b.area_m2 ? miles(densidad(d.poblacion, b.area_m2)) : '—'}</td>
+                  <td>{ep ? <span class="estr"><i class={`e${ep}`}></i>{ep} {NOMBRE_ESTRATO[ep]}</span> : '—'}</td>
+                  <td class="r num">{b.area_m2 ? decimal(b.area_m2 / 1e4) : '—'}</td>
+                  <td class="r num">{b.lugares?.length || 0}</td>
+                </tr>
+              );
+            })}
+          </tbody>
+        </table>
+        <p class="sin-filas" id="sin-filas" hidden>Ningún barrio coincide con el filtro.</p>
+      </div>
+      <p class="tbl-foot">{totalLugares ? `${miles(totalLugares)} lugares de interés registrados.` : 'Todavía no hay lugares de interés registrados en esta comuna.'} Límites: IDESC, {DATOS.fuente_barrios.normativa}.</p>
+    </section>
+  </div>
+</Base>
+
+<script>
+  import '../../scripts/mapa-barrios';
+</script>
+
+<style>
+  .head { padding-block: 20px 0; }
+  .crumbs { display: flex; gap: 8px; font-size: 14px; color: var(--muted); }
+  .title-row { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 12px 24px; margin-top: 4px; }
+  h1 { font-size: clamp(28px, 3.6vw, 38px); line-height: 1.1; letter-spacing: -.02em; margin: 0 0 6px; font-weight: 800; }
+  .title-row p { margin: 0; color: var(--muted); }
+  .cambiar { display: grid; gap: 4px; font-size: 13px; color: var(--muted); }
+  .cambiar select { height: 40px; min-width: 190px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); color: var(--fg); font: inherit; font-size: 15px; padding: 0 10px; }
+  .grid { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 20px; padding-block: 20px; align-items: start; }
+  @media (max-width: 900px) { .grid { grid-template-columns: minmax(0, 1fr); } }
+  .legend-inline { display: flex; gap: 12px; font-size: 13px; color: var(--muted); flex-wrap: wrap; }
+  .legend-inline span { display: inline-flex; align-items: center; gap: 6px; }
+  .legend-inline i { width: 14px; height: 14px; border-radius: 3px; display: inline-block; }
+  .sw-b { background: color-mix(in srgb, var(--d4) 35%, transparent); border: 2px solid var(--d4); }
+  .sw-s { background: color-mix(in srgb, var(--sector) 25%, transparent); border: 2px dashed var(--sector); }
+  .sw-sel { background: color-mix(in srgb, var(--accent) 45%, transparent); border: 2px solid var(--accent); }
+  .detalle:focus { outline: none; }
+  .det-h { padding: 18px 16px 14px; }
+  .det-h h2 { font-size: 24px; margin: 2px 0 4px; letter-spacing: -.015em; font-weight: 800; }
+  .det-h p { margin: 0; color: var(--muted); font-size: 14px; }
+  .ids { display: flex; flex-wrap: wrap; gap: 4px 14px; align-items: center; }
+  .det-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
+  .chip { border: 1px solid var(--line); background: var(--surface); color: var(--fg); border-radius: 999px; padding: 4px 12px; font: inherit; font-size: 13px; cursor: pointer; min-height: 32px; }
+  .chip[aria-pressed='true'] { background: var(--accent); color: var(--accent-fg); border-color: var(--accent); }
+  .chip span { opacity: .75; margin-left: 2px; }
+  .lugares { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+  .lugares li { border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; }
+  .l-top { display: flex; justify-content: space-between; gap: 8px; }
+  .l-cat { font-size: 13px; color: var(--muted); }
+  .l-meta { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 13px; margin-top: 4px; }
+  .section { padding-block: 0 8px; }
+  .filtro input { height: 40px; width: min(320px, 100%); border: 1px solid var(--line); border-radius: 8px; background: var(--bg); color: var(--fg); font: inherit; font-size: 14px; padding: 0 12px; }
+  .filtro { flex: 0 1 320px; }
+  #tabla-barrios tbody tr { cursor: pointer; }
+  #tabla-barrios tbody tr:hover td { background: var(--surface-2); }
+  .sin-filas, .tbl-foot { margin: 0; padding: 12px 16px; font-size: 13px; color: var(--muted); }
+</style>
