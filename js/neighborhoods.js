@@ -304,6 +304,7 @@
     renderHeader();
     renderBarrios();
     renderDetalle();
+    if (window.BarriosMap) window.BarriosMap.update(state.comuna, state.barrio);
     updateUrl();
   }
 
@@ -370,6 +371,12 @@
         selectComuna(parseInt(params.comuna, 10) || 17);
         if (params.barrio) selectBarrio(params.barrio);
         bind();
+        if (window.BarriosMap) {
+          window.BarriosMap.init('barrios-map', function (id) {
+            selectBarrio(id);
+            render();
+          });
+        }
         render();
       })
       .catch(function (err) {

@@ -8,6 +8,7 @@
   <!-- CSS  -->
   <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
   <link href="css/materialize.css" type="text/css" rel="stylesheet" media="screen,projection"/>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css" rel="stylesheet"/>
   <link href="css/style.css" type="text/css" rel="stylesheet" media="screen,projection"/>
 </head>
 <body>
@@ -46,6 +47,17 @@
     </section>
 
     <div id="error-box" class="card-panel red lighten-4 red-text text-darken-4 hide"></div>
+
+    <!-- Mapa de barrios de la comuna -->
+    <section id="barrios-map" class="nb-panel nb-map">
+      <div class="nb-map-canvas"></div>
+      <div class="nb-map-msg hide"></div>
+      <div class="nb-map-legend">
+        <span><i class="sw barrio"></i>Barrio</span>
+        <span><i class="sw sector"></i>Sector</span>
+        <span><i class="sw selected"></i>Seleccionado</span>
+      </div>
+    </section>
 
     <div class="row nb-layout">
       <!-- Lista de barrios -->
@@ -94,6 +106,8 @@
   <script src="https://code.jquery.com/jquery-2.1.1.min.js"></script>
   <script src="js/materialize.js"></script>
   <script src="js/init.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
+  <script src="js/barrios-map.js"></script>
   <script src="js/neighborhoods.js"></script>
 
   </body>

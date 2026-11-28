@@ -54,6 +54,19 @@ Los 342 barrios y sectores de las comunas 1 a 22 vienen de la capa oficial **Bar
 
 La copia usada está en `fuentes/idesc_barrios_sectores.tsv`. El área (`area_m2`, campo `shape_area` de la capa, redondeado al metro cuadrado) está en `fuentes/idesc_barrios_area.tsv`, y `plano_oficial` es el PDF del plano que publica la IDESC para cada código (campo `barmapa`). Cada barrio guarda su `codigo` oficial y su `tipo`: `barrio` (324) o `sector` (18, zonas como bases militares, unidades deportivas o plantas que la Alcaldía registra aparte). Los corregimientos rurales no están incluidos.
 
+## Polígonos de barrios (`geo/`)
+
+`geo/comuna_NN.geojson` tiene los polígonos de los barrios y sectores de cada comuna, en latitud/longitud (EPSG:4326), con las propiedades `codigo` (código oficial, el mismo `codigo` de `cali.json`) y `comuna`. La vista de barrios los dibuja con Leaflet sobre OpenStreetMap.
+
+Salen de la misma capa IDESC (`dapm:pdt_dpa_barrios_sectores`), descargada con `srsName=EPSG:4326`. La copia original está en `fuentes/idesc_barrios.geojson` (342 polígonos, SHA-256 `95577330dfaac8bd8492965ec6601372b1b369bfc86b4e8a4a39c6a2ed6a7b8a`). Para regenerarlos se simplifican con mapshaper conservando los bordes compartidos entre barrios:
+
+```sh
+npm i -g mapshaper@0.6.102
+sh scripts/generar_geo.sh data/fuentes/idesc_barrios.geojson
+```
+
+Pasan de 1,8 MB a unos 236 KB en total (unos 13 KB por comuna).
+
 ## Demografía (`demografia`)
 
 Cada barrio y cada comuna tienen un bloque `demografia`. El de la comuna es la suma de sus barrios.
